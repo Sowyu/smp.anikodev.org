@@ -499,6 +499,11 @@ hash = "6fbee81be4e7439753ac265f83ad06929f060308de11c90813ace7729e6f2086"
 metafile = true
 
 [[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "61feaeb337fd86220304e66f63d1346339e6330c18a1a3f733a4ac12ddd840db"
+metafile = true
+
+[[files]]
 file = "mods/reeses-sodium-options.pw.toml"
 hash = "988b5b60247dbb31d491ed380c43da3cf95082c71f68aa376d5b8d247f44dbdc"
 metafile = true
@@ -591,6 +596,11 @@ metafile = true
 [[files]]
 file = "mods/ukus-armor-hud.pw.toml"
 hash = "fe05994972c22ce5bf3dee550b4e947233970e9c2c5ff34709ddbca0a819e726"
+metafile = true
+
+[[files]]
+file = "mods/visual-workbench.pw.toml"
+hash = "52f2715ca5d645d7f5e49850287cea06626c0c92a3464530f51d5d6d6e5f7f51"
 metafile = true
 
 [[files]]
