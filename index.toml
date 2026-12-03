@@ -127,6 +127,11 @@ hash = "c32a22f9be82e15491a9802a18155ced2fcc46f6869a87c5c0b65334d36e3e10"
 metafile = true
 
 [[files]]
+file = "mods/animal_feeding_trough.pw.toml"
+hash = "588728b065cc17a5f72f5264404a7219c96909e5742761cebcbff07fd85cbbd3"
+metafile = true
+
+[[files]]
 file = "mods/animaticarefabricated.pw.toml"
 hash = "3f69f506f4a0c9a3e7234615bcbaff52ce7e04b333b4fe98812166cf7ddce7d0"
 metafile = true
@@ -470,6 +475,10 @@ hash = "5eb6c69921eaca5d8ad6cbf9f11960f6f45a89177599d5eb34d299137063defb"
 metafile = true
 
 [[files]]
+file = "mods/pinkquartz-1.0.0.jar"
+hash = "915c0a19e3645ef08630a9e57b3f9f3566a6d698deb0c419b9120e050324d461"
+
+[[files]]
 file = "mods/placeholder-api.pw.toml"
 hash = "b3604e51fe5be01cdb1e530c489da335ca0c564d3a1d4cbd94449e98aab4de16"
 metafile = true
@@ -562,6 +571,11 @@ metafile = true
 [[files]]
 file = "mods/talk-balloons.pw.toml"
 hash = "5a9576bac6cbf7989cf6f2f5d6c664a58a714eccb9b767df1ce2829bf2e488b8"
+metafile = true
+
+[[files]]
+file = "mods/tool-trims.pw.toml"
+hash = "bdd47ed786db77c069dea700d566f76c8b4b738d73eff751b6a581e8eac46648"
 metafile = true
 
 [[files]]

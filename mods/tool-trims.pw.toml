@@ -1,0 +1,13 @@
+name = "Tool Trims"
+filename = "tool-trims-v3.0.8-for-1.21.11+.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uXeEiQk1/versions/ZWBkCoF2/tool-trims-v3.0.8-for-1.21.11%2B.jar"
+hash-format = "sha512"
+hash = "06fea2d92b10dafb659dd32c83c998c7c03d3d9069083e27895352cc53543b83a959769e6380f31f4ffc4b2442873735f1f9efc1a3e5969d5c63362242a855d9"
+
+[update]
+[update.modrinth]
+mod-id = "uXeEiQk1"
+version = "ZWBkCoF2"
