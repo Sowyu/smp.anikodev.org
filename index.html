@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en" style="background:#050506">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#050506">
+<title>Join aniikoSMP</title>
+<meta name="description" content="How to install the aniikoSMP modpack with Prism Launcher and join mc.anikodev.org.">
+<link rel="icon" href="assets/icon.png">
+<style>
+@font-face { font-family: 'Luciaa'; src: url('assets/Luciaa.woff2') format('woff2'); size-adjust: 125%; font-display: block; }
+@font-face { font-family: 'Geist'; src: url('assets/geist-latin-wght-normal.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+:root {
+  --bg: #050506; --text: #f7f8f8; --body: #dcdfe4; --muted: #979ca6; --faint: #767b85;
+  --hover: rgb(255 255 255 / 0.045); --line: rgb(255 255 255 / 0.09); --pink: #f6b9d4;
+  --serif: 'Luciaa', Georgia, 'Times New Roman', serif;
+  color-scheme: dark; background: var(--bg); color: var(--text);
+  font: 400 17px/1.6 'Geist', -apple-system, system-ui, sans-serif;
+  letter-spacing: -0.006em; -webkit-font-smoothing: antialiased;
+}
+* { box-sizing: border-box; margin: 0; }
+body { max-width: calc(680px + 48px); margin-inline: auto; padding: clamp(32px, 9vh, 104px) 24px; }
+@media (max-width: 560px) { :root { font-size: 16px; } }
+a { color: inherit; text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: 3px; }
+a:hover { text-decoration-color: var(--pink); }
+:focus-visible { outline: 2px solid var(--pink); outline-offset: 2px; border-radius: 4px; }
+::selection { background: rgb(246 185 212 / 0.3); }
+header { display: flex; align-items: center; gap: 16px; }
+header img { width: 64px; height: 64px; border-radius: 12px; object-fit: cover; }
+h1, h2, .back { font-family: var(--serif); font-weight: 400; }
+h1 { font-size: 44px; line-height: 1.08; letter-spacing: -0.02em; }
+.back { color: var(--muted); font-size: 17px; text-decoration: none; }
+.lede { margin-top: 20px; color: var(--muted); font-size: 19px; text-wrap: pretty; }
+.addr { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+ol.steps { list-style: none; padding: 0; margin-top: 56px; counter-reset: step; }
+ol.steps > li { counter-increment: step; padding-top: 40px; border-top: 1px solid var(--line); }
+ol.steps > li + li { margin-top: 40px; }
+h2 { display: flex; gap: 14px; align-items: baseline; font-size: 28px; line-height: 1.25; letter-spacing: -0.01em; }
+h2::before { content: counter(step); color: var(--pink); min-width: 1ch; }
+.step > * + * { margin-top: 1em; }
+.step { color: var(--body); text-wrap: pretty; }
+.step strong { color: var(--text); font-weight: 600; }
+.step ul { padding-left: 1.25em; }
+.step li + li { margin-top: 0.25em; }
+code { padding: 2px 6px; border-radius: 4px; background: var(--hover); font: 14px ui-monospace, SFMono-Regular, Menlo, monospace; overflow-wrap: anywhere; }
+.copy { display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 14px; border: 1px solid var(--line); border-radius: 8px; background: rgb(255 255 255 / 0.02); }
+.copy code { flex: 1; padding: 0; background: none; }
+button, .button { display: inline-flex; align-items: center; height: 34px; padding: 0 14px; border: 1px solid transparent; border-radius: 8px; background: var(--text); color: var(--bg); font: inherit; font-size: 15px; font-weight: 500; text-decoration: none; cursor: pointer; transition: opacity .15s; white-space: nowrap; }
+button:hover, .button:hover { opacity: .88; }
+.secondary { border-color: var(--line); background: none; color: var(--text); }
+.secondary:hover { opacity: 1; border-color: rgb(255 255 255 / 0.24); background: var(--hover); }
+figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
+figcaption { margin-top: 8px; color: var(--faint); font-size: 14px; }
+.note { padding-left: 16px; border-left: 2px solid var(--line); color: var(--muted); }
+footer { margin-top: 72px; padding-top: 32px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
+footer h2 { font-size: 22px; color: var(--text); }
+footer h2::before { content: none; }
+footer ul { margin-top: 12px; padding-left: 1.25em; }
+footer li + li { margin-top: 0.5em; }
+</style>
+</head>
+<body>
+<a class="back" href="https://anikodev.org">← anikodev.org</a>
+<header style="margin-top:28px">
+  <img src="assets/icon.png" alt="">
+  <h1>Join aniikoSMP</h1>
+</header>
+<p class="lede">The server runs Minecraft 26.3 with about 90 mods. Prism Launcher installs all of them for you and keeps them updated every time you press Launch. Setup takes about 10 minutes, most of it downloading.</p>
+<div class="addr">
+  <a class="button" href="https://prismlauncher.org/download/">Download Prism Launcher</a>
+  <button class="secondary" type="button" data-copy="https://smp.anikodev.org/aniikoSMP.zip">Copy modpack link</button>
+</div>
+
+<ol class="steps">
+  <li class="step">
+    <h2>Install Prism Launcher</h2>
+    <p>Download it from <a href="https://prismlauncher.org/download/">prismlauncher.org/download</a> and pick your system. On Windows, take the installer. On a Mac, drag it into Applications.</p>
+    <p>Open it. The first time, it asks a few setup questions. The defaults are fine, so keep clicking <strong>Next</strong>. Prism downloads the right Java on its own, so you don't need to install Java.</p>
+  </li>
+
+  <li class="step">
+    <h2>Sign in with your Minecraft account</h2>
+    <p>Click the account button in the top right corner, then <strong>Manage Accounts</strong>. Click <strong>Add Microsoft</strong> and sign in with the account you bought Minecraft on.</p>
+    <figure>
+      <img src="shots/accounts.png" alt="Prism Launcher's Accounts settings page with the Add Microsoft button on the right" loading="lazy">
+      <figcaption>Settings → Accounts. Your account shows up in the list once you sign in.</figcaption>
+    </figure>
+  </li>
+
+  <li class="step">
+    <h2>Import the modpack</h2>
+    <p>Close the settings and click <strong>Add Instance</strong> in the top left.</p>
+    <figure>
+      <img src="shots/add-instance.png" alt="Prism Launcher toolbar with the Add Instance button at the far left" loading="lazy">
+    </figure>
+    <p>Pick <strong>Import from zip</strong> on the left. Paste this link into the box:</p>
+    <div class="copy"><code>https://smp.anikodev.org/aniikoSMP.zip</code><button class="secondary" type="button" data-copy="https://smp.anikodev.org/aniikoSMP.zip">Copy</button></div>
+    <p>Then click <strong>OK</strong>.</p>
+    <figure>
+      <img src="shots/import.png" alt="The New Instance window on Import from zip, with the modpack link pasted in" loading="lazy">
+    </figure>
+  </li>
+
+  <li class="step">
+    <h2>Launch it</h2>
+    <p>A new instance called <strong>aniikoSMP</strong> appears. Select it and click <strong>Launch</strong> on the right.</p>
+    <figure>
+      <img src="shots/launch.png" alt="Prism Launcher with the aniikoSMP instance selected and the Launch button on the right" loading="lazy">
+    </figure>
+    <p>The first launch opens a small window that downloads about 170 files. It takes a few minutes on a slow connection, then Minecraft starts. Later launches only download what changed, which usually takes a second.</p>
+  </li>
+
+  <li class="step">
+    <h2>Join the server</h2>
+    <p>Once Minecraft opens, click <strong>Multiplayer</strong>. The server is already in your list as <strong>aniikoSMP</strong>. Double-click it.</p>
+    <p class="note">If it isn't there, click <strong>Add Server</strong> and use the address <code>mc.anikodev.org</code>.</p>
+  </li>
+</ol>
+
+<footer>
+  <h2>If something goes wrong</h2>
+  <ul>
+    <li>If the game runs out of memory or stutters, select aniikoSMP, click <strong>Edit</strong>, then <strong>Settings → Java</strong> and set Maximum memory to 6144 MiB. Use 4096 if your computer has 8 GB of RAM or less.</li>
+    <li>If the download window shows an error, check your internet and press Launch again. It picks up where it stopped.</li>
+    <li>If Minecraft says you're on the wrong version, the server moved to a new Minecraft version. Delete the instance and import the link again.</li>
+    <li>Still stuck? Send aniiko a screenshot of the error.</li>
+  </ul>
+</footer>
+
+<script>
+for (const b of document.querySelectorAll('[data-copy]')) {
+  const label = b.textContent;
+  b.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = 'Copied'; }
+    catch { b.textContent = 'Copy failed, select the link instead'; }
+    setTimeout(() => (b.textContent = label), 1600);
+  });
+}
+</script>
+</body>
+</html>
