@@ -703,11 +703,6 @@ hash = "5a9576bac6cbf7989cf6f2f5d6c664a58a714eccb9b767df1ce2829bf2e488b8"
 metafile = true
 
 [[files]]
-file = "mods/talkbubbles.pw.toml"
-hash = "e406571ad2d26a2c40d9e7b61452d76b71837da2cec2eb9e1211c8dcf51c58c7"
-metafile = true
-
-[[files]]
 file = "mods/travelersbackpack.pw.toml"
 hash = "69225d5e3e3dece501f9bcd3d110abce9d318ee5f9e3a2bb35cc127267219ae9"
 metafile = true
