@@ -310,11 +310,6 @@ hash = "92fb8270da9570494e677d801f1c0466531121ecaaa563dcdf6cca2e3c96371e"
 metafile = true
 
 [[files]]
-file = "mods/fog.pw.toml"
-hash = "7994b36985f31ea10693ac95df0a9c3b1d255af932de27caa7a17cd77b43545f"
-metafile = true
-
-[[files]]
 file = "mods/forge-config-api-port.pw.toml"
 hash = "e785955ff009c7ebffd4c01d6533a150693cb69d2bd311b8abd9c51c1cfc21dc"
 metafile = true
