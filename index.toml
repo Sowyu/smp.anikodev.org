@@ -360,6 +360,11 @@ hash = "50b0dbd9156c7995fd3e401913285aa2dc3cc4f82aee2b8f0a1bb15f0f05692f"
 metafile = true
 
 [[files]]
+file = "mods/lootr.pw.toml"
+hash = "c2150bef66c3ded85efadd0c0f9a1d496188104ae158510a845cac1b288cb84e"
+metafile = true
+
+[[files]]
 file = "mods/main-menu-credits.pw.toml"
 hash = "60d5334ce0ba27985acf5071d4fa0c1773c7c214c00a127e6803b20fa6014752"
 metafile = true
