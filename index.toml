@@ -593,11 +593,6 @@ hash = "b3604e51fe5be01cdb1e530c489da335ca0c564d3a1d4cbd94449e98aab4de16"
 metafile = true
 
 [[files]]
-file = "mods/polytone.pw.toml"
-hash = "42200b12c1fc33394c658da920ccd7b0ae50421aa0ec98e8b3da1c2ba5a021a5"
-metafile = true
-
-[[files]]
 file = "mods/presence-footsteps.pw.toml"
 hash = "46037834dfb1d91d10c8c7a2021482bb4b020299bfb47f702b02ac1846881506"
 metafile = true
