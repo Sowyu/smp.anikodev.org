@@ -460,6 +460,10 @@ hash = "b8a783ed053ffdc458353e6b6f6306bea5dd8dcd6ff84e7f3c152c77f6a8c4f4"
 metafile = true
 
 [[files]]
+file = "mods/notitlebar-1.2.0.jar"
+hash = "9cb2ad773e8edf06dc8251648cc61ae6094d897c716d15ee3206ef4de5f6ba9e"
+
+[[files]]
 file = "mods/optigui.pw.toml"
 hash = "8e1f65d1fc7e80b237efc08b5e59ab176f1a5890e21c8ff770202fef40fe712c"
 metafile = true
