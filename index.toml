@@ -380,6 +380,11 @@ hash = "79d6e0fbd8bfd115c20cb01b9174bd6953f31c27531e5d926ae6856bfc989e01"
 metafile = true
 
 [[files]]
+file = "mods/minecraft-cursor.pw.toml"
+hash = "946b63c74b5af3cd80560318626aef101bdc9ea921e7b24001e64678f4f75d74"
+metafile = true
+
+[[files]]
 file = "mods/mixintrace-reborn.pw.toml"
 hash = "eeb60b2a766270e2108d539b8aaaf16f78486ba5843f39b61e4d0cafc67a5f79"
 metafile = true
