@@ -1,0 +1,13 @@
+name = "More Lectern Variants"
+filename = "MoreLecternVariants-1.10.0+26.3-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pLsa93bN/versions/IFU2GJXm/MoreLecternVariants-1.10.0%2B26.3-Fabric.jar"
+hash-format = "sha512"
+hash = "803d79f616476a47af832f86701533c74003d14445768c44a181fc015a0d59a49a6cd114b2475764962606a71c14b9c8689db943534ade4b6a508b190c72473b"
+
+[update]
+[update.modrinth]
+mod-id = "pLsa93bN"
+version = "IFU2GJXm"

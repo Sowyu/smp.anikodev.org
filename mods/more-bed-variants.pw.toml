@@ -1,0 +1,13 @@
+name = "More Bed Variants"
+filename = "MoreBedVariants-2.2.0+26.3-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nKaiA11S/versions/tacUyfNF/MoreBedVariants-2.2.0%2B26.3-Fabric.jar"
+hash-format = "sha512"
+hash = "8220fb395d9e119f955c9d8c7d0f637aa64f0c09ebe769ff1a41ee1ceb70adadf8a92c707bfd8bed4efb263c9d4b6c591114139c21495d0a6ea7107d97652c05"
+
+[update]
+[update.modrinth]
+mod-id = "nKaiA11S"
+version = "tacUyfNF"

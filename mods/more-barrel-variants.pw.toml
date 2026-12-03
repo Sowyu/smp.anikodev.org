@@ -1,0 +1,13 @@
+name = "More Barrel Variants"
+filename = "MoreBarrelVariants-2.1.1+26.3-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/g4AhyGgi/versions/dILMUFPw/MoreBarrelVariants-2.1.1%2B26.3-Fabric.jar"
+hash-format = "sha512"
+hash = "e2554555d3dfd3415f8d959f769f31c648c949c964ca9f4eb9b976de067a7cf9a46365fcb4a24ad1515f994089b9ef46962ebcb6ce0bafdde7f781cd7f12d130"
+
+[update]
+[update.modrinth]
+mod-id = "g4AhyGgi"
+version = "dILMUFPw"

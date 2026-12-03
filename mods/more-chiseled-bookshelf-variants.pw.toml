@@ -1,0 +1,13 @@
+name = "More Chiseled Bookshelf Variants"
+filename = "MoreChiseledBookshelfVariants-1.8.2+26.3-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vkun3O1z/versions/qhUp5KRa/MoreChiseledBookshelfVariants-1.8.2%2B26.3-Fabric.jar"
+hash-format = "sha512"
+hash = "5b9b47d76639a0c4bb0d26caad2195e070b913923d872a2d861893218af572f81590b961aae60cacfecfc2ec9a9c20339ea9b8b3ba5663225f109b95d8efd423"
+
+[update]
+[update.modrinth]
+mod-id = "vkun3O1z"
+version = "qhUp5KRa"
