@@ -605,6 +605,18 @@ hash = "c0c07463e18d84b6a830b5788fb8019fbd483fb50e60600251d2e38cdac8185b"
 metafile = true
 
 [[files]]
+file = "resourcepacks/Chat Reporting Helper.zip"
+hash = "11c6e2fb728cd269eadfb5663b28de8d9849e633de7792ea1d44e870782ba6a8"
+
+[[files]]
+file = "resourcepacks/Mod Menu Helper.zip"
+hash = "18aa6d7b2934580784aa70cb14087e2c6d7d64c93cccbb1af5c715370b67ed18"
+
+[[files]]
+file = "resourcepacks/SodiumTranslations.zip"
+hash = "fd096143ccf0be480ec4b65885c6bd45d9a64f0bd70ae0f00644c946c861782f"
+
+[[files]]
 file = "resourcepacks/fancy-crops.pw.toml"
 hash = "d4739aad388d16117ccf1f810f6d18db1eb2c6af8bdfe9fe9a51c7927f797205"
 metafile = true
@@ -613,6 +625,10 @@ metafile = true
 file = "servers.dat"
 hash = "0b92da3fe6991b1aa78025cb03beed96496be663a8a7aac66c9477f75f16fb84"
 preserve = true
+
+[[files]]
+file = "shaderpacks/Chocapic13_HighPerformance_Toaster.zip"
+hash = "54495ef4d4b4b374d0826f32ead87e4a3ab260d1afc1916548e9f0060e8bb9a9"
 
 [[files]]
 file = "shaderpacks/bliss-shader.pw.toml"
