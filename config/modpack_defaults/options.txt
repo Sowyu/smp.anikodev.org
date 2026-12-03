@@ -29,4 +29,4 @@ key_zoomify.key.zoom.secondary:key.keyboard.unknown
 key_iris.keybind.reload:key.keyboard.unknown
 key_iris.keybind.toggleShaders:key.keyboard.unknown
 key_iris.keybind.shaderPackSelection:key.keyboard.unknown
-key_key.optigui.inspect:key.keyboard.unknown
+key_key.optigui.inspect:key.keyboard.unknownquitShortcuts:false

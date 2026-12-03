@@ -110,7 +110,7 @@ hash = "902b29e5f2044fa0011ac76281c700b52d83f1b5db6b605b8f702c8a99a55a2b"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "bf066d869d460eef6cb6d0a725b50280c5398f7f4cb5c98b76c5214e57a57bdd"
+hash = "ce25267cc595e751db2e6dad5d63f9293bbdd68de564e0977133f491b26cf807"
 
 [[files]]
 file = "debug-profile.json"
@@ -286,6 +286,10 @@ hash = "d2a01274b083c1e3c7d9cf6f5700860b0db08bdf6e3f5e66ef5515783e72826f"
 metafile = true
 
 [[files]]
+file = "mods/farborder-1.0.0.jar"
+hash = "7dbe17f0d5a4ac0f59778fd8a1f90ee0de17e607f065a95aefa87116d708a4fa"
+
+[[files]]
 file = "mods/farmers-delight-refabricated.pw.toml"
 hash = "83d0d1229c788289de59ba2ab1eba66b71d57787d057209e84dfdff80b3a177d"
 metafile = true
@@ -308,6 +312,11 @@ metafile = true
 [[files]]
 file = "mods/fzzy-config.pw.toml"
 hash = "2dea7c25ac5cf8561d4f3106c19b57a736c3ccb3de852e3f3c2330a81221c5d2"
+metafile = true
+
+[[files]]
+file = "mods/grassier-grass.pw.toml"
+hash = "2d61f332a2aae5c73bc0ed75ee74227882489ea6bf524cc5e2f5dc3b394f5c3d"
 metafile = true
 
 [[files]]
@@ -603,6 +612,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/fancy-crops.pw.toml"
 hash = "d4739aad388d16117ccf1f810f6d18db1eb2c6af8bdfe9fe9a51c7927f797205"
+metafile = true
+
+[[files]]
+file = "resourcepacks/saturated-grass.pw.toml"
+hash = "bece82e5259bccd9db7198fa4ad82ed280108442ba2591616ceaf30b7fea616b"
 metafile = true
 
 [[files]]
