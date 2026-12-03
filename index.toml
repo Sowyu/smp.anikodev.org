@@ -627,8 +627,8 @@ hash = "0b92da3fe6991b1aa78025cb03beed96496be663a8a7aac66c9477f75f16fb84"
 preserve = true
 
 [[files]]
-file = "shaderpacks/Chocapic13_HighPerformance_Toaster.zip"
-hash = "54495ef4d4b4b374d0826f32ead87e4a3ab260d1afc1916548e9f0060e8bb9a9"
+file = "shaderpacks/Chocapic13_Toaster_aniiko.zip"
+hash = "34922e03a381f1a4bed0c014d0b8a95bf9375861d82be6a1db832733362c6e9c"
 
 [[files]]
 file = "shaderpacks/bliss-shader.pw.toml"
