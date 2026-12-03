@@ -310,6 +310,11 @@ hash = "92fb8270da9570494e677d801f1c0466531121ecaaa563dcdf6cca2e3c96371e"
 metafile = true
 
 [[files]]
+file = "mods/fog.pw.toml"
+hash = "7994b36985f31ea10693ac95df0a9c3b1d255af932de27caa7a17cd77b43545f"
+metafile = true
+
+[[files]]
 file = "mods/forge-config-api-port.pw.toml"
 hash = "e785955ff009c7ebffd4c01d6533a150693cb69d2bd311b8abd9c51c1cfc21dc"
 metafile = true
@@ -480,8 +485,8 @@ hash = "5eb6c69921eaca5d8ad6cbf9f11960f6f45a89177599d5eb34d299137063defb"
 metafile = true
 
 [[files]]
-file = "mods/pinkquartz-1.0.0.jar"
-hash = "915c0a19e3645ef08630a9e57b3f9f3566a6d698deb0c419b9120e050324d461"
+file = "mods/pinkquartz-1.1.0.jar"
+hash = "8064cb8d351b138523aa07a6ddb5ca8f8e8b9287cf147e6e899b62c03c4c5170"
 
 [[files]]
 file = "mods/placeholder-api.pw.toml"
@@ -579,6 +584,11 @@ hash = "6db4ec94ae79511c6f9fa9b49cbb64a80fb7f5517debf8f3e9e522feccc9ea11"
 metafile = true
 
 [[files]]
+file = "mods/structure-pool-api.pw.toml"
+hash = "7323d30598747e1fc777ef7749942453924b1a20f7d83f8a1cfb920194c6b15d"
+metafile = true
+
+[[files]]
 file = "mods/talk-balloons.pw.toml"
 hash = "5a9576bac6cbf7989cf6f2f5d6c664a58a714eccb9b767df1ce2829bf2e488b8"
 metafile = true
@@ -601,6 +611,11 @@ metafile = true
 [[files]]
 file = "mods/ukus-armor-hud.pw.toml"
 hash = "fe05994972c22ce5bf3dee550b4e947233970e9c2c5ff34709ddbca0a819e726"
+metafile = true
+
+[[files]]
+file = "mods/village-taverns.pw.toml"
+hash = "60f83e63ba8a185f6b6aff944239901ca9e288c0867862f840d19cd387197401"
 metafile = true
 
 [[files]]
@@ -648,6 +663,11 @@ hash = "fd096143ccf0be480ec4b65885c6bd45d9a64f0bd70ae0f00644c946c861782f"
 [[files]]
 file = "resourcepacks/fancy-crops.pw.toml"
 hash = "d4739aad388d16117ccf1f810f6d18db1eb2c6af8bdfe9fe9a51c7927f797205"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fresh-animations.pw.toml"
+hash = "b588662439509c0c1779965edc119b4091d7409e127109fac256570d9a61f872"
 metafile = true
 
 [[files]]
