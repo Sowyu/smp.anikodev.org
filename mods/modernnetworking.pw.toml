@@ -1,0 +1,13 @@
+name = "Modern Networking"
+filename = 'ModernNetworking-fabric-2.0.1+26.1.2.jar'
+side = 'both'
+
+[download]
+url = 'https://cdn.modrinth.com/data/yMou0v20/versions/dq6C1rW6/ModernNetworking-fabric-2.0.1%2B26.1.2.jar'
+hash-format = 'sha512'
+hash = 'c292475dead34b47cad01a3bbbe4c40a57791af937627c1893d9652c8d5410f5abcf1cd0f9b85efa171884b575a71d553827efbf07cd7bc0eb52c1d842900a4e'
+
+[update]
+[update.modrinth]
+mod-id = 'yMou0v20'
+version = 'dq6C1rW6'

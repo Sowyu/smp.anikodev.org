@@ -1,0 +1,13 @@
+name = "Smooth Boot"
+filename = 'SmoothBoot+26.3-1.0.0.jar'
+side = 'both'
+
+[download]
+url = 'https://cdn.modrinth.com/data/gk3B4zrk/versions/eSPIwm60/SmoothBoot%2B26.3-1.0.0.jar'
+hash-format = 'sha512'
+hash = '82ab8ccc09338ae178e990f2e8e08a13390017ac71d4cd0691dea297d49077342cfa691b3a84313e27cd100ff638d5aefd62771bc109189a011c7fd63e8e9470'
+
+[update]
+[update.modrinth]
+mod-id = 'gk3B4zrk'
+version = 'eSPIwm60'

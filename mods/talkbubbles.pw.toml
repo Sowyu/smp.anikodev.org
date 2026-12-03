@@ -1,0 +1,13 @@
+name = "TalkBubbles"
+filename = "talkbubbles-fabric-1.1.0+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BUpChT1v/versions/5SvqUHo4/talkbubbles-fabric-1.1.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "ca4c449d0f727c362eaae8b53287766502c79e5b46b6e79892d07fdb3decd97dd55b736a4638158eaa058dca87c3cf4953d72a5f31f081cd2b33b64cfb79375d"
+
+[update]
+[update.modrinth]
+mod-id = "BUpChT1v"
+version = "5SvqUHo4"

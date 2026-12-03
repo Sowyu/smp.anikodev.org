@@ -1,0 +1,775 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/crash_assistant/config.toml"
+hash = "1b978f774e6c700d7ff517b23d75c523aa3d9f9b05538a455c419aa3b32d660f"
+
+[[files]]
+file = "config/crash_assistant/crash_assistant_localization_overrides/be_by.json"
+hash = "db87c9322336f3ef307fee2ba2773bb4cda4fc91177efc83748463e5292870c3"
+
+[[files]]
+file = "config/crash_assistant/crash_assistant_localization_overrides/en_us.json"
+hash = "606aaa760bbdab452c88a6060b658c8a2f22d27f7b7bdb8ae02e5af4631a243b"
+
+[[files]]
+file = "config/crash_assistant/crash_assistant_localization_overrides/es_es.json"
+hash = "77d1c1ba2d046c4107da77a5c71bb4f4a2104e6be68cbfd3f7dab21f0aef6558"
+
+[[files]]
+file = "config/crash_assistant/crash_assistant_localization_overrides/es_ve.json"
+hash = "24a72173ce51305204c9fad15c44c12d4d0950ab73300aeec26cbd5d12a50e1c"
+
+[[files]]
+file = "config/crash_assistant/crash_assistant_localization_overrides/et_ee.json"
+hash = "5cc900fe1d69d4ea83e9921a55d87e299564640168bcc3a56d3a7253cb0d205e"
+
+[[files]]
+file = "config/crash_assistant/crash_assistant_localization_overrides/fr_fr.json"
+hash = "843e10d26a04448cc21dce3f7ae09aa94d5d7948d6274d44287026ef905d7eca"
+
+[[files]]
+file = "config/crash_assistant/crash_assistant_localization_overrides/he_il.json"
+hash = "5fb0c459310e54309f4910429c40e2583ccedaec61da2f3769210a428132338b"
+
+[[files]]
+file = "config/crash_assistant/crash_assistant_localization_overrides/it_it.json"
+hash = "b6fe83c1d34c0dd7371166f990d3bfa792c5dff8738dbb0367117845a75f2c20"
+
+[[files]]
+file = "config/crash_assistant/crash_assistant_localization_overrides/ms_my.json"
+hash = "9c063fa3a790e504553c8eafb37c7ef18ef6ae081d62a3e5ca3c572b88a29f61"
+
+[[files]]
+file = "config/crash_assistant/crash_assistant_localization_overrides/pl_pl.json"
+hash = "b9a995e9dee5cd018e4d08906c7a6b79d5cc0d009b7d58ab02503bf0ebc690c0"
+
+[[files]]
+file = "config/crash_assistant/crash_assistant_localization_overrides/ro_ro.json"
+hash = "f2f5dd32c2b0c905fd9dbee03dccfab71ddc4df9cda7c39b93672d3df30579e6"
+
+[[files]]
+file = "config/crash_assistant/crash_assistant_localization_overrides/ru_ru.json"
+hash = "5f6dcfc48b119061105cbe76168e5ee11b0504a3f236b6485874b8a73271e5f7"
+
+[[files]]
+file = "config/crash_assistant/crash_assistant_localization_overrides/uk_ua.json"
+hash = "be34a0fa7710209f151f89524339fef9f7fbc8328ffa0eb385e53ca57d5273f6"
+
+[[files]]
+file = "config/crash_assistant/crash_assistant_localization_overrides/vi_vn.json"
+hash = "e353870c54a5876db06d7d65f10424b528f0fb95d436c02683be5641c931bfc9"
+
+[[files]]
+file = "config/crash_assistant/crash_assistant_localization_overrides/zh_cn.json"
+hash = "3b4adea635e93e0b5f749d8ef2c79dd2e81886b434bf95dd60bd7658a1469973"
+
+[[files]]
+file = "config/crash_assistant/crash_assistant_localization_overrides/zh_tw.json"
+hash = "cfb038a8583eeb5996fed030c80791cdfc960838075746b7288932b921a925e5"
+
+[[files]]
+file = "config/crash_assistant/crash_assistant_localization_overrides/zlm_arab.json"
+hash = "3a4522c5494577ffd3fd9b6839cc89b98fef3f50c5897e1bf690aace9150fc16"
+
+[[files]]
+file = "config/crash_assistant/scripts/log_analysis/blame-mods.jexl"
+hash = "3ffff5002db61b42007c666785728c675e926079aaae41e650c8c8cc1294c3b3"
+
+[[files]]
+file = "config/fabric_loader_dependencies.json"
+hash = "10fec66e0b21f34372e03dc96a359498b6ac9fd6968f18007638d60c43b38a95"
+
+[[files]]
+file = "config/isxander-main-menu-credits.json"
+hash = "7164fb4c15320af1dd7ef5dc5bfc08c0948596fe64b2231696132d96f811326f"
+
+[[files]]
+file = "config/modpack_defaults/config/BBEConfig.json"
+hash = "e5f2ee57e9f9c0bd81af26c1918ceee988b3d726014c411f439406dc0fe60ef1"
+
+[[files]]
+file = "config/modpack_defaults/config/NoChatReports/NCR-Client.json"
+hash = "616e09c8ff849f4a9a07165a0a3513f468469237377546b64135591fca8a0592"
+
+[[files]]
+file = "config/modpack_defaults/config/NoChatReports/NCR-Common.json"
+hash = "c335cb5e65abce1bfc063eaddcff3eca759636e32ba7e4993ea249a31ab18816"
+
+[[files]]
+file = "config/modpack_defaults/config/PaginatedAdvancements.json5"
+hash = "3a1c71d2011cac176e00697237148ee882393b19394374862f8025f129d4c5a2"
+
+[[files]]
+file = "config/modpack_defaults/config/bettergrass.json"
+hash = "8aaf74864043e08741cc3c60f3ffe0d9aaf1fe757f111bb41064fb580d25bdf1"
+
+[[files]]
+file = "config/modpack_defaults/config/cape-provider/config.json"
+hash = "bfaed4a90f4b3b2ddb8fce57a7c4d9d2011a154c7f6bd8f005e79dff8ead6230"
+
+[[files]]
+file = "config/modpack_defaults/config/crash_assistant/config.toml"
+hash = "1b978f774e6c700d7ff517b23d75c523aa3d9f9b05538a455c419aa3b32d660f"
+
+[[files]]
+file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/be_by.json"
+hash = "db87c9322336f3ef307fee2ba2773bb4cda4fc91177efc83748463e5292870c3"
+
+[[files]]
+file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/en_us.json"
+hash = "1379dba87dafc27bb98363add32e5bb93ed9a1339b94eddf5b65b500d1d4e647"
+
+[[files]]
+file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/es_es.json"
+hash = "24a72173ce51305204c9fad15c44c12d4d0950ab73300aeec26cbd5d12a50e1c"
+
+[[files]]
+file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/es_ve.json"
+hash = "24a72173ce51305204c9fad15c44c12d4d0950ab73300aeec26cbd5d12a50e1c"
+
+[[files]]
+file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/et_ee.json"
+hash = "5cc900fe1d69d4ea83e9921a55d87e299564640168bcc3a56d3a7253cb0d205e"
+
+[[files]]
+file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/fr_fr.json"
+hash = "843e10d26a04448cc21dce3f7ae09aa94d5d7948d6274d44287026ef905d7eca"
+
+[[files]]
+file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/he_il.json"
+hash = "5fb0c459310e54309f4910429c40e2583ccedaec61da2f3769210a428132338b"
+
+[[files]]
+file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/it_it.json"
+hash = "12d6de74be3cf88df4aff6fe8343a16b134808a71d62dd7460e50549cd5b97c5"
+
+[[files]]
+file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/ms_my.json"
+hash = "26efd27000fd0302d0cf727731c5da907712549df0f26a18848976e4f0902ff7"
+
+[[files]]
+file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/pl_pl.json"
+hash = "b9a995e9dee5cd018e4d08906c7a6b79d5cc0d009b7d58ab02503bf0ebc690c0"
+
+[[files]]
+file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/ro_ro.json"
+hash = "f2f5dd32c2b0c905fd9dbee03dccfab71ddc4df9cda7c39b93672d3df30579e6"
+
+[[files]]
+file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/ru_ru.json"
+hash = "ecfa56a3a4807ba8aaf70d50740b6bf1d398c0f40726685d5c16567f8f63246f"
+
+[[files]]
+file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/uk_ua.json"
+hash = "be34a0fa7710209f151f89524339fef9f7fbc8328ffa0eb385e53ca57d5273f6"
+
+[[files]]
+file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/vi_vn.json"
+hash = "e353870c54a5876db06d7d65f10424b528f0fb95d436c02683be5641c931bfc9"
+
+[[files]]
+file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/zh_cn.json"
+hash = "1565ef7d04cdca7e658838e761fe1a9bf32cbbbdb0e3fb780aaa9f0fcd4d2486"
+
+[[files]]
+file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/zh_tw.json"
+hash = "cfb038a8583eeb5996fed030c80791cdfc960838075746b7288932b921a925e5"
+
+[[files]]
+file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/zlm_arab.json"
+hash = "7fff33a34f353a359dffb40c742e3b7091e479f158383a18700704ac41d17f8e"
+
+[[files]]
+file = "config/modpack_defaults/config/crash_assistant/scripts/log_analysis/blame-mods.jexl"
+hash = "3ffff5002db61b42007c666785728c675e926079aaae41e650c8c8cc1294c3b3"
+
+[[files]]
+file = "config/modpack_defaults/config/cwb.json"
+hash = "54be6316220b47d38e6cfcc4cc24da98e635fbe3ac9127bd30281ce7fa8cb686"
+
+[[files]]
+file = "config/modpack_defaults/config/debugify.json"
+hash = "80297e40e6a26d43bde0fdc33cbc409c138fb83ccdf0dc0f65a40c6c088cdeec"
+
+[[files]]
+file = "config/modpack_defaults/config/dynamic_fps.json"
+hash = "f773c03c1cce5797e4d4698939ba8a06f421101a0403b8e018c3f3d86e752a45"
+
+[[files]]
+file = "config/modpack_defaults/config/entity_texture_features.json"
+hash = "6a3760d2b7828efc524976294cc6fd17f16bdda9d9827bd55f8fcd58ce724355"
+
+[[files]]
+file = "config/modpack_defaults/config/fabric_loader_dependencies.json"
+hash = "10fec66e0b21f34372e03dc96a359498b6ac9fd6968f18007638d60c43b38a95"
+
+[[files]]
+file = "config/modpack_defaults/config/fastquit.toml"
+hash = "17225e085e6759210cec7e829e00c8c90f9c5d38714835cb5da9c98398842f7d"
+
+[[files]]
+file = "config/modpack_defaults/config/iris.properties"
+hash = "3f5878535aacbfea79ae6da2f9142963f5662af3141692f0ba945767c9096ce5"
+
+[[files]]
+file = "config/modpack_defaults/config/isxander-main-menu-credits.json"
+hash = "7164fb4c15320af1dd7ef5dc5bfc08c0948596fe64b2231696132d96f811326f"
+
+[[files]]
+file = "config/modpack_defaults/config/lambdynlights.toml"
+hash = "326ec0c840e65aedf5c6048ea6016d551be38cf23f692949e105a4a388ad8be7"
+
+[[files]]
+file = "config/modpack_defaults/config/midnightlib.json"
+hash = "57b848fb6d7c03b6124297de49b1e4cb169e74db042c74aecf79f035ae2f3980"
+
+[[files]]
+file = "config/modpack_defaults/config/modernfix-mixins.properties"
+hash = "d4a891a0843b77e3df10174e2377c790dc9908f9379b2dd2e3e0790e4344a265"
+
+[[files]]
+file = "config/modpack_defaults/config/modmenu.json"
+hash = "3f49d42a9970f250951d5610c6fcb860a181a426bd6cb4548bb75fe71de935ad"
+
+[[files]]
+file = "config/modpack_defaults/config/moreculling.toml"
+hash = "0aa6fc5bdb5d4276425b4885c3878403fa47cc5ed84a62a12ca7b93d873b64d6"
+
+[[files]]
+file = "config/modpack_defaults/config/reeses_sodium_options.json"
+hash = "6dbf38d3c870c6f03539f7ea8150833b41f89a6ca5b86bcd3ff0ef19d881fc83"
+
+[[files]]
+file = "config/modpack_defaults/config/renice-shot.properties"
+hash = "f5ff731194f66727bfeb75a28a70104fc4687cbc84b69e60c94fe1b7d901f453"
+
+[[files]]
+file = "config/modpack_defaults/config/rrls.toml"
+hash = "3630be880dc7f037238b7e6347201d4f716ffc7e16db0a1498ef2f775cf8f5be"
+
+[[files]]
+file = "config/modpack_defaults/config/sodium-extra-options.json"
+hash = "cb0a666a09b7274b20f1266e5b47df5900625acdfb3b213a2d5ea82804cbc07f"
+
+[[files]]
+file = "config/modpack_defaults/config/sodium-shadowy-path-blocks-options.json"
+hash = "4773ede8076bdbcfb6b8ea3de058a56120aa7438ee6b25de297c10aa8f5ce393"
+
+[[files]]
+file = "config/modpack_defaults/debug-profile.json"
+hash = "902b29e5f2044fa0011ac76281c700b52d83f1b5db6b605b8f702c8a99a55a2b"
+
+[[files]]
+file = "config/modpack_defaults/options.txt"
+hash = "bf066d869d460eef6cb6d0a725b50280c5398f7f4cb5c98b76c5214e57a57bdd"
+
+[[files]]
+file = "debug-profile.json"
+hash = "fe08f72c0cae2c8a9b49e5bf56afb808e0430ca7f70a3e3af58e107d95051b21"
+
+[[files]]
+file = "mods/3dskinlayers.pw.toml"
+hash = "61c75c291be63f18430564acd8271c4aa26b7d5d0c59711e6f0c98f58eeac93b"
+metafile = true
+
+[[files]]
+file = "mods/ambientsounds.pw.toml"
+hash = "c32a22f9be82e15491a9802a18155ced2fcc46f6869a87c5c0b65334d36e3e10"
+metafile = true
+
+[[files]]
+file = "mods/animaticarefabricated.pw.toml"
+hash = "3f69f506f4a0c9a3e7234615bcbaff52ce7e04b333b4fe98812166cf7ddce7d0"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "8902502ed54938b8b7cbbb920897d9d2e60f980e1a03f052d66a1cbdae9762ea"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "c896a593faa405944bb80afc5aa836197769292890eac01895301a438f95da0c"
+metafile = true
+
+[[files]]
+file = "mods/better-biome-blend.pw.toml"
+hash = "945c64367f65919950009c5d63d3ccff21e83ec15c191d7fc9bbf93e4f84d27f"
+metafile = true
+
+[[files]]
+file = "mods/better-block-entities.pw.toml"
+hash = "0706786011b78e96d20f13bdc184cc13fc9b3fa9a0b73ae4bb9a5e7388388e0d"
+metafile = true
+
+[[files]]
+file = "mods/better-mount-hud.pw.toml"
+hash = "0c9eae3859909e1cfbc1f7e70806fa39dc06067bec4e1b83351ef2d53d440549"
+metafile = true
+
+[[files]]
+file = "mods/bettergrassify.pw.toml"
+hash = "688e1ef1d4398d2a961956f31f9fc94aab5a5c6f33e89d483f326b64f98016b4"
+metafile = true
+
+[[files]]
+file = "mods/boat-item-view.pw.toml"
+hash = "0d8fcc1215cb721a44f27f2378ac345ff367f305d6f7b942a266c8ccd681ec1b"
+metafile = true
+
+[[files]]
+file = "mods/busybodies-fabric-26.3-0.2.1.jar"
+hash = "f740fc0fdf9cb363dbf46663742fa8c12406cb292c8c57778b3377067c283fa1"
+
+[[files]]
+file = "mods/cape-provider.pw.toml"
+hash = "4cdf8364ea64938fc3ade16b8c26d12788cac88a12abe806fb58230308d8246e"
+metafile = true
+
+[[files]]
+file = "mods/chat-heads.pw.toml"
+hash = "4f24e920010a4bfeb71e16736f9b80990180be35f0bbcec77429df3081480383"
+metafile = true
+
+[[files]]
+file = "mods/chefs-delight.pw.toml"
+hash = "d6a514f3dda7fa83e87f0fb3b06ca26fdbf39f802f1d0bbc839eabd9c0223ca3"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "2b9727522c90a979eb9671ad7c5421443d91391b0697d1772146e6bfa19cb3c1"
+metafile = true
+
+[[files]]
+file = "mods/configmanager.pw.toml"
+hash = "1518ac5296147e62649d9bddcc8b04f7f0ac5eabf07645d5b4a71ab136d26be8"
+metafile = true
+
+[[files]]
+file = "mods/continuity.pw.toml"
+hash = "54d1a0281aa5f374a24c6defcb4421549746c3d4ea0990649e2b903297b40cc5"
+metafile = true
+
+[[files]]
+file = "mods/controlling.pw.toml"
+hash = "4d09817016600f12ac0c7a09413479b3a3c5e285ae7bb2f379667837a79f9261"
+metafile = true
+
+[[files]]
+file = "mods/crash-assistant.pw.toml"
+hash = "3e7eac960dffb077ba5760f6dfb7711d4c9c3b8ca56925b1e43f2b4743fba2a8"
+metafile = true
+
+[[files]]
+file = "mods/creativecore.pw.toml"
+hash = "08615fbd452fc870a2964660bbec78bf5934daae8c25415c711aa31070993128"
+metafile = true
+
+[[files]]
+file = "mods/cubes-without-borders.pw.toml"
+hash = "8737b691f5da2c80dd84d1a28a64cecffadb02b048370ffb025f6099b8199fcf"
+metafile = true
+
+[[files]]
+file = "mods/debugify.pw.toml"
+hash = "bbc43c6d7c0d7afff3d9941d82e58ebae91a222996a8ba46b73ee376a1aacd47"
+metafile = true
+
+[[files]]
+file = "mods/delight-lib.pw.toml"
+hash = "ad8420bb816211c3287fc92b499aee4c2e7f64d897f206eb5082e2e03c774ef3"
+metafile = true
+
+[[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "8cfd619edd7190fdd7f048bc7815193699d0583857f988e421b8e7816167ad25"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "260d6165d13c920dc5dff07c48cdf2601ba22368c83ee6930f7dce30bafb5ab9"
+metafile = true
+
+[[files]]
+file = "mods/e4mc.pw.toml"
+hash = "7716106755a1604c406a1fe249686137dcd28c728b5ad30034fef890cf0d5985"
+metafile = true
+
+[[files]]
+file = "mods/enchanted-fishing-line.pw.toml"
+hash = "d6b59206d8a2fa972d379025aa0200e9ee4923905a7fbe84fc41d83dcbc44aa4"
+metafile = true
+
+[[files]]
+file = "mods/enchantment-descriptions.pw.toml"
+hash = "26b343b8e2d239d1a892e71b3054b470a83769970ca6e5b5547789be6fc201d1"
+metafile = true
+
+[[files]]
+file = "mods/entity-model-features.pw.toml"
+hash = "60db883add5b37e54aa52cc4aab98d00a368f03ff250b6439cb26e3b27e27e32"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "0c7fe46582bec01945778a46e4b14e3cf391c2daf892844d9a41ce4c3cdadf6b"
+metafile = true
+
+[[files]]
+file = "mods/entitytexturefeatures.pw.toml"
+hash = "44fe1a460f36af9edd6b8980168850489e3e35665280d3f3694b7ed331cfc48a"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "fb72a70cb53c63f1da4520c25c8a7d806cc1c733e827016615623b65d751852d"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "d2a01274b083c1e3c7d9cf6f5700860b0db08bdf6e3f5e66ef5515783e72826f"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight-refabricated.pw.toml"
+hash = "83d0d1229c788289de59ba2ab1eba66b71d57787d057209e84dfdff80b3a177d"
+metafile = true
+
+[[files]]
+file = "mods/fastquit.pw.toml"
+hash = "20a477c70f51e385135998912082505ecaf2895de9c9ed353a7096846b13cd75"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "92fb8270da9570494e677d801f1c0466531121ecaaa563dcdf6cca2e3c96371e"
+metafile = true
+
+[[files]]
+file = "mods/forge-config-api-port.pw.toml"
+hash = "e785955ff009c7ebffd4c01d6533a150693cb69d2bd311b8abd9c51c1cfc21dc"
+metafile = true
+
+[[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "2dea7c25ac5cf8561d4f3106c19b57a736c3ccb3de852e3f3c2330a81221c5d2"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "b54f7ec36da936abc07d3d29a3da44ba10d29c0c5a9276e7cfe3d640b1d2f830"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "dd0b06171dfc84180f1e5364447f85b4cb121e2fd9b77d55b2b1aa414d6bb12a"
+metafile = true
+
+[[files]]
+file = "mods/ixeris.pw.toml"
+hash = "da8b16a4e5ee7b361786ad702135160a0573399eb4065be4793e5301c6442151"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "1056b3e957b0c8c3a7e4137529eb6c91e42621c1a1f45b74465188be25bcc32d"
+metafile = true
+
+[[files]]
+file = "mods/laid-to-rest.pw.toml"
+hash = "232e4b45177a43261d62f1fd265ae47d3a0acb883fb9f434addc0983dac81d44"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "d7162ac81b94565aec4c63f22531f8f825ca4bfb74e8ec4085674072a8d858f9"
+metafile = true
+
+[[files]]
+file = "mods/language-reload.pw.toml"
+hash = "434e9bfeee767101e1f46050aa93b9bdc2039be022594f8d6ce347dcb1f9a335"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "50b0dbd9156c7995fd3e401913285aa2dc3cc4f82aee2b8f0a1bb15f0f05692f"
+metafile = true
+
+[[files]]
+file = "mods/main-menu-credits.pw.toml"
+hash = "60d5334ce0ba27985acf5071d4fa0c1773c7c214c00a127e6803b20fa6014752"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "79d6e0fbd8bfd115c20cb01b9174bd6953f31c27531e5d926ae6856bfc989e01"
+metafile = true
+
+[[files]]
+file = "mods/mixintrace-reborn.pw.toml"
+hash = "eeb60b2a766270e2108d539b8aaaf16f78486ba5843f39b61e4d0cafc67a5f79"
+metafile = true
+
+[[files]]
+file = "mods/modernfix-mvus.pw.toml"
+hash = "fa2b2f3dc1bf7bcb04b9ad1268b69ec72c9810d2680f70d775963eab2c379b55"
+metafile = true
+
+[[files]]
+file = "mods/modernnetworking.pw.toml"
+hash = "a77419c49be0ebcd045ddd8f07b50618999315030a814ecb98f2f6ca6d17cadd"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "0d7e0b79cef8607cde389df83813ab4d430ee255ea89024af190036531e3c0c1"
+metafile = true
+
+[[files]]
+file = "mods/more-delight.pw.toml"
+hash = "427d3dc907c6afdba0daf632cb11e074c1f0a1038e14a05c111f1e6e554a676d"
+metafile = true
+
+[[files]]
+file = "mods/morechathistory.pw.toml"
+hash = "796f6b9fdffe774c668a69687e770e52bb85a182b9181c30af9c094bde151438"
+metafile = true
+
+[[files]]
+file = "mods/moreculling.pw.toml"
+hash = "23da285d556a6a65adce57290dbb889c90b8dbd753e65f486801fc2176eab729"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "bc12b3f3878f76a1ca3c5b976616088df961f115a0cc575d61206e3e3d0e84fa"
+metafile = true
+
+[[files]]
+file = "mods/mru.pw.toml"
+hash = "992b28437107d2a10290da8ec9f8595ad3ffb30a1a37361b7f87d72deaa3b82e"
+metafile = true
+
+[[files]]
+file = "mods/no-chat-delay.pw.toml"
+hash = "cffea5f5baf82d6cb6f17e69122ec980d5d152aa409aaa40ce7f6531fe6ab47d"
+metafile = true
+
+[[files]]
+file = "mods/no-chat-reports.pw.toml"
+hash = "fbd351560b5a8aa1f13dccc33765d5324a76955fc1f233c07b7b6eecc923291e"
+metafile = true
+
+[[files]]
+file = "mods/no-chat-restrictions.pw.toml"
+hash = "f950c9fbc66a9c94862d84cb93f676e16144ac238e3096f3f601816f741fb719"
+metafile = true
+
+[[files]]
+file = "mods/not-enough-animations.pw.toml"
+hash = "b8a783ed053ffdc458353e6b6f6306bea5dd8dcd6ff84e7f3c152c77f6a8c4f4"
+metafile = true
+
+[[files]]
+file = "mods/optigui.pw.toml"
+hash = "8e1f65d1fc7e80b237efc08b5e59ab176f1a5890e21c8ff770202fef40fe712c"
+metafile = true
+
+[[files]]
+file = "mods/paginatedadvancements.pw.toml"
+hash = "cdd1cf15b0f5ccd11dc4c167a8187f9ce57b5b1ad281ddfb46140bc654f49ed1"
+metafile = true
+
+[[files]]
+file = "mods/particle-core.pw.toml"
+hash = "5eb6c69921eaca5d8ad6cbf9f11960f6f45a89177599d5eb34d299137063defb"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "b3604e51fe5be01cdb1e530c489da335ca0c564d3a1d4cbd94449e98aab4de16"
+metafile = true
+
+[[files]]
+file = "mods/polytone.pw.toml"
+hash = "42200b12c1fc33394c658da920ccd7b0ae50421aa0ec98e8b3da1c2ba5a021a5"
+metafile = true
+
+[[files]]
+file = "mods/presence-footsteps.pw.toml"
+hash = "46037834dfb1d91d10c8c7a2021482bb4b020299bfb47f702b02ac1846881506"
+metafile = true
+
+[[files]]
+file = "mods/prickle.pw.toml"
+hash = "060180688ac4db04e08118198db802e12e86754ac4987dce729abf7f465a5afe"
+metafile = true
+
+[[files]]
+file = "mods/puzzle.pw.toml"
+hash = "6fbee81be4e7439753ac265f83ad06929f060308de11c90813ace7729e6f2086"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "988b5b60247dbb31d491ed380c43da3cf95082c71f68aa376d5b8d247f44dbdc"
+metafile = true
+
+[[files]]
+file = "mods/renice-shot.pw.toml"
+hash = "7063201af5878be1cf43ce2d61e6bb18ad429a216f49088aad2fd74ee4fcca71"
+metafile = true
+
+[[files]]
+file = "mods/rrls.pw.toml"
+hash = "415367f1dc156364e876a4ba0cbdf2f4c8bde1d96125b8330610b71def76d7e1"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "79e31b74e923fa45297aa462910cc90ba43c57e17d309ae4ac068d65799370be"
+metafile = true
+
+[[files]]
+file = "mods/shogi.pw.toml"
+hash = "f83197589010db807c4cc76205212e3563df4e90c57f84d5a8d7bbd9517b094a"
+metafile = true
+
+[[files]]
+file = "mods/shulkerboxtooltip.pw.toml"
+hash = "e61063076bc69e1a32829ae99c502049c95dd8b55b50d6de906eda2fd87e8c0b"
+metafile = true
+
+[[files]]
+file = "mods/skyboxify.pw.toml"
+hash = "1819957588d889cb1064138dcf9da56c42f35872808777b772758bc2757950a6"
+metafile = true
+
+[[files]]
+file = "mods/smooth-boot.pw.toml"
+hash = "b1b93a14286816dba3c43995dfbbd2665a046cb9c8d0fd61571b7be97d461335"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "37389d5327e34eb334f0a045230a8330ffc539d8e1e81ab6fb531fa086271b7a"
+metafile = true
+
+[[files]]
+file = "mods/sodium-shadowy-path-blocks.pw.toml"
+hash = "66dd88ce3dd798aff5b2904f7baeb6e99b0d6b69a0e0751f8241a9ed73d70098"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "aba3247cd77bd2f0fd40dd3c51ed1172824f8bb20c66358c882b9dc8959da897"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "455c5ec7c65a8efaa5b34e1bb4f8e646ac6364bd736330ec0e917cae2afc3ff3"
+metafile = true
+
+[[files]]
+file = "mods/sound.pw.toml"
+hash = "6db4ec94ae79511c6f9fa9b49cbb64a80fb7f5517debf8f3e9e522feccc9ea11"
+metafile = true
+
+[[files]]
+file = "mods/talk-balloons.pw.toml"
+hash = "5a9576bac6cbf7989cf6f2f5d6c664a58a714eccb9b767df1ce2829bf2e488b8"
+metafile = true
+
+[[files]]
+file = "mods/talkbubbles.pw.toml"
+hash = "e406571ad2d26a2c40d9e7b61452d76b71837da2cec2eb9e1211c8dcf51c58c7"
+metafile = true
+
+[[files]]
+file = "mods/travelersbackpack.pw.toml"
+hash = "69225d5e3e3dece501f9bcd3d110abce9d318ee5f9e3a2bb35cc127267219ae9"
+metafile = true
+
+[[files]]
+file = "mods/ukulib.pw.toml"
+hash = "fd4c61a6706958e627c728ace64ad3ec7dab49d01c28c09a9badaf5811389ea8"
+metafile = true
+
+[[files]]
+file = "mods/ukus-armor-hud.pw.toml"
+hash = "fe05994972c22ce5bf3dee550b4e947233970e9c2c5ff34709ddbca0a819e726"
+metafile = true
+
+[[files]]
+file = "mods/waystones.pw.toml"
+hash = "05297fc204f7fa7dbebdfe042af1aa2591e52a53fb15011b3fe07d89342d6d45"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "7f645b8dfef271227202d64370ced5dbd1a6578a19299b355faf106331753b9d"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "3f437e977473893b3730ff43e41854ee82c88307e1d9229cb4f232f84159eb47"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "8e6a7022384c35cc3f051c8d6886388548a4924f75c068e5270ef6ae113af529"
+metafile = true
+
+[[files]]
+file = "mods/zoomify.pw.toml"
+hash = "c0c07463e18d84b6a830b5788fb8019fbd483fb50e60600251d2e38cdac8185b"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Chat Reporting Helper.zip"
+hash = "11c6e2fb728cd269eadfb5663b28de8d9849e633de7792ea1d44e870782ba6a8"
+
+[[files]]
+file = "resourcepacks/Mod Menu Helper.zip"
+hash = "18aa6d7b2934580784aa70cb14087e2c6d7d64c93cccbb1af5c715370b67ed18"
+
+[[files]]
+file = "resourcepacks/SodiumTranslations.zip"
+hash = "fd096143ccf0be480ec4b65885c6bd45d9a64f0bd70ae0f00644c946c861782f"
+
+[[files]]
+file = "resourcepacks/fancy-crops.pw.toml"
+hash = "d4739aad388d16117ccf1f810f6d18db1eb2c6af8bdfe9fe9a51c7927f797205"
+metafile = true
+
+[[files]]
+file = "servers.dat"
+hash = "2a06f64c09f43cb20a66e7c2543418b05d543f15a0d61fb7e77e92e8017be6b8"
+preserve = true
+
+[[files]]
+file = "shaderpacks/bliss-shader.pw.toml"
+hash = "0b403728ac4c2030fdaf7bc82cb3e41b2860edc50175a9d82a88a34c5c80bb19"
+metafile = true
+
+[[files]]
+file = "shaderpacks/bsl-shaders.pw.toml"
+hash = "ea6bac1da9cf6afb1b7fdc35cba32e95e35b98ed9e1eb6d8d5cb500487b9fcf5"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "3e2b4847913e7279c8f904594c53ebb01d220fa456b32d296e5d5656abe590fd"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+hash = "0b5ec3bd059269f50d27c8c21eac5d067f9b108cc0aae2e56c1dc8fc428650e3"
+metafile = true
+
+[[files]]
+file = "shaderpacks/i-like-vanilla.pw.toml"
+hash = "da62b31c468080646c35aedb8f5fc295a39a6eb0c301ad233d6022ba99163c39"
+metafile = true

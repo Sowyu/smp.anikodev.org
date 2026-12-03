@@ -1,0 +1,13 @@
+name = "No Chat Delay"
+filename = 'no-chat-delay-1.1.3+fabric_26.3.jar'
+side = 'client'
+
+[download]
+url = 'https://cdn.modrinth.com/data/6tt8ZcjC/versions/G0qnGmoJ/no-chat-delay-1.1.3%2Bfabric_26.3.jar'
+hash-format = 'sha512'
+hash = '14cc12b67630a610e5630c89b4743b5fb6bbc9f0e51f0df544a8d5002051d7c134fa7919ef2367fd0ae6c6d68e2b6b54a9ddabd7173d91a6d17832f65a9c2381'
+
+[update]
+[update.modrinth]
+mod-id = '6tt8ZcjC'
+version = 'G0qnGmoJ'

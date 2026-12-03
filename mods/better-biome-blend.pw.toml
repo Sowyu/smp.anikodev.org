@@ -1,0 +1,13 @@
+name = "Better Biome Blend"
+filename = 'betterbiomeblend-fabric-26.3-1.4.1.jar'
+side = 'client'
+
+[download]
+url = 'https://cdn.modrinth.com/data/Rs6c7WyL/versions/EbTgeX91/betterbiomeblend-fabric-26.3-1.4.1.jar'
+hash-format = 'sha512'
+hash = '0259054024819fce22ffd7ea3b3b6bbe3be36c07b01c9252760b00d6aa437997b9213daa479e59c6f8e1eaac1fddf067dc6b1517a644c4a07b30376fb53d2746'
+
+[update]
+[update.modrinth]
+mod-id = 'Rs6c7WyL'
+version = 'EbTgeX91'

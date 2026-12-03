@@ -1,0 +1,13 @@
+name = "Enchanted Fishing Line"
+filename = 'enchanted_fishing_line-1.1.1-fabric-26.3.jar'
+side = 'client'
+
+[download]
+url = 'https://cdn.modrinth.com/data/FtXZNeim/versions/uNEfZcEU/enchanted_fishing_line-1.1.1-fabric-26.3.jar'
+hash-format = 'sha512'
+hash = '4b5d6c1ca7d0f81546cddc020707cb55949655d5f1b9cd90e0dcccee5fab22188df7af1cf9e3532ad03caab743239e05345b5dffbaf51139c5663fae47a4a8dd'
+
+[update]
+[update.modrinth]
+mod-id = 'FtXZNeim'
+version = 'uNEfZcEU'
