@@ -1,18 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "assets/Luciaa.woff2"
-hash = "59a4bb9f5f44881a7979a933a202abb6b95a3ade783a458b37806ef71f293e7e"
-
-[[files]]
-file = "assets/geist-latin-wght-normal.woff2"
-hash = "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1"
-
-[[files]]
-file = "assets/icon.png"
-hash = "0e4cb3bcb034da4baa6e07a81bdd3cbac0ab9962db9d23f57fa675d4985cbd1f"
-
-[[files]]
 file = "config/crash_assistant/config.toml"
 hash = "1b978f774e6c700d7ff517b23d75c523aa3d9f9b05538a455c419aa3b32d660f"
 
@@ -773,19 +761,3 @@ metafile = true
 file = "shaderpacks/i-like-vanilla.pw.toml"
 hash = "da62b31c468080646c35aedb8f5fc295a39a6eb0c301ad233d6022ba99163c39"
 metafile = true
-
-[[files]]
-file = "shots/accounts.png"
-hash = "946c18bd8a0937efaa08a9a28179a53062d32ba4aaf1a1e130ab26ba54fbe207"
-
-[[files]]
-file = "shots/add-instance.png"
-hash = "c67dd4e8497510cb746874d56d70eef4fba05431c0077ec50122dbbd751151ab"
-
-[[files]]
-file = "shots/import.png"
-hash = "1f7d1c8b1a96e759b6aea2c62fc1481b28c26dce9e0236495784bc10204ad512"
-
-[[files]]
-file = "shots/launch.png"
-hash = "269b4eed1e7491b54afbfa0b77c1a21932c07c1bb7e3fb82202fe5a82e0ae3c7"
