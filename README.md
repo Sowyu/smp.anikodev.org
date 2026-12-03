@@ -1,6 +1,6 @@
-# anikodev SMP pack
+# aniikoSMP pack
 
-Packwiz modpack for mc.anikodev.org (Minecraft 26.3, Fabric 0.20.1). Served at https://smp.anikodev.org/pack.toml. Friends import `anikodev-SMP.zip` into Prism once, and Prism runs packwiz-installer before every launch to pull changes.
+Packwiz modpack for mc.anikodev.org (Minecraft 26.3, Fabric 0.20.1). Served at https://smp.anikodev.org/pack.toml. Friends import `aniikoSMP.zip` into Prism once, and Prism runs packwiz-installer before every launch to pull changes.
 
 ## Changing the pack
 
