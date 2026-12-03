@@ -315,11 +315,6 @@ hash = "2dea7c25ac5cf8561d4f3106c19b57a736c3ccb3de852e3f3c2330a81221c5d2"
 metafile = true
 
 [[files]]
-file = "mods/grassier-grass.pw.toml"
-hash = "2d61f332a2aae5c73bc0ed75ee74227882489ea6bf524cc5e2f5dc3b394f5c3d"
-metafile = true
-
-[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "b54f7ec36da936abc07d3d29a3da44ba10d29c0c5a9276e7cfe3d640b1d2f830"
 metafile = true
@@ -612,11 +607,6 @@ metafile = true
 [[files]]
 file = "resourcepacks/fancy-crops.pw.toml"
 hash = "d4739aad388d16117ccf1f810f6d18db1eb2c6af8bdfe9fe9a51c7927f797205"
-metafile = true
-
-[[files]]
-file = "resourcepacks/saturated-grass.pw.toml"
-hash = "bece82e5259bccd9db7198fa4ad82ed280108442ba2591616ceaf30b7fea616b"
 metafile = true
 
 [[files]]
