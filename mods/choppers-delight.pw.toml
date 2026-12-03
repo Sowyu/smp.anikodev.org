@@ -1,0 +1,13 @@
+name = "Chopper's Delight"
+filename = "choppersdelight-fabric-26.3-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5Ngo9jUy/versions/WXuxgPlk/choppersdelight-fabric-26.3-1.2.1.jar"
+hash-format = "sha512"
+hash = "be4a2adb69c0c7c719252392ea1a2ae243adcd940b3b8b0401cf73464cc6c3f11848665fa3e3a8d1f941a48af964d80df6d13caee944cfbc41344508f68b5fc5"
+
+[update]
+[update.modrinth]
+mod-id = "5Ngo9jUy"
+version = "WXuxgPlk"

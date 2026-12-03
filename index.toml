@@ -289,6 +289,11 @@ hash = "8902502ed54938b8b7cbbb920897d9d2e60f980e1a03f052d66a1cbdae9762ea"
 metafile = true
 
 [[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "bbd30d0fa6d15e6bdd416eb787b9d9f08a0b2fa23564ccf8c7ae39f410a7b211"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "c896a593faa405944bb80afc5aa836197769292890eac01895301a438f95da0c"
 metafile = true
@@ -335,6 +340,11 @@ metafile = true
 [[files]]
 file = "mods/chefs-delight.pw.toml"
 hash = "d6a514f3dda7fa83e87f0fb3b06ca26fdbf39f802f1d0bbc839eabd9c0223ca3"
+metafile = true
+
+[[files]]
+file = "mods/choppers-delight.pw.toml"
+hash = "4db35f89f4619935511a521d328ec025ad0849a7ab07481c2a1647f51f6fab15"
 metafile = true
 
 [[files]]
