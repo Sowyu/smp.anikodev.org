@@ -629,6 +629,11 @@ hash = "05297fc204f7fa7dbebdfe042af1aa2591e52a53fb15011b3fe07d89342d6d45"
 metafile = true
 
 [[files]]
+file = "mods/windy.pw.toml"
+hash = "9785c00e8392b8c7f6dba02c91e0930782aa107be31d645b16d8b26509f68d71"
+metafile = true
+
+[[files]]
 file = "mods/xaeros-minimap.pw.toml"
 hash = "7f645b8dfef271227202d64370ced5dbd1a6578a19299b355faf106331753b9d"
 metafile = true
