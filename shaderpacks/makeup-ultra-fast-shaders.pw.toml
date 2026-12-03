@@ -1,0 +1,13 @@
+name = "MakeUp - Ultra Fast"
+filename = "MakeUp-UltraFast-9.6b.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/izsIPI7a/versions/lmC9ppNR/MakeUp-UltraFast-9.6b.zip"
+hash-format = "sha512"
+hash = "a44b5d1fc74d62aae61b91c76ee84d2213547586b79119ab84926b78e30cafd01ed7ded3451f478fd1634f2e7026e839b828a4eb197ccf4408f599d23dc2dce4"
+
+[update]
+[update.modrinth]
+mod-id = "izsIPI7a"
+version = "lmC9ppNR"

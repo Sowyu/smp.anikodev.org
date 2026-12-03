@@ -654,3 +654,8 @@ metafile = true
 file = "shaderpacks/i-like-vanilla.pw.toml"
 hash = "da62b31c468080646c35aedb8f5fc295a39a6eb0c301ad233d6022ba99163c39"
 metafile = true
+
+[[files]]
+file = "shaderpacks/makeup-ultra-fast-shaders.pw.toml"
+hash = "8060f21acc11714131339d8b1503cbfe4408785d902c276f693681c7b5d14e16"
+metafile = true
