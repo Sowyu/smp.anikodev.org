@@ -186,6 +186,11 @@ hash = "4cdf8364ea64938fc3ade16b8c26d12788cac88a12abe806fb58230308d8246e"
 metafile = true
 
 [[files]]
+file = "mods/carry-on.pw.toml"
+hash = "b165846ed7209536b2a76d4ed17efdb14df5cbff97aa963e8e6e41ea43ffeefd"
+metafile = true
+
+[[files]]
 file = "mods/chat-heads.pw.toml"
 hash = "4f24e920010a4bfeb71e16736f9b80990180be35f0bbcec77429df3081480383"
 metafile = true
