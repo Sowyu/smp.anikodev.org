@@ -405,11 +405,6 @@ hash = "71d85cb943aac79aba2f2aa2f7de7345049109a4404046b698e53d1afe4218a0"
 metafile = true
 
 [[files]]
-file = "mods/more-bed-variants.pw.toml"
-hash = "6efae98da5b3fcc77ff413da18245c818f176426618f06930c3b7d5590deb049"
-metafile = true
-
-[[files]]
 file = "mods/more-beehive-variants.pw.toml"
 hash = "1bd2328d274fdc7cd6b43f00ae7cbfbd4cc5c2041f3d267ed3d4ad448311d52b"
 metafile = true
