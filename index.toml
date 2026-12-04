@@ -181,11 +181,6 @@ hash = "0d8fcc1215cb721a44f27f2378ac345ff367f305d6f7b942a266c8ccd681ec1b"
 metafile = true
 
 [[files]]
-file = "mods/brewin-and-chewin-fly.pw.toml"
-hash = "6daae53577572fbd47bd413fe6027293cfc4882e151c7e61c12a37bfcca14714"
-metafile = true
-
-[[files]]
 file = "mods/busybodies-fabric-26.3-0.2.1.jar"
 hash = "f740fc0fdf9cb363dbf46663742fa8c12406cb292c8c57778b3377067c283fa1"
 
