@@ -261,6 +261,11 @@ hash = "7716106755a1604c406a1fe249686137dcd28c728b5ad30034fef890cf0d5985"
 metafile = true
 
 [[files]]
+file = "mods/easy-anvils.pw.toml"
+hash = "22bd4a9ea5ba34cd3022558cca06dd02c91259734a241d6c7553d59ec9302f3e"
+metafile = true
+
+[[files]]
 file = "mods/enchanted-fishing-line.pw.toml"
 hash = "d6b59206d8a2fa972d379025aa0200e9ee4923905a7fbe84fc41d83dcbc44aa4"
 metafile = true
