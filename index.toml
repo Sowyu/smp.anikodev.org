@@ -275,11 +275,6 @@ hash = "22bd4a9ea5ba34cd3022558cca06dd02c91259734a241d6c7553d59ec9302f3e"
 metafile = true
 
 [[files]]
-file = "mods/easy-magic.pw.toml"
-hash = "6d427fa49da43d059550de552c922502cecf09cd8c1cb83e1cb22135670be1bf"
-metafile = true
-
-[[files]]
 file = "mods/enchancement.pw.toml"
 hash = "b0d18c904febd22db6903d1e2d4718fc1015b4135fee02cfa7a730a64ca0d496"
 metafile = true
