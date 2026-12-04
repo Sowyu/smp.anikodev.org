@@ -374,6 +374,10 @@ hash = "1056b3e957b0c8c3a7e4137529eb6c91e42621c1a1f45b74465188be25bcc32d"
 metafile = true
 
 [[files]]
+file = "mods/ks-shields-26.3-aniiko.jar"
+hash = "fcffb81735db49b3e9f81c027c8b8e90c09fd189f240a202ff7e960df8d2040d"
+
+[[files]]
 file = "mods/laid-to-rest.pw.toml"
 hash = "232e4b45177a43261d62f1fd265ae47d3a0acb883fb9f434addc0983dac81d44"
 metafile = true
