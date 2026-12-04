@@ -320,6 +320,11 @@ hash = "2dea7c25ac5cf8561d4f3106c19b57a736c3ccb3de852e3f3c2330a81221c5d2"
 metafile = true
 
 [[files]]
+file = "mods/hardcore-revival.pw.toml"
+hash = "d4ace3de1ad9f070b1fb2de717578b6e45e85bb0cd5cdcc6bba9d4e18de9dee8"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "b54f7ec36da936abc07d3d29a3da44ba10d29c0c5a9276e7cfe3d640b1d2f830"
 metafile = true
