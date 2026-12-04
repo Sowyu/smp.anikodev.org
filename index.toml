@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/enchancement.json"
+hash = "6bb53c4fe89a633b8ce50c52f5eb3eba3924913f86bddafb34f62c0fc8311cf5"
+
+[[files]]
 file = "config/fabric_loader_dependencies.json"
 hash = "10fec66e0b21f34372e03dc96a359498b6ac9fd6968f18007638d60c43b38a95"
 
@@ -177,6 +181,11 @@ hash = "0d8fcc1215cb721a44f27f2378ac345ff367f305d6f7b942a266c8ccd681ec1b"
 metafile = true
 
 [[files]]
+file = "mods/brewin-and-chewin-fly.pw.toml"
+hash = "6daae53577572fbd47bd413fe6027293cfc4882e151c7e61c12a37bfcca14714"
+metafile = true
+
+[[files]]
 file = "mods/busybodies-fabric-26.3-0.2.1.jar"
 hash = "f740fc0fdf9cb363dbf46663742fa8c12406cb292c8c57778b3377067c283fa1"
 
@@ -271,6 +280,11 @@ hash = "6d427fa49da43d059550de552c922502cecf09cd8c1cb83e1cb22135670be1bf"
 metafile = true
 
 [[files]]
+file = "mods/enchancement.pw.toml"
+hash = "b0d18c904febd22db6903d1e2d4718fc1015b4135fee02cfa7a730a64ca0d496"
+metafile = true
+
+[[files]]
 file = "mods/enchanted-fishing-line.pw.toml"
 hash = "d6b59206d8a2fa972d379025aa0200e9ee4923905a7fbe84fc41d83dcbc44aa4"
 metafile = true
@@ -327,6 +341,11 @@ metafile = true
 [[files]]
 file = "mods/forge-config-api-port.pw.toml"
 hash = "e785955ff009c7ebffd4c01d6533a150693cb69d2bd311b8abd9c51c1cfc21dc"
+metafile = true
+
+[[files]]
+file = "mods/frozenlib.pw.toml"
+hash = "c0bb1e86d5df2eaf51aafaad819f808519aadd20438d651ecd0f5632e940ae6b"
 metafile = true
 
 [[files]]
@@ -564,6 +583,11 @@ hash = "e61063076bc69e1a32829ae99c502049c95dd8b55b50d6de906eda2fd87e8c0b"
 metafile = true
 
 [[files]]
+file = "mods/simple-copper-pipes.pw.toml"
+hash = "a9214afb29dfd629846898cedc8be404052ad983e4c2e50e9a93fdade432dbe8"
+metafile = true
+
+[[files]]
 file = "mods/skyboxify.pw.toml"
 hash = "1819957588d889cb1064138dcf9da56c42f35872808777b772758bc2757950a6"
 metafile = true
@@ -596,6 +620,16 @@ metafile = true
 [[files]]
 file = "mods/sound.pw.toml"
 hash = "6db4ec94ae79511c6f9fa9b49cbb64a80fb7f5517debf8f3e9e522feccc9ea11"
+metafile = true
+
+[[files]]
+file = "mods/stendhal.pw.toml"
+hash = "014562c4de307e487def050c129192bda480f3e80dc19c3f4aa5dc16649c6438"
+metafile = true
+
+[[files]]
+file = "mods/strawberrylib.pw.toml"
+hash = "b44c8e45eaa44129913928bbc0174ec5eb0f9ec10a918231dd8dfad1ab94e2da"
 metafile = true
 
 [[files]]
