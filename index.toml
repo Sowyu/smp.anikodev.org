@@ -151,6 +151,11 @@ hash = "8902502ed54938b8b7cbbb920897d9d2e60f980e1a03f052d66a1cbdae9762ea"
 metafile = true
 
 [[files]]
+file = "mods/audaki-cart-engine.pw.toml"
+hash = "7183f587a72430e958d9c5bee121c50e5f1ffceb5d16122103123db1a6b36f75"
+metafile = true
+
+[[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "bbd30d0fa6d15e6bdd416eb787b9d9f08a0b2fa23564ccf8c7ae39f410a7b211"
 metafile = true
