@@ -1,0 +1,11 @@
+{
+  "overlay": {
+    "overlayPosX": 0.5,
+    "overlayPosY": 1.0,
+    "overlayAnchorX": 0.5,
+    "overlayAnchorY": 0.0,
+    "alpha": 0.0,
+    "iconMode": "HIDE",
+    "animation": false
+  }
+}

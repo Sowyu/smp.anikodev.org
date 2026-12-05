@@ -13,6 +13,11 @@ file = "config/isxander-main-menu-credits.json"
 hash = "7164fb4c15320af1dd7ef5dc5bfc08c0948596fe64b2231696132d96f811326f"
 
 [[files]]
+file = "config/jade/jade.json"
+hash = "e591def394c69d5b7ab687c586d1e5d6e7898dabb7a637471160efac9f384b92"
+preserve = true
+
+[[files]]
 file = "config/modpack_defaults/config/BBEConfig.json"
 hash = "e5f2ee57e9f9c0bd81af26c1918ceee988b3d726014c411f439406dc0fe60ef1"
 
@@ -413,6 +418,11 @@ metafile = true
 [[files]]
 file = "mods/ixeris.pw.toml"
 hash = "da8b16a4e5ee7b361786ad702135160a0573399eb4065be4793e5301c6442151"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "6a9c2f3995f8bf6d9b5dc0f711f22665c3c0ad488b0f4f04cf423c6f1f305ba6"
 metafile = true
 
 [[files]]
