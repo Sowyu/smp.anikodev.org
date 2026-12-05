@@ -498,6 +498,11 @@ hash = "f950c9fbc66a9c94862d84cb93f676e16144ac238e3096f3f601816f741fb719"
 metafile = true
 
 [[files]]
+file = "mods/norecipebook.pw.toml"
+hash = "37ff47c95a9e50c170af5695044a6841645f3bf437b97521d1bc1cdb0e4814cf"
+metafile = true
+
+[[files]]
 file = "mods/not-enough-animations.pw.toml"
 hash = "b8a783ed053ffdc458353e6b6f6306bea5dd8dcd6ff84e7f3c152c77f6a8c4f4"
 metafile = true

@@ -1,0 +1,13 @@
+name = "NoRecipeBook"
+filename = "norecipebook-4.3+26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/TvL1V8O5/versions/dggkD7q4/norecipebook-4.3%2B26.3.jar"
+hash-format = "sha512"
+hash = "7f54a90a2adb66a03377d11d8aa13d916bfd60ad9b689a6fed772af198cbd1da7a4b04d95f6acd23c016f4cab7c0f5bb346f65fb3011a4eab01e320027d67a30"
+
+[update]
+[update.modrinth]
+mod-id = "TvL1V8O5"
+version = "dggkD7q4"
