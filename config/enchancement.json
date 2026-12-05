@@ -28,7 +28,7 @@
   "enchantmentLimit": 0,
   "disableDurability": "ENCHANTED",
   "enhanceMobs": true,
-  "rebalanceConsumables": true,
+  "rebalanceConsumables": false,
   "rebalanceEffects": true,
   "rebalanceEnchantments": true,
   "rebalanceEquipment": true,
