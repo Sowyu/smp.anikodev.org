@@ -518,6 +518,11 @@ hash = "5eb6c69921eaca5d8ad6cbf9f11960f6f45a89177599d5eb34d299137063defb"
 metafile = true
 
 [[files]]
+file = "mods/pickup-filter-dev-sebi.pw.toml"
+hash = "9302f465290ea90b614499216f49dfcb7c5126a95524bc0045a48d3aa5051b09"
+metafile = true
+
+[[files]]
 file = "mods/pinkquartz-1.1.0.jar"
 hash = "8064cb8d351b138523aa07a6ddb5ca8f8e8b9287cf147e6e899b62c03c4c5170"
 
@@ -644,6 +649,11 @@ metafile = true
 [[files]]
 file = "mods/tool-trims.pw.toml"
 hash = "bdd47ed786db77c069dea700d566f76c8b4b738d73eff751b6a581e8eac46648"
+metafile = true
+
+[[files]]
+file = "mods/trashslot.pw.toml"
+hash = "80d65cd53652413434eb6c036fcbde492adf8f929693997b0b1e424241d2b716"
 metafile = true
 
 [[files]]

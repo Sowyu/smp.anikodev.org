@@ -1,0 +1,13 @@
+name = "Pickup Filter"
+filename = "pickupfilter-2.0.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/whZIYBvg/versions/ptk3MFQC/pickupfilter-2.0.0.jar"
+hash-format = "sha512"
+hash = "6ed3277e7f3893ad0f822f17b7dd532e50136ce7a7264f20a457a0a21080170f0e8492cd3cc4f4515c3eed3b20d91d11580b58fff5b1f718e8846050828619c8"
+
+[update]
+[update.modrinth]
+mod-id = "whZIYBvg"
+version = "ptk3MFQC"
