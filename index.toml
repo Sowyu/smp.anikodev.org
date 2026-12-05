@@ -141,8 +141,8 @@ hash = "c32a22f9be82e15491a9802a18155ced2fcc46f6869a87c5c0b65334d36e3e10"
 metafile = true
 
 [[files]]
-file = "mods/aniikobrand-1.0.0.jar"
-hash = "83c6c75309201e688fed8a8d5ebc47aa20dfedd97f136f811c646df02f0c4049"
+file = "mods/aniikobrand-1.1.0.jar"
+hash = "1eceb644828c33787e03ab2b9d2654cfb77225e977cabead1d4c0aa3222ac566"
 
 [[files]]
 file = "mods/aniikoslimes-1.0.0.jar"
