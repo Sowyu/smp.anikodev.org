@@ -725,6 +725,10 @@ hash = "52f2715ca5d645d7f5e49850287cea06626c0c92a3464530f51d5d6d6e5f7f51"
 metafile = true
 
 [[files]]
+file = "mods/wacky-26.3-r1-aniiko.jar"
+hash = "5b878c3464db938d3f7ca9a08af6f38d1c2ccb284b37172710a71b01552bb623"
+
+[[files]]
 file = "mods/waystones.pw.toml"
 hash = "05297fc204f7fa7dbebdfe042af1aa2591e52a53fb15011b3fe07d89342d6d45"
 metafile = true
