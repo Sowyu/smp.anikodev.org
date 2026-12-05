@@ -1,0 +1,13 @@
+name = "Leaf Litter Recolor"
+filename = "Leaf_Litter_Recolor.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/q0e3x6pk/versions/mnGrDx1L/Leaf_Litter_Recolor.zip"
+hash-format = "sha512"
+hash = "b11beb401bba42428b74bcf29b79a27678f2a96c9dab0929de84e1f1ba3d7bdaef09cf944c032ffe4594c7e5b84236a57e8f1ddfc17af1902d6fb3a790ca14ab"
+
+[update]
+[update.modrinth]
+mod-id = "q0e3x6pk"
+version = "mnGrDx1L"

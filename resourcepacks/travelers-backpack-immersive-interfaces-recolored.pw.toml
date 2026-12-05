@@ -1,0 +1,13 @@
+name = "Immersive Interfaces - Traveler's Backpack / Recolored"
+filename = "§6Immersive§8_§6Interfaces§8_§6TravelerBackpack_Recolored§6.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/EwszSB9s/versions/sEun8IP0/%C2%A76Immersive%C2%A78_%C2%A76Interfaces%C2%A78_%C2%A76TravelerBackpack_Recolored%C2%A76.zip"
+hash-format = "sha512"
+hash = "d690e435b750596b30a7606c8a42badc0a8f013da747add1ed1b697c2a1f0794f68f037817baeef0079820b60523c790ee8300efcba3a812efb5cd8973848525"
+
+[update]
+[update.modrinth]
+mod-id = "EwszSB9s"
+version = "sEun8IP0"

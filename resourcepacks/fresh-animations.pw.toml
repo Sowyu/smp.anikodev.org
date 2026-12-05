@@ -1,6 +1,6 @@
 name = "Fresh Animations"
 filename = "FreshAnimations_v1.11.2_26.1+.zip"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/50dA9Sha/versions/xfE3qfr5/FreshAnimations_v1.11.2_26.1%2B.zip"
