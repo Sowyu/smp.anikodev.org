@@ -114,7 +114,7 @@ hash = "902b29e5f2044fa0011ac76281c700b52d83f1b5db6b605b8f702c8a99a55a2b"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "ce25267cc595e751db2e6dad5d63f9293bbdd68de564e0977133f491b26cf807"
+hash = "6d4b2c38098fd4ccedd3a725a9b4f1f05d8dc579744420b8b4e89d7d55fbd1c5"
 
 [[files]]
 file = "debug-profile.json"
@@ -716,8 +716,24 @@ file = "resourcepacks/Chat Reporting Helper.zip"
 hash = "11c6e2fb728cd269eadfb5663b28de8d9849e633de7792ea1d44e870782ba6a8"
 
 [[files]]
+file = "resourcepacks/Default-Dark-Mode-26.3-2026.9.0.zip"
+hash = "3a41d2ec737c6a284089a8d2f41c225b4cd954f5e62363e9d927a6cf8c919b84"
+
+[[files]]
 file = "resourcepacks/Mod Menu Helper.zip"
 hash = "18aa6d7b2934580784aa70cb14087e2c6d7d64c93cccbb1af5c715370b67ed18"
+
+[[files]]
+file = "resourcepacks/Os' Colorful Grasses (Tall).zip"
+hash = "94d0bd8ed5e2f18c528598557e23b38f63931df965ffc7bc0c33a76a6632cae0"
+
+[[files]]
+file = "resourcepacks/Recolourful Containers 3.1.4 (1.19.4+).zip"
+hash = "2a9a32f68bdaf825374f58e8b7cdc6bb1c7e378540ef558c7c5ccbcd0d4811d1"
+
+[[files]]
+file = "resourcepacks/Simple Grass Flowers v2.0.0.zip"
+hash = "26c23daae1ec0c4e71fdc9bee449d3e088137088d21543804228863d0fa7b2c2"
 
 [[files]]
 file = "resourcepacks/SodiumTranslations.zip"
