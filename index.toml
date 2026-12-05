@@ -117,6 +117,11 @@ file = "config/modpack_defaults/options.txt"
 hash = "5b8cd5c644722918834c300458d901ac0624ecfac67e16c2de5044e4fcbf95b6"
 
 [[files]]
+file = "config/weatherglass.properties"
+hash = "847dd84f660ef67bf14234a6f71fd75fb72f524eb284092830b4b6264750333a"
+preserve = true
+
+[[files]]
 file = "debug-profile.json"
 hash = "fe08f72c0cae2c8a9b49e5bf56afb808e0430ca7f70a3e3af58e107d95051b21"
 
@@ -222,6 +227,11 @@ metafile = true
 [[files]]
 file = "mods/choppers-delight.pw.toml"
 hash = "4db35f89f4619935511a521d328ec025ad0849a7ab07481c2a1647f51f6fab15"
+metafile = true
+
+[[files]]
+file = "mods/cirrus.pw.toml"
+hash = "a9ad0662c62046777e6047e99edd7dc6abdec597aa4ff4bb4c707b6ec6f67916"
 metafile = true
 
 [[files]]
@@ -731,6 +741,11 @@ hash = "5b878c3464db938d3f7ca9a08af6f38d1c2ccb284b37172710a71b01552bb623"
 [[files]]
 file = "mods/waystones.pw.toml"
 hash = "05297fc204f7fa7dbebdfe042af1aa2591e52a53fb15011b3fe07d89342d6d45"
+metafile = true
+
+[[files]]
+file = "mods/weather-glass.pw.toml"
+hash = "e5755389d77439f3ffa228f5eb399127756ee8d527074a3bfc6c4685197b242e"
 metafile = true
 
 [[files]]
