@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/enchancement.json"
-hash = "9ec5a557e9ac5edfb69473cdacde7e64d4725a06a399d987f3634221860671eb"
+hash = "e7c137798c8c5a987d21f4e9b3bce0f6fc87bd8f9ba4eb91a10ce534a0858340"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
