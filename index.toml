@@ -538,8 +538,8 @@ hash = "9302f465290ea90b614499216f49dfcb7c5126a95524bc0045a48d3aa5051b09"
 metafile = true
 
 [[files]]
-file = "mods/pinkquartz-1.1.0.jar"
-hash = "8064cb8d351b138523aa07a6ddb5ca8f8e8b9287cf147e6e899b62c03c4c5170"
+file = "mods/pinkquartz-1.2.0.jar"
+hash = "f7c1d27f9ed0cf039f2949d3ff3593b9c20026532c3362167117fe5ae03b9c78"
 
 [[files]]
 file = "mods/placeholder-api.pw.toml"
