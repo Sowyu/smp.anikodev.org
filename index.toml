@@ -488,6 +488,11 @@ hash = "992b28437107d2a10290da8ec9f8595ad3ffb30a1a37361b7f87d72deaa3b82e"
 metafile = true
 
 [[files]]
+file = "mods/nemos-inventory-sorting.pw.toml"
+hash = "b30322cd2831b016df9e401ff561417d492e985465612af95445256eefc67f73"
+metafile = true
+
+[[files]]
 file = "mods/no-chat-delay.pw.toml"
 hash = "cffea5f5baf82d6cb6f17e69122ec980d5d152aa409aaa40ce7f6531fe6ab47d"
 metafile = true
