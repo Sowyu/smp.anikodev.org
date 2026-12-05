@@ -304,6 +304,10 @@ hash = "b0d18c904febd22db6903d1e2d4718fc1015b4135fee02cfa7a730a64ca0d496"
 metafile = true
 
 [[files]]
+file = "mods/enchancementfix-1.0.0.jar"
+hash = "01c0e1da60d692c3faf57f67780d266fa30011e48c0addc3fcabe8710a05d35d"
+
+[[files]]
 file = "mods/enchanted-fishing-line.pw.toml"
 hash = "d6b59206d8a2fa972d379025aa0200e9ee4923905a7fbe84fc41d83dcbc44aa4"
 metafile = true
