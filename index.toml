@@ -725,6 +725,11 @@ hash = "52f2715ca5d645d7f5e49850287cea06626c0c92a3464530f51d5d6d6e5f7f51"
 metafile = true
 
 [[files]]
+file = "mods/wacky-weaponry.pw.toml"
+hash = "ace78fc861693138773940e7f378ae9670e11089ce24c8caadde34b7142f771d"
+metafile = true
+
+[[files]]
 file = "mods/waystones.pw.toml"
 hash = "05297fc204f7fa7dbebdfe042af1aa2591e52a53fb15011b3fe07d89342d6d45"
 metafile = true
