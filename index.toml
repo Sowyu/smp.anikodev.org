@@ -131,9 +131,8 @@ hash = "61c75c291be63f18430564acd8271c4aa26b7d5d0c59711e6f0c98f58eeac93b"
 metafile = true
 
 [[files]]
-file = "mods/accelerating-happy-ghasts.pw.toml"
-hash = "585f031b1f19f8faa4bf8af05719b31635b33f4b814c76ebbc82d55ee27a9d2a"
-metafile = true
+file = "mods/accelerating-happy-ghasts-0.0.1-26.3-aniiko.jar"
+hash = "e40633b4c3a5c36bdbbd3973206c05f5c53d289044266a345ae3a0b9f953475f"
 
 [[files]]
 file = "mods/ambientsounds.pw.toml"
