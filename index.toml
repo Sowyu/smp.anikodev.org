@@ -9,10 +9,6 @@ file = "config/fabric_loader_dependencies.json"
 hash = "10fec66e0b21f34372e03dc96a359498b6ac9fd6968f18007638d60c43b38a95"
 
 [[files]]
-file = "config/isxander-main-menu-credits.json"
-hash = "7164fb4c15320af1dd7ef5dc5bfc08c0948596fe64b2231696132d96f811326f"
-
-[[files]]
 file = "config/jade/jade.json"
 hash = "e591def394c69d5b7ab687c586d1e5d6e7898dabb7a637471160efac9f384b92"
 preserve = true
@@ -143,6 +139,10 @@ hash = "e40633b4c3a5c36bdbbd3973206c05f5c53d289044266a345ae3a0b9f953475f"
 file = "mods/ambientsounds.pw.toml"
 hash = "c32a22f9be82e15491a9802a18155ced2fcc46f6869a87c5c0b65334d36e3e10"
 metafile = true
+
+[[files]]
+file = "mods/aniikobrand-1.0.0.jar"
+hash = "83c6c75309201e688fed8a8d5ebc47aa20dfedd97f136f811c646df02f0c4049"
 
 [[files]]
 file = "mods/animal_feeding_trough.pw.toml"
@@ -457,11 +457,6 @@ metafile = true
 [[files]]
 file = "mods/lootr.pw.toml"
 hash = "c2150bef66c3ded85efadd0c0f9a1d496188104ae158510a845cac1b288cb84e"
-metafile = true
-
-[[files]]
-file = "mods/main-menu-credits.pw.toml"
-hash = "60d5334ce0ba27985acf5071d4fa0c1773c7c214c00a127e6803b20fa6014752"
 metafile = true
 
 [[files]]
