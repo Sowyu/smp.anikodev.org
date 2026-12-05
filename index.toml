@@ -114,7 +114,7 @@ hash = "902b29e5f2044fa0011ac76281c700b52d83f1b5db6b605b8f702c8a99a55a2b"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "6d4b2c38098fd4ccedd3a725a9b4f1f05d8dc579744420b8b4e89d7d55fbd1c5"
+hash = "5b8cd5c644722918834c300458d901ac0624ecfac67e16c2de5044e4fcbf95b6"
 
 [[files]]
 file = "debug-profile.json"
@@ -356,6 +356,11 @@ metafile = true
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "b54f7ec36da936abc07d3d29a3da44ba10d29c0c5a9276e7cfe3d640b1d2f830"
+metafile = true
+
+[[files]]
+file = "mods/invmove.pw.toml"
+hash = "894937d5cf06062986008de7137fedf692ddea4f017a7590dc819d90a61d7aba"
 metafile = true
 
 [[files]]
