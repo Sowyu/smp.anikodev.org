@@ -1,0 +1,13 @@
+name = "Fish 'N' Ships"
+filename = "fish_n_ships-fabric-26.3-1.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dBB5hLnG/versions/QUKY1uNZ/fish_n_ships-fabric-26.3-1.1.2.jar"
+hash-format = "sha512"
+hash = "96ad345c875071fa5121d274fe181fdb5e8a34b3c39744be9cec44ccfe798410b04fb9b119ad1a71a20ba7b450d914b4fc6c4b67de691a0a141fc1afe523dfe5"
+
+[update]
+[update.modrinth]
+mod-id = "dBB5hLnG"
+version = "QUKY1uNZ"

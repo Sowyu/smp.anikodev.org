@@ -334,6 +334,11 @@ hash = "92fb8270da9570494e677d801f1c0466531121ecaaa563dcdf6cca2e3c96371e"
 metafile = true
 
 [[files]]
+file = "mods/fish-n-ships.pw.toml"
+hash = "495873aafad01122cd5bac5c5911bce1299fb3eef74abad21481937c7ca7f106"
+metafile = true
+
+[[files]]
 file = "mods/forge-config-api-port.pw.toml"
 hash = "e785955ff009c7ebffd4c01d6533a150693cb69d2bd311b8abd9c51c1cfc21dc"
 metafile = true
@@ -349,8 +354,18 @@ hash = "2dea7c25ac5cf8561d4f3106c19b57a736c3ccb3de852e3f3c2330a81221c5d2"
 metafile = true
 
 [[files]]
+file = "mods/geckolib.pw.toml"
+hash = "96e6f76c367bf89cc570c0e95a16979806e4c3e24f135878b272e3ef43e00b37"
+metafile = true
+
+[[files]]
 file = "mods/hardcore-revival.pw.toml"
 hash = "d4ace3de1ad9f070b1fb2de717578b6e45e85bb0cd5cdcc6bba9d4e18de9dee8"
+metafile = true
+
+[[files]]
+file = "mods/hybrid-api.pw.toml"
+hash = "18cfa87f68bd00e1c9135d2732cea9b14e9d6300e4311b3a85bea279bc700e58"
 metafile = true
 
 [[files]]
