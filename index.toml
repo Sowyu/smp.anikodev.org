@@ -672,6 +672,11 @@ hash = "a9214afb29dfd629846898cedc8be404052ad983e4c2e50e9a93fdade432dbe8"
 metafile = true
 
 [[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "6865b44c30baa85a87c344ac9d3e0eb0135e90b26a90a6dc28bf79a363170cf9"
+metafile = true
+
+[[files]]
 file = "mods/skyboxify.pw.toml"
 hash = "1819957588d889cb1064138dcf9da56c42f35872808777b772758bc2757950a6"
 metafile = true
