@@ -136,6 +136,11 @@ file = "mods/accelerating-happy-ghasts-0.0.1-26.3-aniiko.jar"
 hash = "e40633b4c3a5c36bdbbd3973206c05f5c53d289044266a345ae3a0b9f953475f"
 
 [[files]]
+file = "mods/accurate-block-placement-reborn.pw.toml"
+hash = "218cc3a1000ae6a8749f937a31ff6cbc48191b29977da19a2a0bc548df0148ac"
+metafile = true
+
+[[files]]
 file = "mods/ambientsounds.pw.toml"
 hash = "c32a22f9be82e15491a9802a18155ced2fcc46f6869a87c5c0b65334d36e3e10"
 metafile = true
