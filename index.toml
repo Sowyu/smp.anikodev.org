@@ -162,6 +162,10 @@ file = "mods/aniikobrand-1.1.1.jar"
 hash = "beab5850eeab47cc9e0192c30f6706edd9775f55f3f4b72e16706232038fa699"
 
 [[files]]
+file = "mods/aniikolyricswall-1.0.0.jar"
+hash = "267adc46b0c85776d93e6d26f663c7630040bb10e533d757ed76eb4d657976ed"
+
+[[files]]
 file = "mods/aniikonowplaying-1.0.0.jar"
 hash = "e7ba623599e489f02a3de8aea43933f2f15fac3d41d2f0fd210482564bd5a118"
 
