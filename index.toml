@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/cameraoverhaul.toml"
+hash = "aa3fb3091ae475ff710b2c0cf5302c6a31a6e137d95bc920a4191b90f99f1e69"
+
+[[files]]
 file = "config/enchancement.json"
 hash = "e7c137798c8c5a987d21f4e9b3bce0f6fc87bd8f9ba4eb91a10ce534a0858340"
 
@@ -391,6 +395,11 @@ metafile = true
 [[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "92fb8270da9570494e677d801f1c0466531121ecaaa563dcdf6cca2e3c96371e"
+metafile = true
+
+[[files]]
+file = "mods/first-person-model.pw.toml"
+hash = "ad510531885c9c685ddf76ad3f4a329647eb31077e3a0374008cd5224874e189"
 metafile = true
 
 [[files]]
