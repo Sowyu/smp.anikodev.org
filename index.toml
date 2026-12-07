@@ -127,7 +127,7 @@ hash = "902b29e5f2044fa0011ac76281c700b52d83f1b5db6b605b8f702c8a99a55a2b"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "cfb2b58e01a7e9d00a31319c050c5d4b1b5a19d103d641328b31dafbec2e64ad"
+hash = "25f3c61cbf8dc1ff334cf583ba56d766579870ed5a9891c77ea8929a43d4414b"
 
 [[files]]
 file = "config/weatherglass.properties"
@@ -637,11 +637,6 @@ metafile = true
 [[files]]
 file = "mods/pickupsync-1.0.0.jar"
 hash = "2b6062c68548a031486a370b30574af421c7df89e0c3112ecf6d2aaa04612b55"
-
-[[files]]
-file = "mods/ping-wheel.pw.toml"
-hash = "6c5e84a22bd6aaee4f7bb99f31ea81905b366e54fb945f0463a2de6eb9f2ff5a"
-metafile = true
 
 [[files]]
 file = "mods/pinkquartz-1.3.0.jar"
