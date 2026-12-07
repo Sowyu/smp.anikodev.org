@@ -1,0 +1,13 @@
+name = "Physical Falling Trees"
+filename = "physical-falling-trees-3.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Lex0Jv5I/versions/tiQiJAXM/physical-falling-trees-3.0.0.jar"
+hash-format = "sha512"
+hash = "e37c5d95e751288d6c8ecb1d6afb614f14a1a7bbbcfac34faa8456e29115a9f64169b313cd70f4eac1e971334da4144bcbec9b2ebff3a5a0f38f64d5b824ae85"
+
+[update]
+[update.modrinth]
+mod-id = "Lex0Jv5I"
+version = "tiQiJAXM"
