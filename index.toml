@@ -119,7 +119,7 @@ hash = "902b29e5f2044fa0011ac76281c700b52d83f1b5db6b605b8f702c8a99a55a2b"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "cca0bd68b1f562eb9b50e1fea231a0a48f57f4b94b5ed884d33b7683b329f293"
+hash = "cfb2b58e01a7e9d00a31319c050c5d4b1b5a19d103d641328b31dafbec2e64ad"
 
 [[files]]
 file = "config/weatherglass.properties"
