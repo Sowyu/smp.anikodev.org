@@ -516,6 +516,11 @@ hash = "c2150bef66c3ded85efadd0c0f9a1d496188104ae158510a845cac1b288cb84e"
 metafile = true
 
 [[files]]
+file = "mods/lyrics.pw.toml"
+hash = "37a61a84d1ced456fc1358801c3b026aaa2c6b94fedf59ba0f666142ea6919e5"
+metafile = true
+
+[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "79d6e0fbd8bfd115c20cb01b9174bd6953f31c27531e5d926ae6856bfc989e01"
 metafile = true

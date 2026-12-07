@@ -1,0 +1,13 @@
+name = "Lyrics"
+filename = "lyricsplus-4.0.0+mc26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/osdgU9Kf/versions/SrTRvMc0/lyricsplus-4.0.0%2Bmc26.3.jar"
+hash-format = "sha512"
+hash = "b66390887f8032d20072938d30f672bfc357b7dbcfaac9f49db777ed0323f17322b3fec04e0af9e3a4cc1f04b1e72fe336670c00b64e5b7fb9153c66a1a6b1df"
+
+[update]
+[update.modrinth]
+mod-id = "osdgU9Kf"
+version = "SrTRvMc0"
