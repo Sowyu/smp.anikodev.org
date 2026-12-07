@@ -1,0 +1,6 @@
+{
+  "climbUpSpeed": 0.4,
+  "climbDownSpeed": -0.4,
+  "climbMode": "INPUT_FIRST",
+  "sneakStopsDescent": true
+}

@@ -58,6 +58,10 @@ file = "config/modpack_defaults/config/fabric_loader_dependencies.json"
 hash = "10fec66e0b21f34372e03dc96a359498b6ac9fd6968f18007638d60c43b38a95"
 
 [[files]]
+file = "config/modpack_defaults/config/fasterladderclimbing/client.json"
+hash = "f1772e29deacf83465cd07ad6e94d9d3bde33dc61c3419db53867038f0696a64"
+
+[[files]]
 file = "config/modpack_defaults/config/fastquit.toml"
 hash = "17225e085e6759210cec7e829e00c8c90f9c5d38714835cb5da9c98398842f7d"
 
@@ -166,6 +170,11 @@ metafile = true
 [[files]]
 file = "mods/appleskin.pw.toml"
 hash = "8902502ed54938b8b7cbbb920897d9d2e60f980e1a03f052d66a1cbdae9762ea"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "1a23a853305b3f85d9441b3825fe616a92a4b198b059550ff9c6655f48127cc8"
 metafile = true
 
 [[files]]
@@ -362,6 +371,11 @@ hash = "7dbe17f0d5a4ac0f59778fd8a1f90ee0de17e607f065a95aefa87116d708a4fa"
 [[files]]
 file = "mods/farmers-delight-refabricated.pw.toml"
 hash = "83d0d1229c788289de59ba2ab1eba66b71d57787d057209e84dfdff80b3a177d"
+metafile = true
+
+[[files]]
+file = "mods/fasterladderclimbing.pw.toml"
+hash = "a0559bd2d13a259e651b47b29f3f066e969e567d3d66d582817a6b7f33f94717"
 metafile = true
 
 [[files]]

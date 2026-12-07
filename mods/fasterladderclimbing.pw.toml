@@ -1,0 +1,13 @@
+name = "FasterLadderClimbing"
+filename = "fasterladderclimbing-fabric-26.3-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jAamHm5q/versions/np5OLTbR/fasterladderclimbing-fabric-26.3-1.2.0.jar"
+hash-format = "sha512"
+hash = "3a8525d124a379502b74be37a8d157014b432722c508adcdce4471594f935b06e54bb0ffe489f3ee61cb0f99bb557dce6b956905dd46719b924a6c6a67c45de0"
+
+[update]
+[update.modrinth]
+mod-id = "jAamHm5q"
+version = "np5OLTbR"
