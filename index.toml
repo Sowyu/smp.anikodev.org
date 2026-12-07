@@ -446,11 +446,6 @@ hash = "7aa5a008797153bd415dac066873facea16c978930585a6effbf39f14183c609"
 metafile = true
 
 [[files]]
-file = "mods/handson-vanilla.pw.toml"
-hash = "906de1bcfc8828a36b9abcb9726613bbc334d1051f1724438d8bd748d52ef1d6"
-metafile = true
-
-[[files]]
 file = "mods/hardcore-revival.pw.toml"
 hash = "d4ace3de1ad9f070b1fb2de717578b6e45e85bb0cd5cdcc6bba9d4e18de9dee8"
 metafile = true
@@ -814,6 +809,11 @@ metafile = true
 [[files]]
 file = "mods/village-taverns.pw.toml"
 hash = "60f83e63ba8a185f6b6aff944239901ca9e288c0867862f840d19cd387197401"
+metafile = true
+
+[[files]]
+file = "mods/visual-workbench.pw.toml"
+hash = "52f2715ca5d645d7f5e49850287cea06626c0c92a3464530f51d5d6d6e5f7f51"
 metafile = true
 
 [[files]]
