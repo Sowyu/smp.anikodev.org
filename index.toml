@@ -13,6 +13,10 @@ file = "config/fabric_loader_dependencies.json"
 hash = "10fec66e0b21f34372e03dc96a359498b6ac9fd6968f18007638d60c43b38a95"
 
 [[files]]
+file = "config/firstperson.json"
+hash = "3388b9acffbf98dd92d57d2c988093c53dab4efe8815d0cfb6cbe260898d5efd"
+
+[[files]]
 file = "config/jade/jade.json"
 hash = "e591def394c69d5b7ab687c586d1e5d6e7898dabb7a637471160efac9f384b92"
 preserve = true
