@@ -314,6 +314,11 @@ hash = "ad8420bb816211c3287fc92b499aee4c2e7f64d897f206eb5082e2e03c774ef3"
 metafile = true
 
 [[files]]
+file = "mods/diegesis-api.pw.toml"
+hash = "0eb3d128acce169d36af5a9bee0cad65d384c159406dad108708e7146cf63fe9"
+metafile = true
+
+[[files]]
 file = "mods/distanthorizons.pw.toml"
 hash = "8cfd619edd7190fdd7f048bc7815193699d0583857f988e421b8e7816167ad25"
 metafile = true
@@ -429,6 +434,16 @@ metafile = true
 [[files]]
 file = "mods/geckolib.pw.toml"
 hash = "96e6f76c367bf89cc570c0e95a16979806e4c3e24f135878b272e3ef43e00b37"
+metafile = true
+
+[[files]]
+file = "mods/handson-delight.pw.toml"
+hash = "7aa5a008797153bd415dac066873facea16c978930585a6effbf39f14183c609"
+metafile = true
+
+[[files]]
+file = "mods/handson-vanilla.pw.toml"
+hash = "906de1bcfc8828a36b9abcb9726613bbc334d1051f1724438d8bd748d52ef1d6"
 metafile = true
 
 [[files]]
@@ -790,11 +805,6 @@ metafile = true
 [[files]]
 file = "mods/village-taverns.pw.toml"
 hash = "60f83e63ba8a185f6b6aff944239901ca9e288c0867862f840d19cd387197401"
-metafile = true
-
-[[files]]
-file = "mods/visual-workbench.pw.toml"
-hash = "52f2715ca5d645d7f5e49850287cea06626c0c92a3464530f51d5d6d6e5f7f51"
 metafile = true
 
 [[files]]
