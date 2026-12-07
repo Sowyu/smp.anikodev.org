@@ -119,7 +119,7 @@ hash = "902b29e5f2044fa0011ac76281c700b52d83f1b5db6b605b8f702c8a99a55a2b"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "11aa25a1808a0267ff25bd1bd3844e83d9926b4b80bd675549b6f9f57d5eb334"
+hash = "cca0bd68b1f562eb9b50e1fea231a0a48f57f4b94b5ed884d33b7683b329f293"
 
 [[files]]
 file = "config/weatherglass.properties"
@@ -150,8 +150,8 @@ hash = "c32a22f9be82e15491a9802a18155ced2fcc46f6869a87c5c0b65334d36e3e10"
 metafile = true
 
 [[files]]
-file = "mods/aniikobrand-1.1.0.jar"
-hash = "42c7f2664327b9294842d9c955ac990c331392e0525457b1246d3b4ff7f93029"
+file = "mods/aniikobrand-1.1.1.jar"
+hash = "beab5850eeab47cc9e0192c30f6706edd9775f55f3f4b72e16706232038fa699"
 
 [[files]]
 file = "mods/aniikoslimes-1.0.0.jar"
@@ -869,6 +869,16 @@ metafile = true
 [[files]]
 file = "resourcepacks/leaf-litter-recolor.pw.toml"
 hash = "8c05af51a7080f1b5d517c1bcdfa10520a83e02b58510ac6f937652e9deb6b9f"
+metafile = true
+
+[[files]]
+file = "resourcepacks/low-fire-pack.pw.toml"
+hash = "6dcbbe81d63d48dff72d1b00de22fff82e01250513a84c7a94533703620a2a8f"
+metafile = true
+
+[[files]]
+file = "resourcepacks/low-shield-pack.pw.toml"
+hash = "45d877b4fd11283006837870bf22515488305137c2155f292dd45e01feb3cd48"
 metafile = true
 
 [[files]]
