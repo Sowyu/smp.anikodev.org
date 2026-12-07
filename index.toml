@@ -460,7 +460,7 @@ metafile = true
 
 [[files]]
 file = "mods/ks-shields-26.3-aniiko.jar"
-hash = "fcffb81735db49b3e9f81c027c8b8e90c09fd189f240a202ff7e960df8d2040d"
+hash = "cd6f62c3e27dffe42363429cfc498ffb433d79a8e211705cf32aada82320c7f1"
 
 [[files]]
 file = "mods/laid-to-rest.pw.toml"
