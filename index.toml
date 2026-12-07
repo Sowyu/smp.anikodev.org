@@ -119,7 +119,7 @@ hash = "902b29e5f2044fa0011ac76281c700b52d83f1b5db6b605b8f702c8a99a55a2b"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "39907feda316882f981e5912414f71ce4934aceab015af30965d7a95fa8056ef"
+hash = "524d525d6b98e790cdf0fb8abbc831a20626df8eb416258bc25ad36302c5bd09"
 
 [[files]]
 file = "config/weatherglass.properties"
@@ -225,6 +225,11 @@ metafile = true
 [[files]]
 file = "mods/busybodies-fabric-26.3-0.2.1.jar"
 hash = "f740fc0fdf9cb363dbf46663742fa8c12406cb292c8c57778b3377067c283fa1"
+
+[[files]]
+file = "mods/cameraoverhaul.pw.toml"
+hash = "3b24cee83da9833975306a4312e14b1608c90ff2a20ae2f0e62d7fffe638d75e"
+metafile = true
 
 [[files]]
 file = "mods/cape-provider.pw.toml"
@@ -619,6 +624,11 @@ metafile = true
 [[files]]
 file = "mods/pickupsync-1.0.0.jar"
 hash = "2b6062c68548a031486a370b30574af421c7df89e0c3112ecf6d2aaa04612b55"
+
+[[files]]
+file = "mods/ping-wheel.pw.toml"
+hash = "6c5e84a22bd6aaee4f7bb99f31ea81905b366e54fb945f0463a2de6eb9f2ff5a"
+metafile = true
 
 [[files]]
 file = "mods/pinkquartz-1.3.0.jar"
