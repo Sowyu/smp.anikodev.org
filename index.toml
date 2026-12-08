@@ -247,6 +247,11 @@ hash = "0d8fcc1215cb721a44f27f2378ac345ff367f305d6f7b942a266c8ccd681ec1b"
 metafile = true
 
 [[files]]
+file = "mods/boatcam.pw.toml"
+hash = "2715e968e5c2055f1e5e6ae63bf5df0137a2fc6b4cc85a1fbd4bff5a3ba719f4"
+metafile = true
+
+[[files]]
 file = "mods/brewin-and-chewin-fly.pw.toml"
 hash = "6daae53577572fbd47bd413fe6027293cfc4882e151c7e61c12a37bfcca14714"
 metafile = true
@@ -782,6 +787,11 @@ metafile = true
 [[files]]
 file = "mods/smooth-boot.pw.toml"
 hash = "b1b93a14286816dba3c43995dfbbd2665a046cb9c8d0fd61571b7be97d461335"
+metafile = true
+
+[[files]]
+file = "mods/smooth-sail.pw.toml"
+hash = "fbee72909843143a2be2d4ba817a8209aca5d292315bce6cfe66b34b1851cbba"
 metafile = true
 
 [[files]]

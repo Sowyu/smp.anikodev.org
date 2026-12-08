@@ -1,0 +1,13 @@
+name = "BoatCam"
+filename = "BoatCam-1.2.1-26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/SXZziYnE/versions/vmxqAWHL/BoatCam-1.2.1-26.3.jar"
+hash-format = "sha512"
+hash = "5229c9c538fd81749a9d1ee315454a73a2fd0c90bbc6d6676ede0f1a2b911d3e00684f1a9ed11458cf1659a984a04bf914330e40169bc291d89af9ee681bd1a9"
+
+[update]
+[update.modrinth]
+mod-id = "SXZziYnE"
+version = "vmxqAWHL"
