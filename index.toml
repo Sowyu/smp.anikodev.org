@@ -198,6 +198,11 @@ hash = "1a23a853305b3f85d9441b3825fe616a92a4b198b059550ff9c6655f48127cc8"
 metafile = true
 
 [[files]]
+file = "mods/athena-ctm.pw.toml"
+hash = "304f95a53b2baf504423aadadafe4c13b72b3726bfe24329f570f12faf345019"
+metafile = true
+
+[[files]]
 file = "mods/audaki-cart-engine.pw.toml"
 hash = "7183f587a72430e958d9c5bee121c50e5f1ffceb5d16122103123db1a6b36f75"
 metafile = true
@@ -284,6 +289,11 @@ metafile = true
 [[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "2b9727522c90a979eb9671ad7c5421443d91391b0697d1772146e6bfa19cb3c1"
+metafile = true
+
+[[files]]
+file = "mods/cobblefurnies.pw.toml"
+hash = "680365c3a4e3c2231f850ff2c215e981b4a1d289dd6fa27d4cff653c5d861a4d"
 metafile = true
 
 [[files]]

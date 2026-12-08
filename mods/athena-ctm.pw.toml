@@ -1,0 +1,13 @@
+name = "Athena"
+filename = "athena-4.8.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/b1ZV3DIJ/versions/TQiPk7t8/athena-4.8.0.jar"
+hash-format = "sha512"
+hash = "5f7f10169333ef57e63d45035a2c5ed23e3eabdf9dc953d0fda88b64104f44a5c309241fa2354dfddd4fb808ca2cdd361b017c90a9ceca3f084367f999a23d06"
+
+[update]
+[update.modrinth]
+mod-id = "b1ZV3DIJ"
+version = "TQiPk7t8"
