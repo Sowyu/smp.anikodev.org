@@ -1,0 +1,13 @@
+name = "Unbounded Bundle"
+filename = "unbounded_bundle-1.1-26.2-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Wd8GknnW/versions/yYW70T0a/unbounded_bundle-1.1-26.2-fabric.jar"
+hash-format = "sha512"
+hash = "8aa0092b9cc7697eac0447c70606f3bdfe1bd9ea826a5a6e3c786aecdbfbf0daa4c5573d8bb4233f6f9a5de88e0a570e870198b1320656615957e38b136810df"
+
+[update]
+[update.modrinth]
+mod-id = "Wd8GknnW"
+version = "yYW70T0a"

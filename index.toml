@@ -845,6 +845,11 @@ hash = "fe05994972c22ce5bf3dee550b4e947233970e9c2c5ff34709ddbca0a819e726"
 metafile = true
 
 [[files]]
+file = "mods/unbounded-bundle.pw.toml"
+hash = "43149641835c9c985065001c39e32a4ab2fc485860f2619b07fc4cfa3b08855d"
+metafile = true
+
+[[files]]
 file = "mods/village-taverns.pw.toml"
 hash = "60f83e63ba8a185f6b6aff944239901ca9e288c0867862f840d19cd387197401"
 metafile = true
