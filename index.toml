@@ -553,6 +553,11 @@ hash = "37a61a84d1ced456fc1358801c3b026aaa2c6b94fedf59ba0f666142ea6919e5"
 metafile = true
 
 [[files]]
+file = "mods/macaws-lights-and-lamps.pw.toml"
+hash = "e2a7155fc1ea307ccc80ca85be651959cda26700b13e5a6ff59475f17b48529b"
+metafile = true
+
+[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "79d6e0fbd8bfd115c20cb01b9174bd6953f31c27531e5d926ae6856bfc989e01"
 metafile = true
@@ -818,6 +823,11 @@ metafile = true
 [[files]]
 file = "mods/stendhal.pw.toml"
 hash = "014562c4de307e487def050c129192bda480f3e80dc19c3f4aa5dc16649c6438"
+metafile = true
+
+[[files]]
+file = "mods/stormies-spiders.pw.toml"
+hash = "19a5990ab3f8b714030f37bcc072f04d721145dddff6434e4ebd79959087c8a3"
 metafile = true
 
 [[files]]
