@@ -831,6 +831,16 @@ hash = "7323d30598747e1fc777ef7749942453924b1a20f7d83f8a1cfb920194c6b15d"
 metafile = true
 
 [[files]]
+file = "mods/supermartijn642s-config-lib.pw.toml"
+hash = "30520ec5c59d3dca148a45ffe1e59f2795255b6950bf841f5e56fb836fd196b5"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-core-lib.pw.toml"
+hash = "8130b8525374caa6390ace359c870092d1e770c679af56493d41a149847da478"
+metafile = true
+
+[[files]]
 file = "mods/talk-balloons.pw.toml"
 hash = "5a9576bac6cbf7989cf6f2f5d6c664a58a714eccb9b767df1ce2829bf2e488b8"
 metafile = true
@@ -841,8 +851,8 @@ hash = "bdd47ed786db77c069dea700d566f76c8b4b738d73eff751b6a581e8eac46648"
 metafile = true
 
 [[files]]
-file = "mods/trashslot.pw.toml"
-hash = "80d65cd53652413434eb6c036fcbde492adf8f929693997b0b1e424241d2b716"
+file = "mods/trash-cans.pw.toml"
+hash = "883244b909b20e374d6882d41706b369c5aedae534060dd8cfe68c677b7ef672"
 metafile = true
 
 [[files]]
