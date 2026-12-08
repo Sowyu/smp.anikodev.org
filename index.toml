@@ -6,7 +6,7 @@ hash = "aa3fb3091ae475ff710b2c0cf5302c6a31a6e137d95bc920a4191b90f99f1e69"
 
 [[files]]
 file = "config/enchancement.json"
-hash = "e7c137798c8c5a987d21f4e9b3bce0f6fc87bd8f9ba4eb91a10ce534a0858340"
+hash = "f23ae8555b30f3d16419e9a8dfd19865dd31d85776ad2a57912bdb714a595591"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
@@ -329,6 +329,11 @@ metafile = true
 [[files]]
 file = "mods/distanthorizons.pw.toml"
 hash = "8cfd619edd7190fdd7f048bc7815193699d0583857f988e421b8e7816167ad25"
+metafile = true
+
+[[files]]
+file = "mods/dungeons-and-taverns.pw.toml"
+hash = "a8ecb34168932769cf034ff956c1a9122abbdf444f7da84310c10766feb6b15c"
 metafile = true
 
 [[files]]

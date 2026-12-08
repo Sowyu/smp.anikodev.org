@@ -1,5 +1,7 @@
 {
-  "disallowedEnchantments": [],
+  "disallowedEnchantments": [
+    "nova_structures:photosynthesis"
+  ],
   "invertedList": false,
   "overhaulEnchanting": "CHISELED",
   "enchantedBookGrinding": true,
