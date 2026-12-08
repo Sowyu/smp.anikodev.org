@@ -170,8 +170,8 @@ file = "mods/aniikonowplaying-1.0.0.jar"
 hash = "e7ba623599e489f02a3de8aea43933f2f15fac3d41d2f0fd210482564bd5a118"
 
 [[files]]
-file = "mods/aniikoserverstash-1.0.0.jar"
-hash = "02fb18e1f2a5752cd2b60543aac46413fe567ceecfa4185f4e15e522e3c6c2d6"
+file = "mods/aniikoserverstash-1.1.0.jar"
+hash = "be49a603507083d8eae86dee660f9a1c6a7e269c3c4de8df1782100beb3dd7da"
 
 [[files]]
 file = "mods/aniikoslimes-1.0.0.jar"
