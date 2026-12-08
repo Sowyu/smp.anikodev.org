@@ -841,6 +841,11 @@ hash = "bdd47ed786db77c069dea700d566f76c8b4b738d73eff751b6a581e8eac46648"
 metafile = true
 
 [[files]]
+file = "mods/trashslot.pw.toml"
+hash = "80d65cd53652413434eb6c036fcbde492adf8f929693997b0b1e424241d2b716"
+metafile = true
+
+[[files]]
 file = "mods/travelersbackpack.pw.toml"
 hash = "69225d5e3e3dece501f9bcd3d110abce9d318ee5f9e3a2bb35cc127267219ae9"
 metafile = true
