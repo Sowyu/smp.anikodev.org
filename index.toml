@@ -475,6 +475,11 @@ hash = "dd0b06171dfc84180f1e5364447f85b4cb121e2fd9b77d55b2b1aa414d6bb12a"
 metafile = true
 
 [[files]]
+file = "mods/itemphysic.pw.toml"
+hash = "7c1bf5abad9211d7ed9eaed81ebc4390fd292375c9ab0cb5eadb1a2d26b36730"
+metafile = true
+
+[[files]]
 file = "mods/ixeris.pw.toml"
 hash = "da8b16a4e5ee7b361786ad702135160a0573399eb4065be4793e5301c6442151"
 metafile = true
