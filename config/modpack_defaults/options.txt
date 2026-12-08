@@ -31,4 +31,3 @@ key_iris.keybind.toggleShaders:key.keyboard.unknown
 key_iris.keybind.shaderPackSelection:key.keyboard.unknown
 key_key.optigui.inspect:key.keyboard.unknown
 quitShortcuts:false
-key_key.quickstash.stash:key.keyboard.h

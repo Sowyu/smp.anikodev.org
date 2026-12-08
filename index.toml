@@ -127,7 +127,7 @@ hash = "902b29e5f2044fa0011ac76281c700b52d83f1b5db6b605b8f702c8a99a55a2b"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "7e47cd685aee235b7908ed77803881094740d53003a005660e04c5abc562fb17"
+hash = "25f3c61cbf8dc1ff334cf583ba56d766579870ed5a9891c77ea8929a43d4414b"
 
 [[files]]
 file = "config/weatherglass.properties"
@@ -170,12 +170,12 @@ file = "mods/aniikonowplaying-1.0.0.jar"
 hash = "e7ba623599e489f02a3de8aea43933f2f15fac3d41d2f0fd210482564bd5a118"
 
 [[files]]
-file = "mods/aniikoslimes-1.0.0.jar"
-hash = "3ff6489f08b2b1fc2d4bf3d88eaafe0435695961fc79beb4c372c09c65a0be84"
+file = "mods/aniikoserverstash-1.0.0.jar"
+hash = "02fb18e1f2a5752cd2b60543aac46413fe567ceecfa4185f4e15e522e3c6c2d6"
 
 [[files]]
-file = "mods/aniikostashbutton-1.0.0.jar"
-hash = "32240b9c2a2f6738b32b6f96ec9c2d9fed16d2df66fa5d447734270168f23d80"
+file = "mods/aniikoslimes-1.0.0.jar"
+hash = "3ff6489f08b2b1fc2d4bf3d88eaafe0435695961fc79beb4c372c09c65a0be84"
 
 [[files]]
 file = "mods/animal_feeding_trough.pw.toml"
@@ -474,6 +474,11 @@ hash = "d4ace3de1ad9f070b1fb2de717578b6e45e85bb0cd5cdcc6bba9d4e18de9dee8"
 metafile = true
 
 [[files]]
+file = "mods/hts-treechop-recontinued.pw.toml"
+hash = "67f34aded167cfa67ef0a60ccb20feb894cce980f68b7a20ae60d245d6123d48"
+metafile = true
+
+[[files]]
 file = "mods/hybrid-api.pw.toml"
 hash = "18cfa87f68bd00e1c9135d2732cea9b14e9d6300e4311b3a85bea279bc700e58"
 metafile = true
@@ -673,10 +678,6 @@ hash = "5eb6c69921eaca5d8ad6cbf9f11960f6f45a89177599d5eb34d299137063defb"
 metafile = true
 
 [[files]]
-file = "mods/physical-falling-trees-3.0.0-aniiko.jar"
-hash = "07dd93afd21bb3cdf6b6a01483472e745db74881147b908dac5237646326dd97"
-
-[[files]]
 file = "mods/pick-up-notifier.pw.toml"
 hash = "3de292f8e50dc3eee6d6606e9d712de87d0974483c8e7412afda81a6379d1e78"
 metafile = true
@@ -717,11 +718,6 @@ metafile = true
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "61feaeb337fd86220304e66f63d1346339e6330c18a1a3f733a4ac12ddd840db"
-metafile = true
-
-[[files]]
-file = "mods/quick-stash.pw.toml"
-hash = "77a7d0e4fbbd41a1b4064a36213c72ef58a22b49de6c8e96869b682efb47a6b7"
 metafile = true
 
 [[files]]
@@ -812,6 +808,11 @@ metafile = true
 [[files]]
 file = "mods/spyglass-astronomy.pw.toml"
 hash = "968f49fc355fcaf74aa310d08a074c328890252f5f11a023feec4ee72a1d43d3"
+metafile = true
+
+[[files]]
+file = "mods/stack-to-nearby-chests.pw.toml"
+hash = "b7448b71af8c01db537f7f450f2660e68a6ea1e576a158a73d91f3d67e418b23"
 metafile = true
 
 [[files]]
