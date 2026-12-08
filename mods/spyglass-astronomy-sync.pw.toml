@@ -1,0 +1,13 @@
+name = "Spyglass Astronomy Sync"
+filename = "spyglassastronomysync-1.1.1+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/idODwPra/versions/Es5BIuq5/spyglassastronomysync-1.1.1%2B26.3.jar"
+hash-format = "sha512"
+hash = "128f9423f32189b66c6eb66c1f5b2e029047a3c3f30c9da9e65a105ba062f7150bce241bceccade77fde30dd4c443835b904b206013b852c05fa35843d9785b5"
+
+[update]
+[update.modrinth]
+mod-id = "idODwPra"
+version = "Es5BIuq5"

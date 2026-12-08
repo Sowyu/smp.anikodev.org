@@ -786,6 +786,16 @@ hash = "6db4ec94ae79511c6f9fa9b49cbb64a80fb7f5517debf8f3e9e522feccc9ea11"
 metafile = true
 
 [[files]]
+file = "mods/spyglass-astronomy-sync.pw.toml"
+hash = "7262efae78c94981e8993fcfc2994d6277e1b06ad66a51295a70fa37f87160eb"
+metafile = true
+
+[[files]]
+file = "mods/spyglass-astronomy.pw.toml"
+hash = "968f49fc355fcaf74aa310d08a074c328890252f5f11a023feec4ee72a1d43d3"
+metafile = true
+
+[[files]]
 file = "mods/stendhal.pw.toml"
 hash = "014562c4de307e487def050c129192bda480f3e80dc19c3f4aa5dc16649c6438"
 metafile = true
