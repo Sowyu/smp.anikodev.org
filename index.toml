@@ -158,8 +158,8 @@ hash = "c32a22f9be82e15491a9802a18155ced2fcc46f6869a87c5c0b65334d36e3e10"
 metafile = true
 
 [[files]]
-file = "mods/aniikobrand-1.1.4.jar"
-hash = "d5b222b0c438a5f470b72bc45e030834888c2fbe6d6224eabbb21a084026855e"
+file = "mods/aniikobrand-1.1.5.jar"
+hash = "8a1d135e10d5c34257f9902e618715c72a49369629b89e25e0a631c229e01fb9"
 
 [[files]]
 file = "mods/aniikolyricswall-1.6.0.jar"
@@ -168,6 +168,10 @@ hash = "c4509da3d376adffad21ea011a50cc84afee6564a837e2ffe43e0be61fbd261e"
 [[files]]
 file = "mods/aniikonowplaying-1.0.0.jar"
 hash = "e7ba623599e489f02a3de8aea43933f2f15fac3d41d2f0fd210482564bd5a118"
+
+[[files]]
+file = "mods/aniikopeek-1.0.0.jar"
+hash = "03fe9becfb517f382debe7b23012742bb5cb59fe269200b84d7202cb634362b3"
 
 [[files]]
 file = "mods/aniikoserverstash-1.2.2.jar"
