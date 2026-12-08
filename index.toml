@@ -658,6 +658,11 @@ file = "mods/physical-falling-trees-3.0.0-aniiko.jar"
 hash = "07dd93afd21bb3cdf6b6a01483472e745db74881147b908dac5237646326dd97"
 
 [[files]]
+file = "mods/pick-up-notifier.pw.toml"
+hash = "3de292f8e50dc3eee6d6606e9d712de87d0974483c8e7412afda81a6379d1e78"
+metafile = true
+
+[[files]]
 file = "mods/pickup-filter-dev-sebi.pw.toml"
 hash = "9302f465290ea90b614499216f49dfcb7c5126a95524bc0045a48d3aa5051b09"
 metafile = true
