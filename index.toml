@@ -127,7 +127,7 @@ hash = "902b29e5f2044fa0011ac76281c700b52d83f1b5db6b605b8f702c8a99a55a2b"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "25f3c61cbf8dc1ff334cf583ba56d766579870ed5a9891c77ea8929a43d4414b"
+hash = "7e47cd685aee235b7908ed77803881094740d53003a005660e04c5abc562fb17"
 
 [[files]]
 file = "config/weatherglass.properties"
@@ -162,8 +162,8 @@ file = "mods/aniikobrand-1.1.1.jar"
 hash = "beab5850eeab47cc9e0192c30f6706edd9775f55f3f4b72e16706232038fa699"
 
 [[files]]
-file = "mods/aniikolyricswall-1.5.0.jar"
-hash = "af11ed2433893889f0a1541eeea9a25ef54d13fac94f670874b5117fb35e53e2"
+file = "mods/aniikolyricswall-1.5.1.jar"
+hash = "6a5c9c834677ce50a094a58e89aedd91135c9e5d006a5c82fd030bf5d13a0cb2"
 
 [[files]]
 file = "mods/aniikonowplaying-1.0.0.jar"
@@ -698,6 +698,11 @@ metafile = true
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "61feaeb337fd86220304e66f63d1346339e6330c18a1a3f733a4ac12ddd840db"
+metafile = true
+
+[[files]]
+file = "mods/quick-stash.pw.toml"
+hash = "77a7d0e4fbbd41a1b4064a36213c72ef58a22b49de6c8e96869b682efb47a6b7"
 metafile = true
 
 [[files]]
