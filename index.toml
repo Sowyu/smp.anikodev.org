@@ -158,8 +158,8 @@ hash = "c32a22f9be82e15491a9802a18155ced2fcc46f6869a87c5c0b65334d36e3e10"
 metafile = true
 
 [[files]]
-file = "mods/aniikobrand-1.1.2.jar"
-hash = "c621c8b181cbc992adccf9956253fa485e4373dfaa1051e7bcb0390a94314a92"
+file = "mods/aniikobrand-1.1.3.jar"
+hash = "9ec96f9d4a7035839317f62caf49f4e882a9420762c595d8da3bb5863af88936"
 
 [[files]]
 file = "mods/aniikolyricswall-1.5.1.jar"
