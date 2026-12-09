@@ -127,7 +127,7 @@ hash = "902b29e5f2044fa0011ac76281c700b52d83f1b5db6b605b8f702c8a99a55a2b"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "e24543fed13c630f5a666df659bca294af3e90ee4b3537fdae21cbabc8cfd8ad"
+hash = "e2f46455f8e74cc62cb350fe01352dd848bdff26d44091b77c1ec6bddd8c6bc4"
 
 [[files]]
 file = "config/sdrp-client.json5"
@@ -166,8 +166,8 @@ file = "mods/aniikobackpackpanel-1.1.1.jar"
 hash = "3fcbcf453f1d6652ccd103fb5594833adfa0a270c55e0d1504a25ea40f76e905"
 
 [[files]]
-file = "mods/aniikobrand-1.1.14.jar"
-hash = "128ec9a30f04d851e4ff7d3e7d8add09ba71038f958543596e1a3488782ee477"
+file = "mods/aniikobrand-1.1.15.jar"
+hash = "419ca97f898d08b134605451da4088daa6646c89d8a114e19a1ca393f3ee6e78"
 
 [[files]]
 file = "mods/aniikolyricswall-1.6.1.jar"
@@ -1055,11 +1055,6 @@ metafile = true
 [[files]]
 file = "resourcepacks/low-shield-pack.pw.toml"
 hash = "45d877b4fd11283006837870bf22515488305137c2155f292dd45e01feb3cd48"
-metafile = true
-
-[[files]]
-file = "resourcepacks/qraftys-capitalized-font.pw.toml"
-hash = "603e453357f9eceaab18db2cc804f45cc2b2f918b9d7a981e812458c30761364"
 metafile = true
 
 [[files]]
