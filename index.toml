@@ -174,8 +174,8 @@ file = "mods/aniikonowplaying-1.0.0.jar"
 hash = "e7ba623599e489f02a3de8aea43933f2f15fac3d41d2f0fd210482564bd5a118"
 
 [[files]]
-file = "mods/aniikopeek-1.0.0.jar"
-hash = "03fe9becfb517f382debe7b23012742bb5cb59fe269200b84d7202cb634362b3"
+file = "mods/aniikopeek-1.1.0.jar"
+hash = "80b5ea1e3ad5eb392853039326a99fbf2ddf79dce0385837130e31e205206d11"
 
 [[files]]
 file = "mods/aniikoserverstash-1.2.2.jar"
