@@ -1,0 +1,13 @@
+name = "Armor Stand Arms"
+filename = "armor-stand-arms-v2.7.3.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/GWFnD2zx/versions/Udb8NGIQ/armor-stand-arms-v2.7.3.jar"
+hash-format = "sha512"
+hash = "99a9c15325851727c0c2ac3c2de01f88f6d8c49b1fc653368dbe556b17db14c571c059a0bda2358036483695754be65caee6368e9132e30edea5185611a9073c"
+
+[update]
+[update.modrinth]
+mod-id = "GWFnD2zx"
+version = "Udb8NGIQ"

@@ -210,6 +210,11 @@ hash = "1a23a853305b3f85d9441b3825fe616a92a4b198b059550ff9c6655f48127cc8"
 metafile = true
 
 [[files]]
+file = "mods/armor-stand-arms.pw.toml"
+hash = "b6087c4dec528b9a148715c5b3f76afac2999c31a5d273b90a26474439d160a1"
+metafile = true
+
+[[files]]
 file = "mods/athena-ctm.pw.toml"
 hash = "304f95a53b2baf504423aadadafe4c13b72b3726bfe24329f570f12faf345019"
 metafile = true
