@@ -127,7 +127,7 @@ hash = "902b29e5f2044fa0011ac76281c700b52d83f1b5db6b605b8f702c8a99a55a2b"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "25f3c61cbf8dc1ff334cf583ba56d766579870ed5a9891c77ea8929a43d4414b"
+hash = "0bce8393610b7c3228156e26065d1af375a69f06673c2f5bdd0ce22f3c9d3a74"
 
 [[files]]
 file = "config/sdrp-client.json5"
@@ -166,8 +166,8 @@ file = "mods/aniikobackpackpanel-1.1.1.jar"
 hash = "3fcbcf453f1d6652ccd103fb5594833adfa0a270c55e0d1504a25ea40f76e905"
 
 [[files]]
-file = "mods/aniikobrand-1.1.12.jar"
-hash = "b18ef100e7ce7467a805f97d42b92a6a9f5409079917cc6550ff3c07305bd27a"
+file = "mods/aniikobrand-1.1.13.jar"
+hash = "286c4edad539001d303853daf0aeaedf3fb8290fd807a0dbf967f18c04ea36aa"
 
 [[files]]
 file = "mods/aniikolyricswall-1.6.1.jar"
@@ -1012,6 +1012,15 @@ hash = "26c23daae1ec0c4e71fdc9bee449d3e088137088d21543804228863d0fa7b2c2"
 [[files]]
 file = "resourcepacks/SodiumTranslations.zip"
 hash = "fd096143ccf0be480ec4b65885c6bd45d9a64f0bd70ae0f00644c946c861782f"
+
+[[files]]
+file = "resourcepacks/abibliophobia-enchanted-books.pw.toml"
+hash = "d600e02e5bd02d00ce5065129153c8b40449ec639a0c4f514e1a0087f920866d"
+metafile = true
+
+[[files]]
+file = "resourcepacks/aniikoSMP-Books.zip"
+hash = "d41f4788db893daa41e514d730d05d7547f552d16a2fbcc1230ce790a5f794cc"
 
 [[files]]
 file = "resourcepacks/fancy-crops.pw.toml"

@@ -1,0 +1,13 @@
+name = "Abibliophobia | Enchanted Books"
+filename = "Abibliophobia.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/xESN0ccB/versions/cQSmxpWq/Abibliophobia.zip"
+hash-format = "sha512"
+hash = "6a830c7a2e9d77b19c0e7cb1b52d4f137cecc017aa0e3a2b7473400919f2841592e939ff0f102b88b4abbd318b954c5f2eab6a9ff093bee7637b09323ac2f6a9"
+
+[update]
+[update.modrinth]
+mod-id = "xESN0ccB"
+version = "cQSmxpWq"
