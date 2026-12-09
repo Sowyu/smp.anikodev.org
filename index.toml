@@ -186,8 +186,8 @@ file = "mods/aniikophononboost-1.0.0.jar"
 hash = "4e62a4e7deab3c684f6f851bbb06a555fd76f347be9c5ee2a05bb0de1d203794"
 
 [[files]]
-file = "mods/aniikoserverstash-1.2.2.jar"
-hash = "906985a6214d402e8625f37fab6d5b10cc0aeff685dbc9787e12c01ff2c67878"
+file = "mods/aniikoserverstash-1.2.3.jar"
+hash = "6d3b20312ed93cc6f7381de611a17029a517855da8bcf6ee4d577a4c69b3f912"
 
 [[files]]
 file = "mods/aniikoslimes-1.0.0.jar"
