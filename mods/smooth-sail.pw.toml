@@ -1,6 +1,6 @@
 name = "Smooth Sail"
 filename = "smoothsail-26.3-2.2.0.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/eizpkLwb/versions/sY8WzbqM/smoothsail-26.3-2.2.0.jar"

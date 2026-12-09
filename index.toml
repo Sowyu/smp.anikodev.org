@@ -791,7 +791,7 @@ metafile = true
 
 [[files]]
 file = "mods/smooth-sail.pw.toml"
-hash = "fbee72909843143a2be2d4ba817a8209aca5d292315bce6cfe66b34b1851cbba"
+hash = "3686ffba4bcb6d83f9969afaabc646bd92fdfbfc48458068c90f549dbb4889cf"
 metafile = true
 
 [[files]]
