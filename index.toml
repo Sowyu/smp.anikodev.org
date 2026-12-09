@@ -499,6 +499,11 @@ hash = "96e6f76c367bf89cc570c0e95a16979806e4c3e24f135878b272e3ef43e00b37"
 metafile = true
 
 [[files]]
+file = "mods/glitchcore.pw.toml"
+hash = "91ecd94661955cc5d785c021de60311462afac1e0b827e53a7f926c1f7131f99"
+metafile = true
+
+[[files]]
 file = "mods/handson-delight.pw.toml"
 hash = "7aa5a008797153bd415dac066873facea16c978930585a6effbf39f14183c609"
 metafile = true
@@ -788,6 +793,11 @@ metafile = true
 [[files]]
 file = "mods/searchables.pw.toml"
 hash = "79e31b74e923fa45297aa462910cc90ba43c57e17d309ae4ac068d65799370be"
+metafile = true
+
+[[files]]
+file = "mods/serene-seasons.pw.toml"
+hash = "03cbfc442c6005eb2593afbcf83c5b6db80465b46e37516627ea3d6734408d67"
 metafile = true
 
 [[files]]
