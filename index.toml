@@ -705,6 +705,11 @@ hash = "5eb6c69921eaca5d8ad6cbf9f11960f6f45a89177599d5eb34d299137063defb"
 metafile = true
 
 [[files]]
+file = "mods/phonon.pw.toml"
+hash = "ad7cc5ea7d6ee3a5d7dc86989ac6025243ebb6381d4857fb5335fb60f2154230"
+metafile = true
+
+[[files]]
 file = "mods/pick-up-notifier.pw.toml"
 hash = "3de292f8e50dc3eee6d6606e9d712de87d0974483c8e7412afda81a6379d1e78"
 metafile = true
