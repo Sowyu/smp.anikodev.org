@@ -709,11 +709,6 @@ hash = "cdd1cf15b0f5ccd11dc4c167a8187f9ce57b5b1ad281ddfb46140bc654f49ed1"
 metafile = true
 
 [[files]]
-file = "mods/panorama-screenshot.pw.toml"
-hash = "5a13e9981d363eec834dbd72acb2b1f8db44eb0f691f705d9180d6e70959f4b0"
-metafile = true
-
-[[files]]
 file = "mods/particle-core.pw.toml"
 hash = "5eb6c69921eaca5d8ad6cbf9f11960f6f45a89177599d5eb34d299137063defb"
 metafile = true
