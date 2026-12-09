@@ -162,8 +162,8 @@ hash = "c32a22f9be82e15491a9802a18155ced2fcc46f6869a87c5c0b65334d36e3e10"
 metafile = true
 
 [[files]]
-file = "mods/aniikobackpackpanel-1.1.0.jar"
-hash = "5a21d4fb4eec48c0d6e28cb7e999d093505ae94beb0165d69d5283a59c64b725"
+file = "mods/aniikobackpackpanel-1.1.1.jar"
+hash = "3fcbcf453f1d6652ccd103fb5594833adfa0a270c55e0d1504a25ea40f76e905"
 
 [[files]]
 file = "mods/aniikobrand-1.1.12.jar"
