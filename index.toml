@@ -215,6 +215,11 @@ hash = "b6087c4dec528b9a148715c5b3f76afac2999c31a5d273b90a26474439d160a1"
 metafile = true
 
 [[files]]
+file = "mods/armor-statues.pw.toml"
+hash = "ba926127705ff3b68818e3011395ada9ba30aed0de1e7fbc49fe3b606b85dbff"
+metafile = true
+
+[[files]]
 file = "mods/athena-ctm.pw.toml"
 hash = "304f95a53b2baf504423aadadafe4c13b72b3726bfe24329f570f12faf345019"
 metafile = true
@@ -870,6 +875,11 @@ metafile = true
 [[files]]
 file = "mods/stormies-spiders.pw.toml"
 hash = "19a5990ab3f8b714030f37bcc072f04d721145dddff6434e4ebd79959087c8a3"
+metafile = true
+
+[[files]]
+file = "mods/straw-statues.pw.toml"
+hash = "b652886f4b8c32129ea6c33da6914e26a9178453269b9af71f7037007db69516"
 metafile = true
 
 [[files]]
