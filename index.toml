@@ -212,11 +212,6 @@ hash = "3f69f506f4a0c9a3e7234615bcbaff52ce7e04b333b4fe98812166cf7ddce7d0"
 metafile = true
 
 [[files]]
-file = "mods/anvians-lib.pw.toml"
-hash = "326f9e62356a90313952a04ba7bb20f93f2974a09e0d9d5f873349be195c0196"
-metafile = true
-
-[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "8902502ed54938b8b7cbbb920897d9d2e60f980e1a03f052d66a1cbdae9762ea"
 metafile = true
@@ -318,11 +313,6 @@ metafile = true
 [[files]]
 file = "mods/chefs-delight.pw.toml"
 hash = "d6a514f3dda7fa83e87f0fb3b06ca26fdbf39f802f1d0bbc839eabd9c0223ca3"
-metafile = true
-
-[[files]]
-file = "mods/chiseled-bookshelf-visualizer.pw.toml"
-hash = "8ce5488966e1b2204a9c25e3d6b3cb247977e6a7a583e67b6b4e3484934ad6e8"
 metafile = true
 
 [[files]]
