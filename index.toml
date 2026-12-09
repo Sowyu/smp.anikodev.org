@@ -190,8 +190,8 @@ file = "mods/aniikopodcast-1.0.0.jar"
 hash = "15e9ef91f601f86ba4b35c0759783cac0334d8e0a52a8cee1c04ad075bbf169b"
 
 [[files]]
-file = "mods/aniikoseasonlods-1.0.0.jar"
-hash = "0502b51a390a7b0c47c59dc9820f0d49811f9df99031b3ff267e6a18d736f061"
+file = "mods/aniikoseasonlods-1.1.0.jar"
+hash = "b8469201b5bbf87738cef5436b22ef9316c55532dd42702e86d78eede04f4af7"
 
 [[files]]
 file = "mods/aniikoserverstash-1.2.3.jar"
