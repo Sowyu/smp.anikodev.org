@@ -1,0 +1,13 @@
+name = "Simple Rich Discord Presence"
+filename = "SimpleDiscordRichPresence-fabric-26.3.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/SCAopByd/versions/ISbVI4V2/SimpleDiscordRichPresence-fabric-26.3.0.1.jar"
+hash-format = "sha512"
+hash = "daf8df59f7216dfe2432e0b93d491dcc1eb0d2bcf78b9ad247970c0227d2cc0458e6ee38f55ca59f4268b5c0d47a9e67ff8912700a8cec20058fe4a5f79c5097"
+
+[update]
+[update.modrinth]
+mod-id = "SCAopByd"
+version = "ISbVI4V2"

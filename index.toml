@@ -130,6 +130,10 @@ file = "config/modpack_defaults/options.txt"
 hash = "25f3c61cbf8dc1ff334cf583ba56d766579870ed5a9891c77ea8929a43d4414b"
 
 [[files]]
+file = "config/sdrp-client.json5"
+hash = "4aab7cdadca3d00afe2326e51b744c128de8ddf5511e7a7a83216c400cf86e8b"
+
+[[files]]
 file = "config/weatherglass.properties"
 hash = "847dd84f660ef67bf14234a6f71fd75fb72f524eb284092830b4b6264750333a"
 preserve = true
@@ -642,6 +646,11 @@ hash = "992b28437107d2a10290da8ec9f8595ad3ffb30a1a37361b7f87d72deaa3b82e"
 metafile = true
 
 [[files]]
+file = "mods/nanite-library.pw.toml"
+hash = "f977874ae10817f5aa05b718f7f55332cf48c345320126fcec31e6766c2100b8"
+metafile = true
+
+[[files]]
 file = "mods/nemos-inventory-sorting.pw.toml"
 hash = "b30322cd2831b016df9e401ff561417d492e985465612af95445256eefc67f73"
 metafile = true
@@ -827,6 +836,11 @@ metafile = true
 [[files]]
 file = "mods/spyglass-astronomy.pw.toml"
 hash = "968f49fc355fcaf74aa310d08a074c328890252f5f11a023feec4ee72a1d43d3"
+metafile = true
+
+[[files]]
+file = "mods/srdp.pw.toml"
+hash = "72b11c96a2607365fd93716ee199b4c7fed225f988dbafac567a4d0552541aa1"
 metafile = true
 
 [[files]]
