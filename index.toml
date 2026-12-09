@@ -198,8 +198,8 @@ file = "mods/aniikoserverstash-1.2.3.jar"
 hash = "6d3b20312ed93cc6f7381de611a17029a517855da8bcf6ee4d577a4c69b3f912"
 
 [[files]]
-file = "mods/aniikoshelfbooks-1.0.0.jar"
-hash = "8767c050cfe094ecbe634573a5959ce65e2fa7c243a2d99c5ea8cdd93e21ddad"
+file = "mods/aniikoshelfbooks-1.1.0.jar"
+hash = "31868971203a71df8dd63319a53d55ee7858b8c59951ba2c9f17b7bf1610d2ab"
 
 [[files]]
 file = "mods/aniikoslimes-1.0.0.jar"
