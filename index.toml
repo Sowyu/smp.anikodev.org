@@ -497,6 +497,11 @@ hash = "c0bb1e86d5df2eaf51aafaad819f808519aadd20438d651ecd0f5632e940ae6b"
 metafile = true
 
 [[files]]
+file = "mods/fwa.pw.toml"
+hash = "45f9bd6129265a48fbf280f42c6babffaed019087a771b8026191a21596a34d5"
+metafile = true
+
+[[files]]
 file = "mods/fzzy-config.pw.toml"
 hash = "2dea7c25ac5cf8561d4f3106c19b57a736c3ccb3de852e3f3c2330a81221c5d2"
 metafile = true
