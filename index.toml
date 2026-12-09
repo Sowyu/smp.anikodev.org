@@ -14,7 +14,7 @@ hash = "10fec66e0b21f34372e03dc96a359498b6ac9fd6968f18007638d60c43b38a95"
 
 [[files]]
 file = "config/firstperson.json"
-hash = "3388b9acffbf98dd92d57d2c988093c53dab4efe8815d0cfb6cbe260898d5efd"
+hash = "71b806a4dccf1f269ce65db066e7e7fb8b872aa878bf3982464bef07cc737871"
 
 [[files]]
 file = "config/jade/jade.json"
