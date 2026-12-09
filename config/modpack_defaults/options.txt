@@ -19,7 +19,7 @@ guiScale:3
 joinedFirstServer:true
 onboardAccessibility:true
 operatorItemsTab:true
-resourcePacks:["vanilla","file/FreshAnimations_v1.11.2_26.1+.zip","choppersdelight:farmersdelight_overrides","pinkquartz:pink","continuity:glass_pane_culling_fix","continuity:default","file/Mod Menu Helper.zip","file/Fancy Crops v1.4.zip","file/Recolourful Containers 3.1.4 (1.19.4+).zip","file/Simple Grass Flowers v2.0.0.zip","file/Leaf_Litter_Recolor.zip","file/§6Immersive§8_§6Interfaces§8_§6TravelerBackpack_Recolored§6.zip","file/Recolourful Containers DARK 3.1.4 (1.19.4+).zip","nemos_inventory_sorting:dark_mode","file/Low Fire.zip","file/Low Shield.zip","file/Abibliophobia.zip","file/aniikoSMP-Books.zip"]
+resourcePacks:["vanilla","file/FreshAnimations_v1.11.2_26.1+.zip","file/FA+Quivers-v2.3.1.zip","choppersdelight:farmersdelight_overrides","pinkquartz:pink","continuity:glass_pane_culling_fix","continuity:default","file/Mod Menu Helper.zip","file/Fancy Crops v1.4.zip","file/Recolourful Containers 3.1.4 (1.19.4+).zip","file/Simple Grass Flowers v2.0.0.zip","file/Leaf_Litter_Recolor.zip","file/§6Immersive§8_§6Interfaces§8_§6TravelerBackpack_Recolored§6.zip","file/Recolourful Containers DARK 3.1.4 (1.19.4+).zip","nemos_inventory_sorting:dark_mode","file/Low Fire.zip","file/Low Shield.zip","file/Abibliophobia.zip","file/aniikoSMP-Books.zip","file/visual_armor_trims_4.3.zip","file/Emissive Trims v1.6.zip","file/qrafty's-capitalized-font-4.1.zip"]
 incompatibleResourcePacks:["file/Leaf_Litter_Recolor.zip","file/§6Immersive§8_§6Interfaces§8_§6TravelerBackpack_Recolored§6.zip","nemos_inventory_sorting:dark_mode"]
 skipMultiplayerWarning:true
 telemetryOptInExtra:false

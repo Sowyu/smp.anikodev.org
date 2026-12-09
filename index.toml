@@ -127,7 +127,7 @@ hash = "902b29e5f2044fa0011ac76281c700b52d83f1b5db6b605b8f702c8a99a55a2b"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "0bce8393610b7c3228156e26065d1af375a69f06673c2f5bdd0ce22f3c9d3a74"
+hash = "e24543fed13c630f5a666df659bca294af3e90ee4b3537fdae21cbabc8cfd8ad"
 
 [[files]]
 file = "config/sdrp-client.json5"
@@ -166,8 +166,8 @@ file = "mods/aniikobackpackpanel-1.1.1.jar"
 hash = "3fcbcf453f1d6652ccd103fb5594833adfa0a270c55e0d1504a25ea40f76e905"
 
 [[files]]
-file = "mods/aniikobrand-1.1.13.jar"
-hash = "286c4edad539001d303853daf0aeaedf3fb8290fd807a0dbf967f18c04ea36aa"
+file = "mods/aniikobrand-1.1.14.jar"
+hash = "128ec9a30f04d851e4ff7d3e7d8add09ba71038f958543596e1a3488782ee477"
 
 [[files]]
 file = "mods/aniikolyricswall-1.6.1.jar"
@@ -1023,8 +1023,18 @@ file = "resourcepacks/aniikoSMP-Books.zip"
 hash = "d41f4788db893daa41e514d730d05d7547f552d16a2fbcc1230ce790a5f794cc"
 
 [[files]]
+file = "resourcepacks/emissive-trims.pw.toml"
+hash = "c3ea0798b8e112bce9f0c697afb0546e85d913d1e07f84aaa800ad8a41e667a6"
+metafile = true
+
+[[files]]
 file = "resourcepacks/fancy-crops.pw.toml"
 hash = "d4739aad388d16117ccf1f810f6d18db1eb2c6af8bdfe9fe9a51c7927f797205"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fresh-animations-quivers.pw.toml"
+hash = "38ad09cad31865eac368ab6ba5fcd29412241e7fc99d1eefc37660e2b7740a0e"
 metafile = true
 
 [[files]]
@@ -1048,6 +1058,11 @@ hash = "45d877b4fd11283006837870bf22515488305137c2155f292dd45e01feb3cd48"
 metafile = true
 
 [[files]]
+file = "resourcepacks/qraftys-capitalized-font.pw.toml"
+hash = "603e453357f9eceaab18db2cc804f45cc2b2f918b9d7a981e812458c30761364"
+metafile = true
+
+[[files]]
 file = "resourcepacks/recolourful-containers-gui-hud-dark.pw.toml"
 hash = "ccebb3f8e7ffe02a86cff25671e2f645f63bf6f69c9e020e366aae09bde58963"
 metafile = true
@@ -1055,6 +1070,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/travelers-backpack-immersive-interfaces-recolored.pw.toml"
 hash = "a85da4c2f0b302cf8ecf830a548f0e668e91b473cef8db7a9212d6a13cecaad6"
+metafile = true
+
+[[files]]
+file = "resourcepacks/visual-armor-trims.pw.toml"
+hash = "06aba9b448d75d75754fe0ffd4a2ec83f1f7aa7b00384bcc025454c384dfa4ca"
 metafile = true
 
 [[files]]

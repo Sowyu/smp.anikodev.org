@@ -1,0 +1,13 @@
+name = "Emissive Trims"
+filename = "Emissive Trims v1.6.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/gxUihgVw/versions/zpudJMRc/Emissive%20Trims%20v1.6.zip"
+hash-format = "sha512"
+hash = "7366bea18decff2a6f8a1e91c36c44463fdec3ed91cc8854885781af3a4b2bb7db95f2fbc08803caba91255e9080fb19493791699f0c75430c653ff2ff9d50c6"
+
+[update]
+[update.modrinth]
+mod-id = "gxUihgVw"
+version = "zpudJMRc"
