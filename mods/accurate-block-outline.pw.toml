@@ -1,0 +1,13 @@
+name = "Accurate Block Outline"
+filename = "accurate-block-outline-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/vG0uziBs/versions/F7PLiA7M/accurate-block-outline-1.0.0.jar"
+hash-format = "sha512"
+hash = "c5c5408905968294c4932aa3246ec599dbf74f1b4af0220f3911400b5e23ff238306104d6835f49988ccd7ec06fba31a7db9860985dad75bbac989481dde809c"
+
+[update]
+[update.modrinth]
+mod-id = "vG0uziBs"
+version = "F7PLiA7M"

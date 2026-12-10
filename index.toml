@@ -156,6 +156,11 @@ file = "mods/accelerating-happy-ghasts-0.0.1-26.3-aniiko.jar"
 hash = "e40633b4c3a5c36bdbbd3973206c05f5c53d289044266a345ae3a0b9f953475f"
 
 [[files]]
+file = "mods/accurate-block-outline.pw.toml"
+hash = "1e5459cbb097b44800c3825a8e297c6b56793316f05faf5048f6cd075222fd7f"
+metafile = true
+
+[[files]]
 file = "mods/accurate-block-placement-reborn.pw.toml"
 hash = "218cc3a1000ae6a8749f937a31ff6cbc48191b29977da19a2a0bc548df0148ac"
 metafile = true
@@ -178,8 +183,8 @@ file = "mods/aniikocolorlightfix-1.3.2.jar"
 hash = "520e654cb6a15a9dbf564f562035ca0782a06db0e18a3a374ca0bf0899edbd53"
 
 [[files]]
-file = "mods/aniikodisenchantrefund-1.0.1.jar"
-hash = "672a3ca8f992f8c0e9fdf921e09f6e7a641f614acc7edd900916a74ebfade6f4"
+file = "mods/aniikodisenchantrefund-1.1.0.jar"
+hash = "19a9630a6ec49571f6d2bc799a67f131ae1937f50a2bf0d25d0c9a6bfd0b6796"
 
 [[files]]
 file = "mods/aniikolyricswall-1.6.2.jar"
@@ -447,8 +452,8 @@ hash = "b0d18c904febd22db6903d1e2d4718fc1015b4135fee02cfa7a730a64ca0d496"
 metafile = true
 
 [[files]]
-file = "mods/enchancementfix-1.3.1.jar"
-hash = "5b061349598fcc79cc06e4e0863e1480c6908cdc4faef487b8613569054a6f57"
+file = "mods/enchancementfix-1.3.2.jar"
+hash = "4a25badd33f4b0995b33273031a19ea81a6e35d75efd52827b074d138eb3bb35"
 
 [[files]]
 file = "mods/enchanted-fishing-line.pw.toml"
