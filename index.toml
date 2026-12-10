@@ -272,7 +272,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-nether-map.pw.toml"
-hash = "7c106da27e6221d9c1fb8cfa36b99ab73ae6770b5e2d2d235768ca0429beed6e"
+hash = "6a3d8aac82514e484f529373b6bc9d1fca8c7af4a37e5329e3ca71dc2b204b66"
 metafile = true
 
 [[files]]
