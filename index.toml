@@ -182,8 +182,8 @@ file = "mods/aniikopeek-1.1.0.jar"
 hash = "80b5ea1e3ad5eb392853039326a99fbf2ddf79dce0385837130e31e205206d11"
 
 [[files]]
-file = "mods/aniikophononboost-1.1.0.jar"
-hash = "9a65b15e3e2896aa3cccd745c0d27c5970a3149406077539ce9a1e358feda902"
+file = "mods/aniikophononboost-1.1.1.jar"
+hash = "30eafa53576394aa730b622fba41db0d74de0af2c95470682d19d33ee669a58d"
 
 [[files]]
 file = "mods/aniikopodcast-1.0.0.jar"
@@ -753,6 +753,11 @@ metafile = true
 [[files]]
 file = "mods/not-enough-animations.pw.toml"
 hash = "b8a783ed053ffdc458353e6b6f6306bea5dd8dcd6ff84e7f3c152c77f6a8c4f4"
+metafile = true
+
+[[files]]
+file = "mods/offgrid.pw.toml"
+hash = "42b74b518bd829746e13d0c3706f0dc4a5189f24b69075e3477a2e1555baa662"
 metafile = true
 
 [[files]]

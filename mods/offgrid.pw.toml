@@ -1,0 +1,13 @@
+name = "Offgrid"
+filename = "offgrid-fabric-1.0.7+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vvgTqF0n/versions/DHVpQJOX/offgrid-fabric-1.0.7%2B26.3.jar"
+hash-format = "sha512"
+hash = "0743e245aafb98508621638e9a61c89b20becdb0d1af1a0b27bc35cc73629367346eb9bf6fa1b2945f2374f724ea3408f86840969b5aa641dde3ff089bb9d1dd"
+
+[update]
+[update.modrinth]
+mod-id = "vvgTqF0n"
+version = "DHVpQJOX"
