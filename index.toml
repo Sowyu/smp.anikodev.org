@@ -497,6 +497,11 @@ hash = "e785955ff009c7ebffd4c01d6533a150693cb69d2bd311b8abd9c51c1cfc21dc"
 metafile = true
 
 [[files]]
+file = "mods/free-inventory.pw.toml"
+hash = "26a8124376fe74fa03622542a199c1d9e202b4133402fc0741181522d4c09dec"
+metafile = true
+
+[[files]]
 file = "mods/frozenlib.pw.toml"
 hash = "c0bb1e86d5df2eaf51aafaad819f808519aadd20438d651ecd0f5632e940ae6b"
 metafile = true
