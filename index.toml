@@ -179,8 +179,8 @@ file = "mods/aniikobrand-1.1.15.jar"
 hash = "419ca97f898d08b134605451da4088daa6646c89d8a114e19a1ca393f3ee6e78"
 
 [[files]]
-file = "mods/aniikocenterdoors-1.1.1.jar"
-hash = "8f6515081babaf3cbb25633e0e71947b01734ad979a1f59e56f8a2ee6dd41009"
+file = "mods/aniikocenterdoors-1.1.2.jar"
+hash = "da5b337f620da0127d234cc75be9329a4fe4420fcbf1690d54087c4b93085610"
 
 [[files]]
 file = "mods/aniikocolorlightfix-1.4.1.jar"
@@ -223,8 +223,8 @@ file = "mods/aniikoserverstash-1.2.3.jar"
 hash = "6d3b20312ed93cc6f7381de611a17029a517855da8bcf6ee4d577a4c69b3f912"
 
 [[files]]
-file = "mods/aniikoslabseat-1.0.0.jar"
-hash = "a9f2dd269cc8da6df26bad60ac58cd18e1e821d8516944974506c5f9e18f7d72"
+file = "mods/aniikoslabseat-1.0.1.jar"
+hash = "43997cf994dab77de32964e80b1f3ee1b417ed7e170b10f6d51fca7e684f3ce5"
 
 [[files]]
 file = "mods/aniikoslimes-1.0.0.jar"
