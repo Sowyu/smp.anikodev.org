@@ -170,8 +170,8 @@ file = "mods/aniikobrand-1.1.15.jar"
 hash = "419ca97f898d08b134605451da4088daa6646c89d8a114e19a1ca393f3ee6e78"
 
 [[files]]
-file = "mods/aniikocolorlightfix-1.1.0.jar"
-hash = "6bc74cb556206a7a94f1d7bbc04815f416e07600f8cdbe22440a31a16aa4f7b0"
+file = "mods/aniikocolorlightfix-1.2.1.jar"
+hash = "3362e19dd9d5f94d14e4aa960e0976d7468a7b9b911a86bf21cf51337483a745"
 
 [[files]]
 file = "mods/aniikolyricswall-1.6.2.jar"
