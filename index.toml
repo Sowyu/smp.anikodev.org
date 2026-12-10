@@ -170,6 +170,10 @@ file = "mods/aniikobrand-1.1.15.jar"
 hash = "419ca97f898d08b134605451da4088daa6646c89d8a114e19a1ca393f3ee6e78"
 
 [[files]]
+file = "mods/aniikocolorlightfix-1.0.0.jar"
+hash = "a3a0e483c27923c2d1024726bb5893e92edb15778e7acb6a5733cbaeaf49fb0b"
+
+[[files]]
 file = "mods/aniikolyricswall-1.6.2.jar"
 hash = "b542fadd805b58bd8c0389d127a921b5a4846cd7e5c029dfddb36dfb35a7b1ba"
 
@@ -343,6 +347,11 @@ metafile = true
 [[files]]
 file = "mods/collective.pw.toml"
 hash = "d8089177b97834663ba83f457b77b93de4e09b3c5241f2e6bb82fec476478650"
+metafile = true
+
+[[files]]
+file = "mods/colorlight.pw.toml"
+hash = "3893f4166424c2430b94a1b3742f44c219703ab22ae081f0fc9c5b7830c890d6"
 metafile = true
 
 [[files]]

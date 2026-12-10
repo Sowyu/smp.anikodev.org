@@ -1,0 +1,13 @@
+name = "ColorLight"
+filename = "colorlight-26.3-0.2.7-beta.6.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/DbLWxVRd/versions/xtOs5mdq/colorlight-26.3-0.2.7-beta.6.jar"
+hash-format = "sha512"
+hash = "df14fa7d882b06862efb9bf529114d15f3b72183381ac497dccc4e0e49c0aac46965786762e65f73693866f942e6325ea835484fbd7605e633c501f8a930e99c"
+
+[update]
+[update.modrinth]
+mod-id = "DbLWxVRd"
+version = "xtOs5mdq"
