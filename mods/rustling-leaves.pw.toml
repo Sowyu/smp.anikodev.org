@@ -1,6 +1,6 @@
 name = "Rustling Leaves"
 filename = "rustling_leaves-fabric-26.3-2.9.2.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/Iawrz1d2/versions/hZNIgEOO/rustling_leaves-fabric-26.3-2.9.2.jar"
