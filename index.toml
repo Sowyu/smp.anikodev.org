@@ -354,7 +354,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "d8089177b97834663ba83f457b77b93de4e09b3c5241f2e6bb82fec476478650"
+hash = "d2bb1e4d7ae971723e2186fb63967702f896940dfe780a61135093c9b13cb212"
 metafile = true
 
 [[files]]
@@ -418,7 +418,7 @@ metafile = true
 
 [[files]]
 file = "mods/double-doors.pw.toml"
-hash = "e0e097fbccc6e5e8afd964b72360d6ad92110abeb5589e77f914442fe5945449"
+hash = "ef61b919738bd84042575bd0615068f6c8ef6ed57b5ce846d684952cddc066a7"
 metafile = true
 
 [[files]]
@@ -447,8 +447,8 @@ hash = "b0d18c904febd22db6903d1e2d4718fc1015b4135fee02cfa7a730a64ca0d496"
 metafile = true
 
 [[files]]
-file = "mods/enchancementfix-1.3.0.jar"
-hash = "11bf7fe15db2ca7de9dfb86c40d247e8970646da5850ab08222cf7c918255e12"
+file = "mods/enchancementfix-1.3.1.jar"
+hash = "5b061349598fcc79cc06e4e0863e1480c6908cdc4faef487b8613569054a6f57"
 
 [[files]]
 file = "mods/enchanted-fishing-line.pw.toml"

@@ -1,6 +1,6 @@
 name = "Collective"
 filename = "collective-26.3.0-8.91.jar"
-side = "server"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/Nbv2npNd/collective-26.3.0-8.91.jar"
