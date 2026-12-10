@@ -17,6 +17,10 @@ file = "config/firstperson.json"
 hash = "71b806a4dccf1f269ce65db066e7e7fb8b872aa878bf3982464bef07cc737871"
 
 [[files]]
+file = "config/fwa.json"
+hash = "e1f0fe318e5b3296a5fd7ba45223e0aa3b4dc12598e8ca11bbd91940d5ebb527"
+
+[[files]]
 file = "config/jade/jade.json"
 hash = "e591def394c69d5b7ab687c586d1e5d6e7898dabb7a637471160efac9f384b92"
 preserve = true
@@ -170,8 +174,8 @@ file = "mods/aniikobrand-1.1.15.jar"
 hash = "419ca97f898d08b134605451da4088daa6646c89d8a114e19a1ca393f3ee6e78"
 
 [[files]]
-file = "mods/aniikocolorlightfix-1.3.1.jar"
-hash = "c3f2839cec055186ccd75c71051ca912f678a00b488d46d5dc10e7922a539f76"
+file = "mods/aniikocolorlightfix-1.3.2.jar"
+hash = "520e654cb6a15a9dbf564f562035ca0782a06db0e18a3a374ca0bf0899edbd53"
 
 [[files]]
 file = "mods/aniikolyricswall-1.6.2.jar"
