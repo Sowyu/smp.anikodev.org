@@ -179,8 +179,8 @@ file = "mods/aniikobrand-1.1.15.jar"
 hash = "419ca97f898d08b134605451da4088daa6646c89d8a114e19a1ca393f3ee6e78"
 
 [[files]]
-file = "mods/aniikocolorlightfix-1.4.0.jar"
-hash = "0989e1b607b343a492b9f26b7828c56d6c89e221febeb8e0d453b920aebbf5e0"
+file = "mods/aniikocolorlightfix-1.4.1.jar"
+hash = "0c6500831dbc8d8c194f13fdd6a75f18dd213f2a6c13d40f401363f139c614c6"
 
 [[files]]
 file = "mods/aniikodisenchantrefund-1.1.0.jar"
