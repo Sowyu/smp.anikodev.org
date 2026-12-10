@@ -166,6 +166,11 @@ hash = "218cc3a1000ae6a8749f937a31ff6cbc48191b29977da19a2a0bc548df0148ac"
 metafile = true
 
 [[files]]
+file = "mods/advancement-plaques.pw.toml"
+hash = "e221dad5ee1680148c05ed4e1f9dff963861b2a5844c6a24a9699f03e5aac394"
+metafile = true
+
+[[files]]
 file = "mods/ambientsounds.pw.toml"
 hash = "c32a22f9be82e15491a9802a18155ced2fcc46f6869a87c5c0b65334d36e3e10"
 metafile = true
@@ -665,6 +670,11 @@ hash = "434e9bfeee767101e1f46050aa93b9bdc2039be022594f8d6ce347dcb1f9a335"
 metafile = true
 
 [[files]]
+file = "mods/legendary-tooltips.pw.toml"
+hash = "a32973a0080051c5a5e1c9a66be915fa1b1de207fcb91aeb20b5d905daeeb49b"
+metafile = true
+
+[[files]]
 file = "mods/lithium.pw.toml"
 hash = "50b0dbd9156c7995fd3e401913285aa2dc3cc4f82aee2b8f0a1bb15f0f05692f"
 metafile = true
@@ -1023,6 +1033,11 @@ hash = "8130b8525374caa6390ace359c870092d1e770c679af56493d41a149847da478"
 metafile = true
 
 [[files]]
+file = "mods/symbol-chat.pw.toml"
+hash = "ca93d625cb3146bbc0b3b63faa575cedd24d6875e06757d1ac859516f631d533"
+metafile = true
+
+[[files]]
 file = "mods/talk-balloons.pw.toml"
 hash = "5a9576bac6cbf7989cf6f2f5d6c664a58a714eccb9b767df1ce2829bf2e488b8"
 metafile = true
@@ -1070,6 +1085,11 @@ metafile = true
 [[files]]
 file = "mods/visual-workbench.pw.toml"
 hash = "52f2715ca5d645d7f5e49850287cea06626c0c92a3464530f51d5d6d6e5f7f51"
+metafile = true
+
+[[files]]
+file = "mods/voice-chat-interaction.pw.toml"
+hash = "515239c7c11d4f73b153507862843eef39afbe78d7e1b23eb10296a328a49e78"
 metafile = true
 
 [[files]]
