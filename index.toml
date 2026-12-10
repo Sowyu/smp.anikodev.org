@@ -271,6 +271,11 @@ hash = "0c9eae3859909e1cfbc1f7e70806fa39dc06067bec4e1b83351ef2d53d440549"
 metafile = true
 
 [[files]]
+file = "mods/better-nether-map.pw.toml"
+hash = "7c106da27e6221d9c1fb8cfa36b99ab73ae6770b5e2d2d235768ca0429beed6e"
+metafile = true
+
+[[files]]
 file = "mods/bettergrassify.pw.toml"
 hash = "688e1ef1d4398d2a961956f31f9fc94aab5a5c6f33e89d483f326b64f98016b4"
 metafile = true
@@ -537,6 +542,11 @@ hash = "18cfa87f68bd00e1c9135d2732cea9b14e9d6300e4311b3a85bea279bc700e58"
 metafile = true
 
 [[files]]
+file = "mods/iceberg.pw.toml"
+hash = "c0aafa399c5eae0d84ef81ec19eedffcb57543dc3a046cca58b978b06e2f369b"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "b54f7ec36da936abc07d3d29a3da44ba10d29c0c5a9276e7cfe3d640b1d2f830"
 metafile = true
@@ -549,6 +559,11 @@ metafile = true
 [[files]]
 file = "mods/iris.pw.toml"
 hash = "dd0b06171dfc84180f1e5364447f85b4cb121e2fd9b77d55b2b1aa414d6bb12a"
+metafile = true
+
+[[files]]
+file = "mods/item-borders.pw.toml"
+hash = "8f259205933bfaa350cfef5daf8e69e6fac158f1d9244cd4050f1c8c359b6bb6"
 metafile = true
 
 [[files]]
@@ -771,6 +786,11 @@ metafile = true
 [[files]]
 file = "mods/prickle.pw.toml"
 hash = "060180688ac4db04e08118198db802e12e86754ac4987dce729abf7f465a5afe"
+metafile = true
+
+[[files]]
+file = "mods/prism-lib.pw.toml"
+hash = "053c21322d6b99b9a8748c987ca9be5d710ee874e85be28370255c0a45b2f040"
 metafile = true
 
 [[files]]
