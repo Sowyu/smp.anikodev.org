@@ -345,6 +345,11 @@ hash = "680365c3a4e3c2231f850ff2c215e981b4a1d289dd6fa27d4cff653c5d861a4d"
 metafile = true
 
 [[files]]
+file = "mods/collective.pw.toml"
+hash = "d8089177b97834663ba83f457b77b93de4e09b3c5241f2e6bb82fec476478650"
+metafile = true
+
+[[files]]
 file = "mods/configmanager.pw.toml"
 hash = "1518ac5296147e62649d9bddcc8b04f7f0ac5eabf07645d5b4a71ab136d26be8"
 metafile = true
@@ -391,6 +396,11 @@ metafile = true
 [[files]]
 file = "mods/distanthorizons.pw.toml"
 hash = "8cfd619edd7190fdd7f048bc7815193699d0583857f988e421b8e7816167ad25"
+metafile = true
+
+[[files]]
+file = "mods/double-doors.pw.toml"
+hash = "e0e097fbccc6e5e8afd964b72360d6ad92110abeb5589e77f914442fe5945449"
 metafile = true
 
 [[files]]
