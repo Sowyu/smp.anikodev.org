@@ -170,8 +170,8 @@ file = "mods/aniikobrand-1.1.15.jar"
 hash = "419ca97f898d08b134605451da4088daa6646c89d8a114e19a1ca393f3ee6e78"
 
 [[files]]
-file = "mods/aniikolyricswall-1.6.1.jar"
-hash = "01be562dd3c8abf8a5812b770d2e033aea9aeab09d61cad83c3db00b1443b95f"
+file = "mods/aniikolyricswall-1.6.2.jar"
+hash = "b542fadd805b58bd8c0389d127a921b5a4846cd7e5c029dfddb36dfb35a7b1ba"
 
 [[files]]
 file = "mods/aniikonowplaying-1.0.0.jar"
@@ -429,8 +429,8 @@ hash = "b0d18c904febd22db6903d1e2d4718fc1015b4135fee02cfa7a730a64ca0d496"
 metafile = true
 
 [[files]]
-file = "mods/enchancementfix-1.1.0.jar"
-hash = "48d487f63664078d08f78918d96d01b4913308f568e8cbf0b8c8154e86e42429"
+file = "mods/enchancementfix-1.2.0.jar"
+hash = "3c91a5875ffe53ebd58343ce7ae9b8f9d152bc517122708572c9d610f1b86c3a"
 
 [[files]]
 file = "mods/enchanted-fishing-line.pw.toml"
