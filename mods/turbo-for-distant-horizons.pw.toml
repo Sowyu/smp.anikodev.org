@@ -1,0 +1,13 @@
+name = "Turbo for Distant Horizons"
+filename = "dhturbo-fabric-26.3-1.6.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hPK04GEA/versions/8qP1Uh6z/dhturbo-fabric-26.3-1.6.4.jar"
+hash-format = "sha512"
+hash = "767c06a1e82c3d2ae319c1b645f478af6bc1e4ab48c992f113f0079b0ac2311087464a785c2b8500b709c85c728a8f25eb5567d35c801cb5439c8d26e60f4c80"
+
+[update]
+[update.modrinth]
+mod-id = "hPK04GEA"
+version = "8qP1Uh6z"

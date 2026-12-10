@@ -979,6 +979,11 @@ hash = "69225d5e3e3dece501f9bcd3d110abce9d318ee5f9e3a2bb35cc127267219ae9"
 metafile = true
 
 [[files]]
+file = "mods/turbo-for-distant-horizons.pw.toml"
+hash = "8b1586cc14af8225117f7fafe359f4764ec4dafa364d0c9b90db4aa1e33e6e3e"
+metafile = true
+
+[[files]]
 file = "mods/ukulib.pw.toml"
 hash = "fd4c61a6706958e627c728ace64ad3ec7dab49d01c28c09a9badaf5811389ea8"
 metafile = true
