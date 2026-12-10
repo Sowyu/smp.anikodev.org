@@ -206,6 +206,10 @@ file = "mods/aniikoslimes-1.0.0.jar"
 hash = "3ff6489f08b2b1fc2d4bf3d88eaafe0435695961fc79beb4c372c09c65a0be84"
 
 [[files]]
+file = "mods/aniikovfcompat-1.0.0.jar"
+hash = "3e70470c15ae516984319c38febaec52dfc8a64cb26763d4fb61fb19eafc9831"
+
+[[files]]
 file = "mods/animal_feeding_trough.pw.toml"
 hash = "588728b065cc17a5f72f5264404a7219c96909e5742761cebcbff07fd85cbbd3"
 metafile = true
@@ -1026,6 +1030,11 @@ metafile = true
 [[files]]
 file = "mods/visual-workbench.pw.toml"
 hash = "52f2715ca5d645d7f5e49850287cea06626c0c92a3464530f51d5d6d6e5f7f51"
+metafile = true
+
+[[files]]
+file = "mods/vulkanflow.pw.toml"
+hash = "938d81d304b228f7c1478103fe761238bd892e7e69a63c1a2d0e9e3f7306ae0b"
 metafile = true
 
 [[files]]
