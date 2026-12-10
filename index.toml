@@ -231,8 +231,8 @@ file = "mods/aniikoslimes-1.0.0.jar"
 hash = "3ff6489f08b2b1fc2d4bf3d88eaafe0435695961fc79beb4c372c09c65a0be84"
 
 [[files]]
-file = "mods/aniikostudio-2.0.0.jar"
-hash = "57475ca743b6e547fbeb1726d81e72dca76fed9018ea5ae24ff089a8fc8f67bd"
+file = "mods/aniikostudio-2.1.0.jar"
+hash = "d84d8fd928013724d6df94018058a7a9ae1afff130a2937705c54d6c279a5a40"
 
 [[files]]
 file = "mods/animal_feeding_trough.pw.toml"
