@@ -182,8 +182,8 @@ file = "mods/aniikopeek-1.1.0.jar"
 hash = "80b5ea1e3ad5eb392853039326a99fbf2ddf79dce0385837130e31e205206d11"
 
 [[files]]
-file = "mods/aniikophononboost-1.0.0.jar"
-hash = "4e62a4e7deab3c684f6f851bbb06a555fd76f347be9c5ee2a05bb0de1d203794"
+file = "mods/aniikophononboost-1.1.0.jar"
+hash = "9a65b15e3e2896aa3cccd745c0d27c5970a3149406077539ce9a1e358feda902"
 
 [[files]]
 file = "mods/aniikopodcast-1.0.0.jar"
