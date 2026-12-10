@@ -228,16 +228,16 @@ file = "mods/aniikoserverstash-1.2.3.jar"
 hash = "6d3b20312ed93cc6f7381de611a17029a517855da8bcf6ee4d577a4c69b3f912"
 
 [[files]]
-file = "mods/aniikoslabseat-1.0.1.jar"
-hash = "43997cf994dab77de32964e80b1f3ee1b417ed7e170b10f6d51fca7e684f3ce5"
+file = "mods/aniikoslabseat-1.0.2.jar"
+hash = "c6aec871a13f6dfa192e9484af45f36e946944ff71ecc81514eb192b313ff6a2"
 
 [[files]]
 file = "mods/aniikoslimes-1.0.0.jar"
 hash = "3ff6489f08b2b1fc2d4bf3d88eaafe0435695961fc79beb4c372c09c65a0be84"
 
 [[files]]
-file = "mods/aniikostudio-2.2.0.jar"
-hash = "8468f28ff27795a9d5ffa1891fd7134a25fdf7c676574bea13de5360c815fd8c"
+file = "mods/aniikostudio-2.3.0.jar"
+hash = "fbe26afb64d589f7be171dbf39117b8206283a3bbb0a36e1a0c4a2de3efb935d"
 
 [[files]]
 file = "mods/animal_feeding_trough.pw.toml"
