@@ -166,8 +166,8 @@ hash = "c32a22f9be82e15491a9802a18155ced2fcc46f6869a87c5c0b65334d36e3e10"
 metafile = true
 
 [[files]]
-file = "mods/aniikobackpackpanel-1.1.1.jar"
-hash = "3fcbcf453f1d6652ccd103fb5594833adfa0a270c55e0d1504a25ea40f76e905"
+file = "mods/aniikobackpackpanel-1.2.0.jar"
+hash = "012d95f9d269e726c5aa0df3019402b96f645ce1a33a365928901578f28a3bd5"
 
 [[files]]
 file = "mods/aniikobrand-1.1.15.jar"
@@ -176,6 +176,10 @@ hash = "419ca97f898d08b134605451da4088daa6646c89d8a114e19a1ca393f3ee6e78"
 [[files]]
 file = "mods/aniikocolorlightfix-1.3.2.jar"
 hash = "520e654cb6a15a9dbf564f562035ca0782a06db0e18a3a374ca0bf0899edbd53"
+
+[[files]]
+file = "mods/aniikodisenchantrefund-1.0.0.jar"
+hash = "d208cf602b78898a4e794403113b8b26ba358f621fb9d530c1e2317c927841e6"
 
 [[files]]
 file = "mods/aniikolyricswall-1.6.2.jar"
