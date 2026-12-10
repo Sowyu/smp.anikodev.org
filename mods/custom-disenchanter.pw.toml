@@ -1,0 +1,13 @@
+name = "Custom Disenchanter"
+filename = "CustomDisenchanter-3.9.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZPMfCmvU/versions/n7LplaZ3/CustomDisenchanter-3.9.0.jar"
+hash-format = "sha512"
+hash = "1977d838877a3a1add1aec148d924ecf00253e91c7d3e4fcb3f70dbdf66b09d2f18db739a42e56d22b172778974ff39294da7a2e5c48de35f6bf0a2f8f96a02f"
+
+[update]
+[update.modrinth]
+mod-id = "ZPMfCmvU"
+version = "n7LplaZ3"

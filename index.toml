@@ -388,6 +388,11 @@ hash = "8737b691f5da2c80dd84d1a28a64cecffadb02b048370ffb025f6099b8199fcf"
 metafile = true
 
 [[files]]
+file = "mods/custom-disenchanter.pw.toml"
+hash = "a9808d494b6572d36d4bca683ce0223d615a511fcd5d31f67292aeb77b7ea598"
+metafile = true
+
+[[files]]
 file = "mods/debugify.pw.toml"
 hash = "bbc43c6d7c0d7afff3d9941d82e58ebae91a222996a8ba46b73ee376a1aacd47"
 metafile = true
