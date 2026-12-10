@@ -1,0 +1,13 @@
+name = "Firelight - Flickering Torches, Campfires & Other Fires"
+filename = "firelight-1.0.3-mc26.3.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "f83a5d1ae3b5a32b122ddbae6f14b43fddb12eb9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9485662
+project-id = 1744339

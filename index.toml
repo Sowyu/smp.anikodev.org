@@ -492,6 +492,11 @@ hash = "92fb8270da9570494e677d801f1c0466531121ecaaa563dcdf6cca2e3c96371e"
 metafile = true
 
 [[files]]
+file = "mods/firelight.pw.toml"
+hash = "c1f1b2133d9acfd3d93c9778dabac827f1a2b2d9a7b30448511d159667f27fd4"
+metafile = true
+
+[[files]]
 file = "mods/first-person-model.pw.toml"
 hash = "ad510531885c9c685ddf76ad3f4a329647eb31077e3a0374008cd5224874e189"
 metafile = true
