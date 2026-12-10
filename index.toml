@@ -216,8 +216,8 @@ file = "mods/aniikophononboost-1.1.1.jar"
 hash = "30eafa53576394aa730b622fba41db0d74de0af2c95470682d19d33ee669a58d"
 
 [[files]]
-file = "mods/aniikopodcast-1.4.1.jar"
-hash = "b5c178b1d130393f5bff79f27f16665d5cda477e7977f1ab88f298668c3308bc"
+file = "mods/aniikopodcast-1.4.3.jar"
+hash = "01529eb3519d1d62e06a7ed2d28cb9e0975811b9656f5e1d6a612cc354cfcb4e"
 
 [[files]]
 file = "mods/aniikoseasonlods-1.1.0.jar"
