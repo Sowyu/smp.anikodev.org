@@ -829,6 +829,11 @@ hash = "415367f1dc156364e876a4ba0cbdf2f4c8bde1d96125b8330610b71def76d7e1"
 metafile = true
 
 [[files]]
+file = "mods/rustling-leaves.pw.toml"
+hash = "531a905c2b2830d81c2a5be68bc5777a852ba163a66bab836561c43b95b94549"
+metafile = true
+
+[[files]]
 file = "mods/searchables.pw.toml"
 hash = "79e31b74e923fa45297aa462910cc90ba43c57e17d309ae4ac068d65799370be"
 metafile = true
