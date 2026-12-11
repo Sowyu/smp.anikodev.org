@@ -852,8 +852,8 @@ file = "mods/pickupsync-1.0.0.jar"
 hash = "2b6062c68548a031486a370b30574af421c7df89e0c3112ecf6d2aaa04612b55"
 
 [[files]]
-file = "mods/pinkquartz-1.3.0.jar"
-hash = "b9bfccfadefa722e501af7c4768d3ea6d26d240ff55ae31bd3b6ae8630cf1b88"
+file = "mods/pinkquartz-1.3.1.jar"
+hash = "707ea3b5089b1376005ada32967c591fca13b3bb04cd8b72d380865707e8bc53"
 
 [[files]]
 file = "mods/placeholder-api.pw.toml"
