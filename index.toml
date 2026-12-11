@@ -200,6 +200,10 @@ file = "mods/aniikoflags-1.0.0.jar"
 hash = "05a589201cbb6664269b89772cc0c298a1671e049d285782232c3d6de378abeb"
 
 [[files]]
+file = "mods/aniikoiriscullfix-1.0.0.jar"
+hash = "cb0c464309bdc5e746e8c36d2816cde77f451d679265e95d5e25a840a33ab3e6"
+
+[[files]]
 file = "mods/aniikolyricswall-1.6.2.jar"
 hash = "b542fadd805b58bd8c0389d127a921b5a4846cd7e5c029dfddb36dfb35a7b1ba"
 
