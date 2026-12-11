@@ -138,6 +138,10 @@ file = "config/sdrp-client.json5"
 hash = "4aab7cdadca3d00afe2326e51b744c128de8ddf5511e7a7a83216c400cf86e8b"
 
 [[files]]
+file = "config/sound_physics_remastered/soundphysics.properties"
+hash = "55b4fe3e5b99a4867b44625cd8aa83e95bf06be6230a7db35ae0dee34d62f369"
+
+[[files]]
 file = "config/weatherglass.properties"
 hash = "847dd84f660ef67bf14234a6f71fd75fb72f524eb284092830b4b6264750333a"
 preserve = true
