@@ -240,6 +240,10 @@ file = "mods/aniikostudio-2.4.0.jar"
 hash = "fdb746bd8b690200460e8e7a51d79dcd82906d82b158006aa0b4b4866778118f"
 
 [[files]]
+file = "mods/aniikoweatherglassfix-1.0.0.jar"
+hash = "8f813168b3ecbb5b8a4a3b2f7305cf86ff6bba41aa3d2dec58161bd9c4661a58"
+
+[[files]]
 file = "mods/animal_feeding_trough.pw.toml"
 hash = "588728b065cc17a5f72f5264404a7219c96909e5742761cebcbff07fd85cbbd3"
 metafile = true
