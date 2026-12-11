@@ -196,8 +196,8 @@ file = "mods/aniikodisenchantrefund-1.1.0.jar"
 hash = "19a9630a6ec49571f6d2bc799a67f131ae1937f50a2bf0d25d0c9a6bfd0b6796"
 
 [[files]]
-file = "mods/aniikoflags-2.0.0.jar"
-hash = "aa43e26d10ff15dcb2cda183ffe80587a1ebc1060ba8c7fed28daa31496a8585"
+file = "mods/aniikoflags-2.1.0.jar"
+hash = "759d211fc9ee00390f8c9d52a96a6923093954a2448b4149317db0b63a14430d"
 
 [[files]]
 file = "mods/aniikoiriscullfix-1.0.0.jar"
@@ -240,8 +240,8 @@ file = "mods/aniikoslimes-1.0.0.jar"
 hash = "3ff6489f08b2b1fc2d4bf3d88eaafe0435695961fc79beb4c372c09c65a0be84"
 
 [[files]]
-file = "mods/aniikostudio-2.5.0.jar"
-hash = "e030211a17d1169715308446b1a7449b349991cc4205afbed3b6c928f30ca6a4"
+file = "mods/aniikostudio-2.5.1.jar"
+hash = "a175be034930fc2a46e3d047750cec823e53e2ecd930bc14232f89a91df0adb1"
 
 [[files]]
 file = "mods/aniikoweatherglassfix-1.0.0.jar"
