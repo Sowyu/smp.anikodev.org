@@ -1,0 +1,13 @@
+name = "3D Mace"
+filename = "3D Mace.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/7ep4qCIM/versions/yEIKhssN/3D%20Mace.zip"
+hash-format = "sha512"
+hash = "3c9b3495d2b490f01f72e7abc0427aa0c050db0fa520817ccb438630c1fbc7f69469fb4701c00918c1d99a46682b72ad6dd66bf3d0135f8969325af943d6e714"
+
+[update]
+[update.modrinth]
+mod-id = "7ep4qCIM"
+version = "yEIKhssN"

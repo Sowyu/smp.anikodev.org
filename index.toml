@@ -852,8 +852,8 @@ file = "mods/pickupsync-1.0.0.jar"
 hash = "2b6062c68548a031486a370b30574af421c7df89e0c3112ecf6d2aaa04612b55"
 
 [[files]]
-file = "mods/pinkquartz-1.3.1.jar"
-hash = "707ea3b5089b1376005ada32967c591fca13b3bb04cd8b72d380865707e8bc53"
+file = "mods/pinkquartz-1.3.2.jar"
+hash = "ea76189f3a20a745100c7f4cbf3aa1345696e2572872715c748f540504be9eaf"
 
 [[files]]
 file = "mods/placeholder-api.pw.toml"
@@ -1137,6 +1137,11 @@ metafile = true
 [[files]]
 file = "mods/zoomify.pw.toml"
 hash = "c0c07463e18d84b6a830b5788fb8019fbd483fb50e60600251d2e38cdac8185b"
+metafile = true
+
+[[files]]
+file = "resourcepacks/3d-mace-rp.pw.toml"
+hash = "9a082a47f3f7a51b314884d9cc831c7391fa6b9cf0bd37690e40e2ee3b0c6329"
 metafile = true
 
 [[files]]
