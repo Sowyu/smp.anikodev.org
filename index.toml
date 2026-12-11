@@ -196,8 +196,8 @@ file = "mods/aniikodisenchantrefund-1.1.0.jar"
 hash = "19a9630a6ec49571f6d2bc799a67f131ae1937f50a2bf0d25d0c9a6bfd0b6796"
 
 [[files]]
-file = "mods/aniikoflags-2.1.1.jar"
-hash = "b534c3b607158b19f26dc62a74f130bd636c25de395b38cbbf835a48a5fe3907"
+file = "mods/aniikoflags-2.2.0.jar"
+hash = "7b384dcdcf0d55674b9aeb0ef7181dbc5a4a7662650c9de694acbff2191977da"
 
 [[files]]
 file = "mods/aniikoiriscullfix-1.0.0.jar"
