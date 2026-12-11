@@ -240,8 +240,8 @@ file = "mods/aniikoslimes-1.0.0.jar"
 hash = "3ff6489f08b2b1fc2d4bf3d88eaafe0435695961fc79beb4c372c09c65a0be84"
 
 [[files]]
-file = "mods/aniikostudio-2.4.1.jar"
-hash = "fbb47e696b427869284ee31467d34e07bdab9c724b7e15fab87c72b7c33d4da1"
+file = "mods/aniikostudio-2.5.0.jar"
+hash = "e030211a17d1169715308446b1a7449b349991cc4205afbed3b6c928f30ca6a4"
 
 [[files]]
 file = "mods/aniikoweatherglassfix-1.0.0.jar"
