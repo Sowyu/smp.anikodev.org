@@ -420,6 +420,11 @@ file = "mods/copperrails-1.0.0.jar"
 hash = "b58ece6eee3d6913a2368e6226cc6dc06f924dba920766d947f89d4ac8fbf219"
 
 [[files]]
+file = "mods/cosy-critters.pw.toml"
+hash = "6022022510f058ea6ceeac84455b13f79b4a7f8625ec588543d2485d7c3f3571"
+metafile = true
+
+[[files]]
 file = "mods/creativecore.pw.toml"
 hash = "08615fbd452fc870a2964660bbec78bf5934daae8c25415c711aa31070993128"
 metafile = true
