@@ -204,6 +204,10 @@ file = "mods/aniikoflags-2.2.1.jar"
 hash = "01e79412d25af6fce7886eb940840a5276585b1599875ba6aa00004b8429e20d"
 
 [[files]]
+file = "mods/aniikofpsboost-1.0.0.jar"
+hash = "22169323c016b0fbe38c0674fad340d4659170e87662fd4ddb7b78a0ed83f5fa"
+
+[[files]]
 file = "mods/aniikoiriscullfix-1.0.0.jar"
 hash = "cb0c464309bdc5e746e8c36d2816cde77f451d679265e95d5e25a840a33ab3e6"
 
@@ -952,6 +956,11 @@ metafile = true
 [[files]]
 file = "mods/skyboxify.pw.toml"
 hash = "1819957588d889cb1064138dcf9da56c42f35872808777b772758bc2757950a6"
+metafile = true
+
+[[files]]
+file = "mods/slipstream.pw.toml"
+hash = "f3c42b2e2568177090e8ae655f852412b49eaf816467ad22dcc7ea3d9e281b1f"
 metafile = true
 
 [[files]]
