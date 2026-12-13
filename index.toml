@@ -204,8 +204,8 @@ file = "mods/aniikoflags-2.2.1.jar"
 hash = "01e79412d25af6fce7886eb940840a5276585b1599875ba6aa00004b8429e20d"
 
 [[files]]
-file = "mods/aniikofpsboost-1.0.1.jar"
-hash = "3fcac5aa4340c632dc207afe22216309a2cb9c1a4695b494bf87cae1a0182dbe"
+file = "mods/aniikofpsboost-1.1.0.jar"
+hash = "b7c266840e8423d575129db5cb2ad163a0297d6e475345751b66b40bda42f314"
 
 [[files]]
 file = "mods/aniikoiriscullfix-1.0.0.jar"
@@ -232,8 +232,8 @@ file = "mods/aniikopodcast-1.4.3.jar"
 hash = "01529eb3519d1d62e06a7ed2d28cb9e0975811b9656f5e1d6a612cc354cfcb4e"
 
 [[files]]
-file = "mods/aniikoseasonlods-1.1.0.jar"
-hash = "b8469201b5bbf87738cef5436b22ef9316c55532dd42702e86d78eede04f4af7"
+file = "mods/aniikoseasonlods-1.1.1.jar"
+hash = "9a3016cb8e1bbb04c632230367e34b2a69ec039148b57b3171b8fc794484d93b"
 
 [[files]]
 file = "mods/aniikoserverstash-1.2.3.jar"
