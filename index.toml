@@ -212,8 +212,8 @@ file = "mods/aniikoflags-2.2.1.jar"
 hash = "01e79412d25af6fce7886eb940840a5276585b1599875ba6aa00004b8429e20d"
 
 [[files]]
-file = "mods/aniikofpsboost-1.4.1.jar"
-hash = "8900095a4d930b9db4c3ae521bfac30fb409f895152f9d524a5cb9fae2ee04b7"
+file = "mods/aniikofpsboost-1.4.2.jar"
+hash = "13e043bd3b4a394ccbc66cb1f55ecd663a9d11235e11743eb8981560dde0395f"
 
 [[files]]
 file = "mods/aniikoiriscullfix-1.0.0.jar"
