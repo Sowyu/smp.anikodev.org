@@ -134,6 +134,10 @@ file = "config/modpack_defaults/options.txt"
 hash = "e2f46455f8e74cc62cb350fe01352dd848bdff26d44091b77c1ec6bddd8c6bc4"
 
 [[files]]
+file = "config/rustling_leaves-client.toml"
+hash = "8eb6c769e1a9b81138c73f2461fa79ade11cfe8c731488a416e9ba6a14a475fe"
+
+[[files]]
 file = "config/sdrp-client.json5"
 hash = "4aab7cdadca3d00afe2326e51b744c128de8ddf5511e7a7a83216c400cf86e8b"
 
@@ -208,8 +212,8 @@ file = "mods/aniikoflags-2.2.1.jar"
 hash = "01e79412d25af6fce7886eb940840a5276585b1599875ba6aa00004b8429e20d"
 
 [[files]]
-file = "mods/aniikofpsboost-1.3.0.jar"
-hash = "452b2c27ae9dcfa1f57887ad11458ae1dafef11348f12602dc11d1a21549dfde"
+file = "mods/aniikofpsboost-1.4.0.jar"
+hash = "ae101229d7088a979de1bad2f12fd43c80f3012df32acd6c702254aa2eb2299c"
 
 [[files]]
 file = "mods/aniikoiriscullfix-1.0.0.jar"
