@@ -196,6 +196,10 @@ file = "mods/aniikocolorlightfix-1.4.1.jar"
 hash = "0c6500831dbc8d8c194f13fdd6a75f18dd213f2a6c13d40f401363f139c614c6"
 
 [[files]]
+file = "mods/aniikodisco-1.0.0.jar"
+hash = "f9963d3552e1418e86370b165a8a931e7c5fc14dd2907c52db34d781f48f7d17"
+
+[[files]]
 file = "mods/aniikodisenchantrefund-1.1.0.jar"
 hash = "19a9630a6ec49571f6d2bc799a67f131ae1937f50a2bf0d25d0c9a6bfd0b6796"
 
