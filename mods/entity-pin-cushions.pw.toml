@@ -1,0 +1,13 @@
+name = "Entity Pin Cushions"
+filename = "entity_pin_cushions-fabric-26.3-1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/YtDL53HG/versions/4D6rb4dd/entity_pin_cushions-fabric-26.3-1.2.jar"
+hash-format = "sha512"
+hash = "14251962b77128e1022677836387e8f3981b88be9747e08279196a68ffe7d8f5fec80114a4f21cac50971e61e86b9a0e4c5a2eb4a022dab5ce3e2459dd232f33"
+
+[update]
+[update.modrinth]
+mod-id = "YtDL53HG"
+version = "4D6rb4dd"

@@ -529,6 +529,11 @@ hash = "60db883add5b37e54aa52cc4aab98d00a368f03ff250b6439cb26e3b27e27e32"
 metafile = true
 
 [[files]]
+file = "mods/entity-pin-cushions.pw.toml"
+hash = "e7423da0c06b78f9d29005aa91f639024fa874b9530139d34506f54f4c72ddd7"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "0c7fe46582bec01945778a46e4b14e3cf391c2daf892844d9a41ce4c3cdadf6b"
 metafile = true
