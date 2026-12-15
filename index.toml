@@ -252,8 +252,8 @@ file = "mods/aniikoserverstash-1.2.3.jar"
 hash = "6d3b20312ed93cc6f7381de611a17029a517855da8bcf6ee4d577a4c69b3f912"
 
 [[files]]
-file = "mods/aniikoshields-1.0.1.jar"
-hash = "5ee6f54850f12410dd6baaacb368bbe40995f95d3692a2871d84acfde6c7f347"
+file = "mods/aniikoshields-1.1.0.jar"
+hash = "225176cbe9da0f6f40c59d55b967b29a3fa1c56e849823bf5118040a23b61af0"
 
 [[files]]
 file = "mods/aniikoslabseat-1.0.2.jar"
