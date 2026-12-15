@@ -252,6 +252,10 @@ file = "mods/aniikoserverstash-1.2.3.jar"
 hash = "6d3b20312ed93cc6f7381de611a17029a517855da8bcf6ee4d577a4c69b3f912"
 
 [[files]]
+file = "mods/aniikoshields-1.0.0.jar"
+hash = "bd1c5b27bc98ebebe7c48fd75ff0ee72e9d87d4d78f741826d891d6ef2d875ef"
+
+[[files]]
 file = "mods/aniikoslabseat-1.0.2.jar"
 hash = "c6aec871a13f6dfa192e9484af45f36e946944ff71ecc81514eb192b313ff6a2"
 
@@ -682,10 +686,6 @@ metafile = true
 file = "mods/jei.pw.toml"
 hash = "1056b3e957b0c8c3a7e4137529eb6c91e42621c1a1f45b74465188be25bcc32d"
 metafile = true
-
-[[files]]
-file = "mods/ks-shields-26.3-aniiko.jar"
-hash = "cd6f62c3e27dffe42363429cfc498ffb433d79a8e211705cf32aada82320c7f1"
 
 [[files]]
 file = "mods/laid-to-rest.pw.toml"
