@@ -228,6 +228,10 @@ file = "mods/aniikolyricswall-1.6.2.jar"
 hash = "b542fadd805b58bd8c0389d127a921b5a4846cd7e5c029dfddb36dfb35a7b1ba"
 
 [[files]]
+file = "mods/aniikonotimeout-1.0.0.jar"
+hash = "c6c9302d8a85fa6019816246a83ee9de84856aa6b9227457bdbe5cfeab0f4ee4"
+
+[[files]]
 file = "mods/aniikonowplaying-1.0.0.jar"
 hash = "e7ba623599e489f02a3de8aea43933f2f15fac3d41d2f0fd210482564bd5a118"
 
