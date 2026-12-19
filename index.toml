@@ -216,6 +216,10 @@ file = "mods/aniikoflags-2.2.1.jar"
 hash = "01e79412d25af6fce7886eb940840a5276585b1599875ba6aa00004b8429e20d"
 
 [[files]]
+file = "mods/aniikofleshthrow-1.0.0.jar"
+hash = "1c9099eb6a3e48cc1c4ef7e0c812c9c9b9fb6b652d31afc0c9747310003870d1"
+
+[[files]]
 file = "mods/aniikofpsboost-1.4.2.jar"
 hash = "13e043bd3b4a394ccbc66cb1f55ecd663a9d11235e11743eb8981560dde0395f"
 
